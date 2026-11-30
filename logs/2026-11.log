@@ -957,3 +957,14 @@ cooltra: 248 vehicles
 nextbike: 243 vehicles
 nextbike: 68 stations
 lime: 0 vehicles
+run 2026-11-30T10:16:39.283214+00:00
+bolt: 5726 vehicles
+dott: 3346 vehicles
+dott: meta station_information changed, stored
+villo: 360 stations
+villo: meta station_information changed, stored
+cooltra: 248 vehicles
+nextbike: 240 vehicles
+nextbike: 68 stations
+lime: 0 vehicles
+lime: meta geofencing_zones failed: failed after 3 attempts: https://data.lime.bike/api/partners/v2/gbfs/brussels/geofencing_zones: HTTP Error 404: Not Found
