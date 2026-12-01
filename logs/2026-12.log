@@ -1,0 +1,14 @@
+run 2026-12-01T12:14:01.819995+00:00
+bolt: 5739 vehicles
+bolt: meta station_information changed, stored
+bolt: meta geofencing_zones changed, stored
+dott: 3335 vehicles
+dott: meta station_information changed, stored
+villo: 360 stations
+villo: meta station_information changed, stored
+cooltra: 251 vehicles
+cooltra: meta geofencing_zones changed, stored
+nextbike: 244 vehicles
+nextbike: 68 stations
+lime: 0 vehicles
+lime: meta geofencing_zones changed, stored

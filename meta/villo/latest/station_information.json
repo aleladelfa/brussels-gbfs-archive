@@ -30,15 +30,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ELOY"
+      "text": "002 - ELOY"
      },
      {
       "language": "nl",
-      "text": "ELOY"
+      "text": "002 - ELOY"
      },
      {
       "language": "fr",
-      "text": "ELOY"
+      "text": "002 - ELOY"
      }
     ],
     "station_id": "2"
@@ -135,15 +135,15 @@
     "name": [
      {
       "language": "en",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      },
      {
       "language": "nl",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      },
      {
       "language": "fr",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      }
     ],
     "station_id": "7"
@@ -214,20 +214,20 @@
    {
     "address": "Rue de la Régence 20 / Regentschapsstraat 20",
     "capacity": 17,
-    "lat": 50.840405,
-    "lon": 4.356998,
+    "lat": 50.8404045367738,
+    "lon": 4.3569983981935,
     "name": [
      {
       "language": "en",
-      "text": "SABLON / ZAVEL"
+      "text": "011 - SABLON / ZAVEL"
      },
      {
       "language": "nl",
-      "text": "SABLON / ZAVEL"
+      "text": "011 - SABLON / ZAVEL"
      },
      {
       "language": "fr",
-      "text": "SABLON / ZAVEL"
+      "text": "011 - SABLON / ZAVEL"
      }
     ],
     "station_id": "11"
@@ -261,15 +261,15 @@
     "name": [
      {
       "language": "en",
-      "text": "013 - LEMONNIER"
+      "text": "LEMONNIER"
      },
      {
       "language": "nl",
-      "text": "013 - LEMONNIER"
+      "text": "LEMONNIER"
      },
      {
       "language": "fr",
-      "text": "013 - LEMONNIER"
+      "text": "LEMONNIER"
      }
     ],
     "station_id": "13"
@@ -303,15 +303,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MONTGOMERY"
+      "text": "015 - MONTGOMERY"
      },
      {
       "language": "nl",
-      "text": "MONTGOMERY"
+      "text": "015 - MONTGOMERY"
      },
      {
       "language": "fr",
-      "text": "MONTGOMERY"
+      "text": "015 - MONTGOMERY"
      }
     ],
     "station_id": "15"
@@ -366,15 +366,15 @@
     "name": [
      {
       "language": "en",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      },
      {
       "language": "nl",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      },
      {
       "language": "fr",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      }
     ],
     "station_id": "18"
@@ -471,15 +471,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AGORA"
+      "text": "023 - AGORA"
      },
      {
       "language": "nl",
-      "text": "AGORA"
+      "text": "023 - AGORA"
      },
      {
       "language": "fr",
-      "text": "AGORA"
+      "text": "023 - AGORA"
      }
     ],
     "station_id": "23"
@@ -639,15 +639,15 @@
     "name": [
      {
       "language": "en",
-      "text": "031 - MUSEE DE LA BD / STRIPMUSEUM"
+      "text": "MUSEE DE LA BD / STRIPMUSEUM"
      },
      {
       "language": "nl",
-      "text": "031 - MUSEE DE LA BD / STRIPMUSEUM"
+      "text": "MUSEE DE LA BD / STRIPMUSEUM"
      },
      {
       "language": "fr",
-      "text": "031 - MUSEE DE LA BD / STRIPMUSEUM"
+      "text": "MUSEE DE LA BD / STRIPMUSEUM"
      }
     ],
     "station_id": "31"
@@ -786,15 +786,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "nl",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "fr",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      }
     ],
     "station_id": "38"
@@ -849,15 +849,15 @@
     "name": [
      {
       "language": "en",
-      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
+      "text": "SAINT-ROCH / SINT-ROCHUS"
      },
      {
       "language": "nl",
-      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
+      "text": "SAINT-ROCH / SINT-ROCHUS"
      },
      {
       "language": "fr",
-      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
+      "text": "SAINT-ROCH / SINT-ROCHUS"
      }
     ],
     "station_id": "41"
@@ -870,15 +870,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      }
     ],
     "station_id": "42"
@@ -996,15 +996,15 @@
     "name": [
      {
       "language": "en",
-      "text": "048 - CONGRES"
+      "text": "CONGRES"
      },
      {
       "language": "nl",
-      "text": "048 - CONGRES"
+      "text": "CONGRES"
      },
      {
       "language": "fr",
-      "text": "048 - CONGRES"
+      "text": "CONGRES"
      }
     ],
     "station_id": "48"
@@ -1164,15 +1164,15 @@
     "name": [
      {
       "language": "en",
-      "text": "056 - ARCHIMEDE / ARCHIMEDES"
+      "text": "ARCHIMEDE / ARCHIMEDES"
      },
      {
       "language": "nl",
-      "text": "056 - ARCHIMEDE / ARCHIMEDES"
+      "text": "ARCHIMEDE / ARCHIMEDES"
      },
      {
       "language": "fr",
-      "text": "056 - ARCHIMEDE / ARCHIMEDES"
+      "text": "ARCHIMEDE / ARCHIMEDES"
      }
     ],
     "station_id": "56"
@@ -1332,15 +1332,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VETERINAIRES / VEEARTSEN"
+      "text": "064 - VETERINAIRES / VEEARTSEN"
      },
      {
       "language": "nl",
-      "text": "VETERINAIRES / VEEARTSEN"
+      "text": "064 - VETERINAIRES / VEEARTSEN"
      },
      {
       "language": "fr",
-      "text": "VETERINAIRES / VEEARTSEN"
+      "text": "064 - VETERINAIRES / VEEARTSEN"
      }
     ],
     "station_id": "64"
@@ -1416,15 +1416,15 @@
     "name": [
      {
       "language": "en",
-      "text": "068 - JEAN REY"
+      "text": "JEAN REY"
      },
      {
       "language": "nl",
-      "text": "068 - JEAN REY"
+      "text": "JEAN REY"
      },
      {
       "language": "fr",
-      "text": "068 - JEAN REY"
+      "text": "JEAN REY"
      }
     ],
     "station_id": "68"
@@ -1458,15 +1458,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AURORE / DAGERAAD"
+      "text": "070 - AURORE / DAGERAAD"
      },
      {
       "language": "nl",
-      "text": "AURORE / DAGERAAD"
+      "text": "070 - AURORE / DAGERAAD"
      },
      {
       "language": "fr",
-      "text": "AURORE / DAGERAAD"
+      "text": "070 - AURORE / DAGERAAD"
      }
     ],
     "station_id": "70"
@@ -1521,15 +1521,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VLEURGAT"
+      "text": "073 - VLEURGAT"
      },
      {
       "language": "nl",
-      "text": "VLEURGAT"
+      "text": "073 - VLEURGAT"
      },
      {
       "language": "fr",
-      "text": "VLEURGAT"
+      "text": "073 - VLEURGAT"
      }
     ],
     "station_id": "73"
@@ -1563,15 +1563,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GENERAL BARON / GENERAAL BARON"
+      "text": "075 - GENERAL BARON / GENERAAL BARON"
      },
      {
       "language": "nl",
-      "text": "GENERAL BARON / GENERAAL BARON"
+      "text": "075 - GENERAL BARON / GENERAAL BARON"
      },
      {
       "language": "fr",
-      "text": "GENERAL BARON / GENERAAL BARON"
+      "text": "075 - GENERAL BARON / GENERAAL BARON"
      }
     ],
     "station_id": "75"
@@ -1626,15 +1626,15 @@
     "name": [
      {
       "language": "en",
-      "text": "078 - DUCPETIAUX"
+      "text": "DUCPETIAUX"
      },
      {
       "language": "nl",
-      "text": "078 - DUCPETIAUX"
+      "text": "DUCPETIAUX"
      },
      {
       "language": "fr",
-      "text": "078 - DUCPETIAUX"
+      "text": "DUCPETIAUX"
      }
     ],
     "station_id": "78"
@@ -1668,15 +1668,15 @@
     "name": [
      {
       "language": "en",
-      "text": "080 - CERES"
+      "text": "CERES"
      },
      {
       "language": "nl",
-      "text": "080 - CERES"
+      "text": "CERES"
      },
      {
       "language": "fr",
-      "text": "080 - CERES"
+      "text": "CERES"
      }
     ],
     "station_id": "80"
@@ -1768,20 +1768,20 @@
    {
     "address": "ETANGS NOIRS / ZWARTE VIJVERS - Chau. de Gand / Gentsesteenweg 182",
     "capacity": 25,
-    "lat": 50.857266,
-    "lon": 4.332368,
+    "lat": 50.8572655240874,
+    "lon": 4.33236837868758,
     "name": [
      {
       "language": "en",
-      "text": "ETANGS NOIRS / ZWARTE VIJVERS"
+      "text": "085 - ETANGS NOIRS / ZWARTE VIJVERS"
      },
      {
       "language": "nl",
-      "text": "ETANGS NOIRS / ZWARTE VIJVERS"
+      "text": "085 - ETANGS NOIRS / ZWARTE VIJVERS"
      },
      {
       "language": "fr",
-      "text": "ETANGS NOIRS / ZWARTE VIJVERS"
+      "text": "085 - ETANGS NOIRS / ZWARTE VIJVERS"
      }
     ],
     "station_id": "85"
@@ -2046,15 +2046,15 @@
     "name": [
      {
       "language": "en",
-      "text": "098 - CIMETIERE / KERKHOF"
+      "text": "CIMETIERE / KERKHOF"
      },
      {
       "language": "nl",
-      "text": "098 - CIMETIERE / KERKHOF"
+      "text": "CIMETIERE / KERKHOF"
      },
      {
       "language": "fr",
-      "text": "098 - CIMETIERE / KERKHOF"
+      "text": "CIMETIERE / KERKHOF"
      }
     ],
     "station_id": "98"
@@ -2067,15 +2067,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JUBILE / JUBELFEEST"
+      "text": "099 - JUBILE / JUBELFEEST"
      },
      {
       "language": "nl",
-      "text": "JUBILE / JUBELFEEST"
+      "text": "099 - JUBILE / JUBELFEEST"
      },
      {
       "language": "fr",
-      "text": "JUBILE / JUBELFEEST"
+      "text": "099 - JUBILE / JUBELFEEST"
      }
     ],
     "station_id": "99"
@@ -2151,15 +2151,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ERNEST SOLVAY"
+      "text": "103 - ERNEST SOLVAY"
      },
      {
       "language": "nl",
-      "text": "ERNEST SOLVAY"
+      "text": "103 - ERNEST SOLVAY"
      },
      {
       "language": "fr",
-      "text": "ERNEST SOLVAY"
+      "text": "103 - ERNEST SOLVAY"
      }
     ],
     "station_id": "103"
@@ -2235,15 +2235,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DEFACQZ"
+      "text": "107 - DEFACQZ"
      },
      {
       "language": "nl",
-      "text": "DEFACQZ"
+      "text": "107 - DEFACQZ"
      },
      {
       "language": "fr",
-      "text": "DEFACQZ"
+      "text": "107 - DEFACQZ"
      }
     ],
     "station_id": "107"
@@ -2256,15 +2256,15 @@
     "name": [
      {
       "language": "en",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      },
      {
       "language": "nl",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      },
      {
       "language": "fr",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      }
     ],
     "station_id": "108"
@@ -2424,15 +2424,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ULB PLAINE"
+      "text": "116 - ULB PLAINE"
      },
      {
       "language": "nl",
-      "text": "ULB PLAINE"
+      "text": "116 - ULB PLAINE"
      },
      {
       "language": "fr",
-      "text": "ULB PLAINE"
+      "text": "116 - ULB PLAINE"
      }
     ],
     "station_id": "116"
@@ -2655,15 +2655,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GRAY"
+      "text": "127 - GRAY"
      },
      {
       "language": "nl",
-      "text": "GRAY"
+      "text": "127 - GRAY"
      },
      {
       "language": "fr",
-      "text": "GRAY"
+      "text": "127 - GRAY"
      }
     ],
     "station_id": "127"
@@ -2676,15 +2676,15 @@
     "name": [
      {
       "language": "en",
-      "text": "128 - MUSEE DU TRAM / TRAMMUSEUM"
+      "text": "MUSEE DU TRAM / TRAMMUSEUM"
      },
      {
       "language": "nl",
-      "text": "128 - MUSEE DU TRAM / TRAMMUSEUM"
+      "text": "MUSEE DU TRAM / TRAMMUSEUM"
      },
      {
       "language": "fr",
-      "text": "128 - MUSEE DU TRAM / TRAMMUSEUM"
+      "text": "MUSEE DU TRAM / TRAMMUSEUM"
      }
     ],
     "station_id": "128"
@@ -2739,15 +2739,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DEUX CHAUSSEES / TWEESTEENWEGEN"
+      "text": "132 - DEUX CHAUSSEES / TWEESTEENWEGEN"
      },
      {
       "language": "nl",
-      "text": "DEUX CHAUSSEES / TWEESTEENWEGEN"
+      "text": "132 - DEUX CHAUSSEES / TWEESTEENWEGEN"
      },
      {
       "language": "fr",
-      "text": "DEUX CHAUSSEES / TWEESTEENWEGEN"
+      "text": "132 - DEUX CHAUSSEES / TWEESTEENWEGEN"
      }
     ],
     "station_id": "132"
@@ -2802,15 +2802,15 @@
     "name": [
      {
       "language": "en",
-      "text": "135 - PARC LACROIX / LACROIX PARK"
+      "text": "PARC LACROIX / LACROIX PARK"
      },
      {
       "language": "nl",
-      "text": "135 - PARC LACROIX / LACROIX PARK"
+      "text": "PARC LACROIX / LACROIX PARK"
      },
      {
       "language": "fr",
-      "text": "135 - PARC LACROIX / LACROIX PARK"
+      "text": "PARC LACROIX / LACROIX PARK"
      }
     ],
     "station_id": "135"
@@ -2886,15 +2886,15 @@
     "name": [
      {
       "language": "en",
-      "text": "LIEDTS"
+      "text": "139 - LIEDTS"
      },
      {
       "language": "nl",
-      "text": "LIEDTS"
+      "text": "139 - LIEDTS"
      },
      {
       "language": "fr",
-      "text": "LIEDTS"
+      "text": "139 - LIEDTS"
      }
     ],
     "station_id": "139"
@@ -2949,15 +2949,15 @@
     "name": [
      {
       "language": "en",
-      "text": "142 - BIENFAITEURS / WELDOENERS"
+      "text": "BIENFAITEURS / WELDOENERS"
      },
      {
       "language": "nl",
-      "text": "142 - BIENFAITEURS / WELDOENERS"
+      "text": "BIENFAITEURS / WELDOENERS"
      },
      {
       "language": "fr",
-      "text": "142 - BIENFAITEURS / WELDOENERS"
+      "text": "BIENFAITEURS / WELDOENERS"
      }
     ],
     "station_id": "142"
@@ -3012,15 +3012,15 @@
     "name": [
      {
       "language": "en",
-      "text": "COTEAUX / WIJNHEUVELEN"
+      "text": "145 - COTEAUX / WIJNHEUVELEN"
      },
      {
       "language": "nl",
-      "text": "COTEAUX / WIJNHEUVELEN"
+      "text": "145 - COTEAUX / WIJNHEUVELEN"
      },
      {
       "language": "fr",
-      "text": "COTEAUX / WIJNHEUVELEN"
+      "text": "145 - COTEAUX / WIJNHEUVELEN"
      }
     ],
     "station_id": "145"
@@ -3075,15 +3075,15 @@
     "name": [
      {
       "language": "en",
-      "text": "148 - GARE DE MEISER / MEISER STATION"
+      "text": "GARE DE MEISER / MEISER STATION"
      },
      {
       "language": "nl",
-      "text": "148 - GARE DE MEISER / MEISER STATION"
+      "text": "GARE DE MEISER / MEISER STATION"
      },
      {
       "language": "fr",
-      "text": "148 - GARE DE MEISER / MEISER STATION"
+      "text": "GARE DE MEISER / MEISER STATION"
      }
     ],
     "station_id": "148"
@@ -3159,15 +3159,15 @@
     "name": [
      {
       "language": "en",
-      "text": "152 - PLACE DAILLY / DAILLYPLEIN"
+      "text": "PLACE DAILLY / DAILLYPLEIN"
      },
      {
       "language": "nl",
-      "text": "152 - PLACE DAILLY / DAILLYPLEIN"
+      "text": "PLACE DAILLY / DAILLYPLEIN"
      },
      {
       "language": "fr",
-      "text": "152 - PLACE DAILLY / DAILLYPLEIN"
+      "text": "PLACE DAILLY / DAILLYPLEIN"
      }
     ],
     "station_id": "152"
@@ -3180,15 +3180,15 @@
     "name": [
      {
       "language": "en",
-      "text": "SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
+      "text": "153 - SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
      },
      {
       "language": "nl",
-      "text": "SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
+      "text": "153 - SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
      },
      {
       "language": "fr",
-      "text": "SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
+      "text": "153 - SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
      }
     ],
     "station_id": "153"
@@ -3201,15 +3201,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PLASKY"
+      "text": "154 - PLASKY"
      },
      {
       "language": "nl",
-      "text": "PLASKY"
+      "text": "154 - PLASKY"
      },
      {
       "language": "fr",
-      "text": "PLASKY"
+      "text": "154 - PLASKY"
      }
     ],
     "station_id": "154"
@@ -3243,15 +3243,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JAMBLINNE DE MEUX"
+      "text": "156 - JAMBLINNE DE MEUX"
      },
      {
       "language": "nl",
-      "text": "JAMBLINNE DE MEUX"
+      "text": "156 - JAMBLINNE DE MEUX"
      },
      {
       "language": "fr",
-      "text": "JAMBLINNE DE MEUX"
+      "text": "156 - JAMBLINNE DE MEUX"
      }
     ],
     "station_id": "156"
@@ -3285,15 +3285,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VAN YSENDYCK"
+      "text": "158 - VAN YSENDYCK"
      },
      {
       "language": "nl",
-      "text": "VAN YSENDYCK"
+      "text": "158 - VAN YSENDYCK"
      },
      {
       "language": "fr",
-      "text": "VAN YSENDYCK"
+      "text": "158 - VAN YSENDYCK"
      }
     ],
     "station_id": "158"
@@ -3306,15 +3306,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      },
      {
       "language": "nl",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      },
      {
       "language": "fr",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      }
     ],
     "station_id": "159"
@@ -3537,15 +3537,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      },
      {
       "language": "nl",
-      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      },
      {
       "language": "fr",
-      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      }
     ],
     "station_id": "171"
@@ -4062,15 +4062,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PRINCE DE LIEGE / PRINS VAN LUIK"
+      "text": "196 - PRINCE DE LIEGE / PRINS VAN LUIK"
      },
      {
       "language": "nl",
-      "text": "PRINCE DE LIEGE / PRINS VAN LUIK"
+      "text": "196 - PRINCE DE LIEGE / PRINS VAN LUIK"
      },
      {
       "language": "fr",
-      "text": "PRINCE DE LIEGE / PRINS VAN LUIK"
+      "text": "196 - PRINCE DE LIEGE / PRINS VAN LUIK"
      }
     ],
     "station_id": "196"
@@ -4188,15 +4188,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AUMALE"
+      "text": "202 - AUMALE"
      },
      {
       "language": "nl",
-      "text": "AUMALE"
+      "text": "202 - AUMALE"
      },
      {
       "language": "fr",
-      "text": "AUMALE"
+      "text": "202 - AUMALE"
      }
     ],
     "station_id": "202"
@@ -4209,15 +4209,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DEMOSTHENE"
+      "text": "203 - DEMOSTHENE"
      },
      {
       "language": "nl",
-      "text": "DEMOSTHENE"
+      "text": "203 - DEMOSTHENE"
      },
      {
       "language": "fr",
-      "text": "DEMOSTHENE"
+      "text": "203 - DEMOSTHENE"
      }
     ],
     "station_id": "203"
@@ -4482,15 +4482,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ARISTIDE BRIAND"
+      "text": "216 - ARISTIDE BRIAND"
      },
      {
       "language": "nl",
-      "text": "ARISTIDE BRIAND"
+      "text": "216 - ARISTIDE BRIAND"
      },
      {
       "language": "fr",
-      "text": "ARISTIDE BRIAND"
+      "text": "216 - ARISTIDE BRIAND"
      }
     ],
     "station_id": "216"
@@ -4734,15 +4734,15 @@
     "name": [
      {
       "language": "en",
-      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "ALTITUDE CENT / HOOGTE HONDERD"
      },
      {
       "language": "nl",
-      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "ALTITUDE CENT / HOOGTE HONDERD"
      },
      {
       "language": "fr",
-      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "ALTITUDE CENT / HOOGTE HONDERD"
      }
     ],
     "station_id": "228"
@@ -4818,15 +4818,15 @@
     "name": [
      {
       "language": "en",
-      "text": "232 - DOMAINE / DOMEIN"
+      "text": "DOMAINE / DOMEIN"
      },
      {
       "language": "nl",
-      "text": "232 - DOMAINE / DOMEIN"
+      "text": "DOMAINE / DOMEIN"
      },
      {
       "language": "fr",
-      "text": "232 - DOMAINE / DOMEIN"
+      "text": "DOMAINE / DOMEIN"
      }
     ],
     "station_id": "232"
@@ -4881,15 +4881,15 @@
     "name": [
      {
       "language": "en",
-      "text": "235 - FOREST NATIONAL / VORST NATIONAAL"
+      "text": "FOREST NATIONAL / VORST NATIONAAL"
      },
      {
       "language": "nl",
-      "text": "235 - FOREST NATIONAL / VORST NATIONAAL"
+      "text": "FOREST NATIONAL / VORST NATIONAAL"
      },
      {
       "language": "fr",
-      "text": "235 - FOREST NATIONAL / VORST NATIONAAL"
+      "text": "FOREST NATIONAL / VORST NATIONAAL"
      }
     ],
     "station_id": "235"
@@ -4986,15 +4986,15 @@
     "name": [
      {
       "language": "en",
-      "text": "240 - VANDERKINDERE"
+      "text": "VANDERKINDERE"
      },
      {
       "language": "nl",
-      "text": "240 - VANDERKINDERE"
+      "text": "VANDERKINDERE"
      },
      {
       "language": "fr",
-      "text": "240 - VANDERKINDERE"
+      "text": "VANDERKINDERE"
      }
     ],
     "station_id": "240"
@@ -5028,15 +5028,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "nl",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "fr",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      }
     ],
     "station_id": "242"
@@ -5070,15 +5070,15 @@
     "name": [
      {
       "language": "en",
-      "text": "244 - BOIS DE LA CAMBRE / TERKAMERENBOS"
+      "text": "BOIS DE LA CAMBRE / TERKAMERENBOS"
      },
      {
       "language": "nl",
-      "text": "244 - BOIS DE LA CAMBRE / TERKAMERENBOS"
+      "text": "BOIS DE LA CAMBRE / TERKAMERENBOS"
      },
      {
       "language": "fr",
-      "text": "244 - BOIS DE LA CAMBRE / TERKAMERENBOS"
+      "text": "BOIS DE LA CAMBRE / TERKAMERENBOS"
      }
     ],
     "station_id": "244"
@@ -5427,15 +5427,15 @@
     "name": [
      {
       "language": "en",
-      "text": "261 - CONSCIENCE"
+      "text": "CONSCIENCE"
      },
      {
       "language": "nl",
-      "text": "261 - CONSCIENCE"
+      "text": "CONSCIENCE"
      },
      {
       "language": "fr",
-      "text": "261 - CONSCIENCE"
+      "text": "CONSCIENCE"
      }
     ],
     "station_id": "261"
@@ -5511,15 +5511,15 @@
     "name": [
      {
       "language": "en",
-      "text": "265 - EVERE SHOPPING"
+      "text": "EVERE SHOPPING"
      },
      {
       "language": "nl",
-      "text": "265 - EVERE SHOPPING"
+      "text": "EVERE SHOPPING"
      },
      {
       "language": "fr",
-      "text": "265 - EVERE SHOPPING"
+      "text": "EVERE SHOPPING"
      }
     ],
     "station_id": "265"
@@ -6141,15 +6141,15 @@
     "name": [
      {
       "language": "en",
-      "text": "COIN DU BALAI / BEZEMHOEK"
+      "text": "295 - COIN DU BALAI / BEZEMHOEK"
      },
      {
       "language": "nl",
-      "text": "COIN DU BALAI / BEZEMHOEK"
+      "text": "295 - COIN DU BALAI / BEZEMHOEK"
      },
      {
       "language": "fr",
-      "text": "COIN DU BALAI / BEZEMHOEK"
+      "text": "295 - COIN DU BALAI / BEZEMHOEK"
      }
     ],
     "station_id": "295"
@@ -6162,15 +6162,15 @@
     "name": [
      {
       "language": "en",
-      "text": "BOITSFORT GARE / BOSVOORDE STATION"
+      "text": "296 - BOITSFORT GARE / BOSVOORDE STATION"
      },
      {
       "language": "nl",
-      "text": "BOITSFORT GARE / BOSVOORDE STATION"
+      "text": "296 - BOITSFORT GARE / BOSVOORDE STATION"
      },
      {
       "language": "fr",
-      "text": "BOITSFORT GARE / BOSVOORDE STATION"
+      "text": "296 - BOITSFORT GARE / BOSVOORDE STATION"
      }
     ],
     "station_id": "296"
@@ -6267,15 +6267,15 @@
     "name": [
      {
       "language": "en",
-      "text": "301 - MARIE-JOSE"
+      "text": "MARIE-JOSE"
      },
      {
       "language": "nl",
-      "text": "301 - MARIE-JOSE"
+      "text": "MARIE-JOSE"
      },
      {
       "language": "fr",
-      "text": "301 - MARIE-JOSE"
+      "text": "MARIE-JOSE"
      }
     ],
     "station_id": "301"
@@ -6372,15 +6372,15 @@
     "name": [
      {
       "language": "en",
-      "text": "KAREL BOGAERD"
+      "text": "307 - KAREL BOGAERD"
      },
      {
       "language": "nl",
-      "text": "KAREL BOGAERD"
+      "text": "307 - KAREL BOGAERD"
      },
      {
       "language": "fr",
-      "text": "KAREL BOGAERD"
+      "text": "307 - KAREL BOGAERD"
      }
     ],
     "station_id": "307"
@@ -6477,15 +6477,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
      },
      {
       "language": "nl",
-      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
      },
      {
       "language": "fr",
-      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
      }
     ],
     "station_id": "312"
@@ -6624,15 +6624,15 @@
     "name": [
      {
       "language": "en",
-      "text": "UZ BRUSSEL"
+      "text": "320 - UZ BRUSSEL"
      },
      {
       "language": "nl",
-      "text": "UZ BRUSSEL"
+      "text": "320 - UZ BRUSSEL"
      },
      {
       "language": "fr",
-      "text": "UZ BRUSSEL"
+      "text": "320 - UZ BRUSSEL"
      }
     ],
     "station_id": "320"
@@ -6687,15 +6687,15 @@
     "name": [
      {
       "language": "en",
-      "text": "323 - CARENE / CARINA"
+      "text": "CARENE / CARINA"
      },
      {
       "language": "nl",
-      "text": "323 - CARENE / CARINA"
+      "text": "CARENE / CARINA"
      },
      {
       "language": "fr",
-      "text": "323 - CARENE / CARINA"
+      "text": "CARENE / CARINA"
      }
     ],
     "station_id": "323"
@@ -7233,15 +7233,15 @@
     "name": [
      {
       "language": "en",
-      "text": "FONSNY"
+      "text": "349 - FONSNY"
      },
      {
       "language": "nl",
-      "text": "FONSNY"
+      "text": "349 - FONSNY"
      },
      {
       "language": "fr",
-      "text": "FONSNY"
+      "text": "349 - FONSNY"
      }
     ],
     "station_id": "349"
@@ -7275,15 +7275,15 @@
     "name": [
      {
       "language": "en",
-      "text": "351 - ULB"
+      "text": "ULB"
      },
      {
       "language": "nl",
-      "text": "351 - ULB"
+      "text": "ULB"
      },
      {
       "language": "fr",
-      "text": "351 - ULB"
+      "text": "ULB"
      }
     ],
     "station_id": "351"
@@ -7338,15 +7338,15 @@
     "name": [
      {
       "language": "en",
-      "text": "TRIOMPHE / TRIOMF"
+      "text": "354 - TRIOMPHE / TRIOMF"
      },
      {
       "language": "nl",
-      "text": "TRIOMPHE / TRIOMF"
+      "text": "354 - TRIOMPHE / TRIOMF"
      },
      {
       "language": "fr",
-      "text": "TRIOMPHE / TRIOMF"
+      "text": "354 - TRIOMPHE / TRIOMF"
      }
     ],
     "station_id": "354"
@@ -7543,8 +7543,8 @@
    {
     "address": "BORNE ATELIER MECANOS SPL - CHAUSSÉE DE MONS 173 - SAINT-PIETERS-LEEUW",
     "capacity": 2,
-    "lat": 50.797869,
-    "lon": 4.289803,
+    "lat": 50.7978687517766,
+    "lon": 4.28980290893378,
     "name": [
      {
       "language": "en",
