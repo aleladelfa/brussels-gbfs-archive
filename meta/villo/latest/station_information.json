@@ -2,6 +2,8 @@
  "data": {
   "stations": [
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. de Tervueren 218 / Tervurenlaan 218",
     "capacity": 20,
     "lat": 50.836304,
@@ -23,6 +25,8 @@
     "station_id": "1"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ELOY - Rue Eloy / Eloystraat",
     "capacity": 25,
     "lat": 50.836151,
@@ -30,20 +34,22 @@
     "name": [
      {
       "language": "en",
-      "text": "002 - ELOY"
+      "text": "ELOY"
      },
      {
       "language": "nl",
-      "text": "002 - ELOY"
+      "text": "ELOY"
      },
      {
       "language": "fr",
-      "text": "002 - ELOY"
+      "text": "ELOY"
      }
     ],
     "station_id": "2"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PORTE DE FLANDRE/VLAAMSEPOORT - BLD DE NIEUPORT/NIEUWPOORTLAAN 1",
     "capacity": 21,
     "lat": 50.853203,
@@ -65,6 +71,8 @@
     "station_id": "3"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JARDIN AUX FLEURS/BLOEMENHOF - PLACE DU JARDIN AUX FLEURS/BLOEMENHOFPLEIN - RUE DES 6 JETONS/ZES PENNIGENSTRAAT 71",
     "capacity": 20,
     "lat": 50.847865,
@@ -86,6 +94,8 @@
     "station_id": "4"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 44,
     "lat": 50.848893,
@@ -107,6 +117,8 @@
     "station_id": "5"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GARE CENTRALE/CENTRAAL STATION - BLD DE L'IMPERATRICE/KEIZERINLAAN",
     "capacity": 40,
     "lat": 50.845333,
@@ -128,6 +140,8 @@
     "station_id": "6"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "PARC/PARK - RUE ROYALE  (FACE N°66-68)/KONINGSSTRAAT (TEGENOVER N°66-68)",
     "capacity": 25,
     "lat": 50.846319,
@@ -149,6 +163,8 @@
     "station_id": "7"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. des Arts 24 / Kunstlaan 24",
     "capacity": 42,
     "lat": 50.845683,
@@ -170,6 +186,8 @@
     "station_id": "8"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Maurice Lemonnier 44 / Maurice Lemonnierlaan 44",
     "capacity": 35,
     "lat": 50.843974,
@@ -191,6 +209,8 @@
     "station_id": "9"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl de la Chapelle / Kapelleplein",
     "capacity": 20,
     "lat": 50.841345,
@@ -212,6 +232,8 @@
     "station_id": "10"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Rue de la Régence 20 / Regentschapsstraat 20",
     "capacity": 17,
     "lat": 50.8404045367738,
@@ -233,6 +255,8 @@
     "station_id": "11"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av Marnix / Marnixlaan 30",
     "capacity": 32,
     "lat": 50.840458,
@@ -254,6 +278,8 @@
     "station_id": "12"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Maurice Lemonnier / Maurice Lemonnierlaan 204",
     "capacity": 25,
     "lat": 50.840184,
@@ -275,6 +301,8 @@
     "station_id": "13"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "PORTE DE NAMUR/NAAMSEPOORT - BOULEVARD DE WATERLOO 2",
     "capacity": 42,
     "lat": 50.838816,
@@ -296,6 +324,8 @@
     "station_id": "14"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av de Tervuren / Tervurenlaan 171",
     "capacity": 25,
     "lat": 50.837036,
@@ -303,20 +333,22 @@
     "name": [
      {
       "language": "en",
-      "text": "015 - MONTGOMERY"
+      "text": "MONTGOMERY"
      },
      {
       "language": "nl",
-      "text": "015 - MONTGOMERY"
+      "text": "MONTGOMERY"
      },
      {
       "language": "fr",
-      "text": "015 - MONTGOMERY"
+      "text": "MONTGOMERY"
      }
     ],
     "station_id": "15"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "LOUISE/LOUIZA - PLACE LOUISE/LOUIZAPLEIN 53",
     "capacity": 40,
     "lat": 50.835968,
@@ -338,6 +370,8 @@
     "station_id": "16"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Sainte-Marie / Sint-Mariastraat 60",
     "capacity": 18,
     "lat": 50.855358,
@@ -359,6 +393,8 @@
     "station_id": "17"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GUTENBERG - Square Gutenberg (face n° 5) / Gutenbergsquare (tegenover n° 5)",
     "capacity": 25,
     "lat": 50.84771,
@@ -380,6 +416,8 @@
     "station_id": "18"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "PLACE MORICHAR / MORICHARPLEIN - Rue des Étudiants / Studentenstraat 32 - 34",
     "capacity": 20,
     "lat": 50.828046,
@@ -401,6 +439,8 @@
     "station_id": "19"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Rue Royale 14 / Koninklijkestraat 14",
     "capacity": 20,
     "lat": 50.843613,
@@ -422,6 +462,8 @@
     "station_id": "20"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DE BROUCKERE - PLACE DE BROUCKERE/DE BROUCKEREPLEIN",
     "capacity": 43,
     "lat": 50.85223,
@@ -443,6 +485,8 @@
     "station_id": "21"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd du Jardin Botanique / Kruidtuinlaan 3",
     "capacity": 23,
     "lat": 50.85587,
@@ -464,6 +508,8 @@
     "station_id": "22"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "AGORA - Place Agora / Agoraplein 120",
     "capacity": 19,
     "lat": 50.846331,
@@ -471,20 +517,22 @@
     "name": [
      {
       "language": "en",
-      "text": "023 - AGORA"
+      "text": "AGORA"
      },
      {
       "language": "nl",
-      "text": "023 - AGORA"
+      "text": "AGORA"
      },
      {
       "language": "fr",
-      "text": "023 - AGORA"
+      "text": "AGORA"
      }
     ],
     "station_id": "23"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Rogier / Rogierplein 1",
     "capacity": 36,
     "lat": 50.855268,
@@ -506,6 +554,8 @@
     "station_id": "24"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PORTE D'ANDERLECHT - BD DE L'ABATTOIR, 43-44",
     "capacity": 25,
     "lat": 50.845769,
@@ -527,6 +577,8 @@
     "station_id": "25"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VAN LINT - RUE VAN LINT/ VAN LINTSTRAAT 6 - 8",
     "capacity": 23,
     "lat": 50.839413,
@@ -548,6 +600,8 @@
     "station_id": "26"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "SQUARE ALBERT I / ALBERT I-SQUARE 25 - 26 - 27",
     "capacity": 25,
     "lat": 50.838733,
@@ -569,6 +623,8 @@
     "station_id": "27"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Mons 163 / Bergensesteenweg 163",
     "capacity": 27,
     "lat": 50.8420977072788,
@@ -590,6 +646,8 @@
     "station_id": "28"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.856584,
@@ -611,6 +669,8 @@
     "station_id": "29"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue de Laeken 109 / Lakensestraat 109",
     "capacity": 25,
     "lat": 50.853666,
@@ -618,20 +678,22 @@
     "name": [
      {
       "language": "en",
-      "text": "LAEKEN / LAKEN"
+      "text": "030 - LAEKEN / LAKEN"
      },
      {
       "language": "nl",
-      "text": "LAEKEN / LAKEN"
+      "text": "030 - LAEKEN / LAKEN"
      },
      {
       "language": "fr",
-      "text": "LAEKEN / LAKEN"
+      "text": "030 - LAEKEN / LAKEN"
      }
     ],
     "station_id": "30"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MUSEE DE LA BD/STRIPMUSEUM - BOULEVARD DE BERLAIMONT/DE BERLAIMONTLAAN",
     "capacity": 25,
     "lat": 50.850303,
@@ -653,27 +715,31 @@
     "station_id": "31"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Antoine Dansaert 64 / Antoine Dansaertstraat 64",
     "capacity": 35,
-    "lat": 50.850224,
-    "lon": 4.346137,
+    "lat": 50.8502235708238,
+    "lon": 4.34613673736941,
     "name": [
      {
       "language": "en",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "nl",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "fr",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      }
     ],
     "station_id": "32"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MORT SUBITE - RUE MONTAGNE AUX-HERBES-POTAGERES (FACE N° 7)/WARMOESBERG (TEGENOVER N°7)",
     "capacity": 25,
     "lat": 50.848701,
@@ -695,6 +761,8 @@
     "station_id": "33"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Anspach 190 / Anspachlaan 190",
     "capacity": 35,
     "lat": 50.84563,
@@ -716,6 +784,8 @@
     "station_id": "34"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.845814,
@@ -737,6 +807,8 @@
     "station_id": "35"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue du Lombard 42 / Lombardstraat 42",
     "capacity": 35,
     "lat": 50.845224,
@@ -758,6 +830,8 @@
     "station_id": "36"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "POELAERT - Place Poelaert / Poelaertplein 3",
     "capacity": 25,
     "lat": 50.83795,
@@ -779,6 +853,8 @@
     "station_id": "37"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JEU DE BALLE/VOSSENPLEIN - RUE BLAES/BLAESSTRAAT 135-141",
     "capacity": 19,
     "lat": 50.837912,
@@ -786,20 +862,22 @@
     "name": [
      {
       "language": "en",
-      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
+      "text": "JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "nl",
-      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
+      "text": "JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "fr",
-      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
+      "text": "JEU DE BALLE / VOSSENPLEIN"
      }
     ],
     "station_id": "38"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de Waterloo / Waterloolaan 96",
     "capacity": 25,
     "lat": 50.834237,
@@ -821,6 +899,8 @@
     "station_id": "39"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PORTE DE HAL/HALLEPOORT - BOULEVARD DU MIDI/ZUIDLAAN 142",
     "capacity": 25,
     "lat": 50.833931,
@@ -828,20 +908,22 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE DE HAL / HALLEPOORT"
+      "text": "040 - PORTE DE HAL / HALLEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE DE HAL / HALLEPOORT"
+      "text": "040 - PORTE DE HAL / HALLEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE DE HAL / HALLEPOORT"
+      "text": "040 - PORTE DE HAL / HALLEPOORT"
      }
     ],
     "station_id": "40"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "SAINT-ROCH / SINT-ROCHUS - Chau. d'Anvers / Antwerpselaan 37",
     "capacity": 24,
     "lat": 50.859302,
@@ -863,6 +945,8 @@
     "station_id": "41"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de l'Abattoir 7 / Slachthuislaan 7",
     "capacity": 25,
     "lat": 50.84851,
@@ -870,20 +954,22 @@
     "name": [
      {
       "language": "en",
-      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "nl",
-      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "fr",
-      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
      }
     ],
     "station_id": "42"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JOSEPH II/JOZEF II - RUE JOSEPH II/JOZEF II-STRAAT",
     "capacity": 25,
     "lat": 50.845256,
@@ -905,6 +991,8 @@
     "station_id": "43"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.841707,
@@ -926,6 +1014,8 @@
     "station_id": "44"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "STEPHANIE / STEFANIA - Av. Louise / Louizalaan 61A-63-65",
     "capacity": 25,
     "lat": 50.83308,
@@ -947,6 +1037,8 @@
     "station_id": "45"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ALBERTINE/ALBERTINA - BLD DE L'EMPEREUR/KEIZERSLAAN 3",
     "capacity": 24,
     "lat": 50.843892,
@@ -968,6 +1060,8 @@
     "station_id": "46"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Quai à la Chaux / Kalkkaai 1",
     "capacity": 20,
     "lat": 50.854714,
@@ -989,6 +1083,8 @@
     "station_id": "47"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Rue Royale / Koningstraat 140",
     "capacity": 23,
     "lat": 50.849358,
@@ -996,20 +1092,22 @@
     "name": [
      {
       "language": "en",
-      "text": "CONGRES"
+      "text": "048 - CONGRES"
      },
      {
       "language": "nl",
-      "text": "CONGRES"
+      "text": "048 - CONGRES"
      },
      {
       "language": "fr",
-      "text": "CONGRES"
+      "text": "048 - CONGRES"
      }
     ],
     "station_id": "48"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "WILLEBROECK / WILLEBROEK - Quai de Willebroeck / Willebroekkaai 22",
     "capacity": 25,
     "lat": 50.8615,
@@ -1017,20 +1115,22 @@
     "name": [
      {
       "language": "en",
-      "text": "WILLEBROECK / WILLEBROEK"
+      "text": "049 - WILLEBROECK / WILLEBROEK"
      },
      {
       "language": "nl",
-      "text": "WILLEBROECK / WILLEBROEK"
+      "text": "049 - WILLEBROECK / WILLEBROEK"
      },
      {
       "language": "fr",
-      "text": "WILLEBROECK / WILLEBROEK"
+      "text": "049 - WILLEBROECK / WILLEBROEK"
      }
     ],
     "station_id": "49"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Léopold II 119 / Leopold II-laan 119",
     "capacity": 25,
     "lat": 50.860862,
@@ -1052,6 +1152,8 @@
     "station_id": "50"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue d'Angleterre 2 / Engelandstraat 2",
     "capacity": 25,
     "lat": 50.835699,
@@ -1073,6 +1175,8 @@
     "station_id": "51"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.859212,
@@ -1094,6 +1198,8 @@
     "station_id": "52"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Ernest Blerot / Ernest Blerotstraat 1",
     "capacity": 40,
     "lat": 50.837499,
@@ -1115,6 +1221,8 @@
     "station_id": "53"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Picard 3 / Picardstraat 3",
     "capacity": 39,
     "lat": 50.863445,
@@ -1136,6 +1244,8 @@
     "station_id": "54"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Galilée / Galileelaan",
     "capacity": 25,
     "lat": 50.853248,
@@ -1157,6 +1267,8 @@
     "station_id": "55"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ARCHIMEDE / ARCHIMEDES - RUE ARCHIMEDE/ARCHIMEDESSTRAAT 58-64",
     "capacity": 25,
     "lat": 50.845817,
@@ -1178,6 +1290,8 @@
     "station_id": "56"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "MADOU - Av. des Arts / Kunstlaan 1 - 2",
     "capacity": 24,
     "lat": 50.848712,
@@ -1185,20 +1299,22 @@
     "name": [
      {
       "language": "en",
-      "text": "MADOU"
+      "text": "057 - MADOU"
      },
      {
       "language": "nl",
-      "text": "MADOU"
+      "text": "057 - MADOU"
      },
      {
       "language": "fr",
-      "text": "MADOU"
+      "text": "057 - MADOU"
      }
     ],
     "station_id": "57"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GARE DU NORD/NOORDSTATION - PLACE DU NORD / NOORDPLAATS",
     "capacity": 43,
     "lat": 50.859181,
@@ -1220,6 +1336,8 @@
     "station_id": "58"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Willems / Willemstraat 2",
     "capacity": 24,
     "lat": 50.849681,
@@ -1227,20 +1345,22 @@
     "name": [
      {
       "language": "en",
-      "text": "PLACE ST-JOSSE / ST-JOOSTPLEIN"
+      "text": "059 - PLACE ST-JOSSE / ST-JOOSTPLEIN"
      },
      {
       "language": "nl",
-      "text": "PLACE ST-JOSSE / ST-JOOSTPLEIN"
+      "text": "059 - PLACE ST-JOSSE / ST-JOOSTPLEIN"
      },
      {
       "language": "fr",
-      "text": "PLACE ST-JOSSE / ST-JOOSTPLEIN"
+      "text": "059 - PLACE ST-JOSSE / ST-JOOSTPLEIN"
      }
     ],
     "station_id": "59"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Saint-Lazare 5 / Sint-Lazarusplein 5",
     "capacity": 14,
     "lat": 50.857385,
@@ -1262,6 +1382,8 @@
     "station_id": "60"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MAELBEEK/MAALBEEK - CHAUSSEE D'ETTERBEEK/ETTERBEEKSESTEENWEG 15",
     "capacity": 35,
     "lat": 50.843836,
@@ -1283,6 +1405,8 @@
     "station_id": "61"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CORTENBERGH / KORTENBERG - AVENUE D'AUDERGHEM 1 - 9 /OUDERGHEMLAAN 1-9",
     "capacity": 35,
     "lat": 50.84177,
@@ -1304,6 +1428,8 @@
     "station_id": "62"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "JULES CESAR - AVENUE DE TERVUREN DEVANT / TERVURENLAAN VOOR 278",
     "capacity": 20,
     "lat": 50.834705,
@@ -1325,6 +1451,8 @@
     "station_id": "63"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VETERINAIRES/VEEARTSEN - RUE DE FRANCE / FRANKRIJKSTRAAT",
     "capacity": 25,
     "lat": 50.832749,
@@ -1332,20 +1460,22 @@
     "name": [
      {
       "language": "en",
-      "text": "064 - VETERINAIRES / VEEARTSEN"
+      "text": "VETERINAIRES / VEEARTSEN"
      },
      {
       "language": "nl",
-      "text": "064 - VETERINAIRES / VEEARTSEN"
+      "text": "VETERINAIRES / VEEARTSEN"
      },
      {
       "language": "fr",
-      "text": "064 - VETERINAIRES / VEEARTSEN"
+      "text": "VETERINAIRES / VEEARTSEN"
      }
     ],
     "station_id": "64"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Waterloo 65 / Waterloosesteenweg 65",
     "capacity": 25,
     "lat": 50.829985,
@@ -1353,20 +1483,22 @@
     "name": [
      {
       "language": "en",
-      "text": "PARVIS DE ST-GILLES / ST-GILLISVOORPLEIN"
+      "text": "065 - PARVIS DE ST-GILLES / ST-GILLISVOORPLEIN"
      },
      {
       "language": "nl",
-      "text": "PARVIS DE ST-GILLES / ST-GILLISVOORPLEIN"
+      "text": "065 - PARVIS DE ST-GILLES / ST-GILLISVOORPLEIN"
      },
      {
       "language": "fr",
-      "text": "PARVIS DE ST-GILLES / ST-GILLISVOORPLEIN"
+      "text": "065 - PARVIS DE ST-GILLES / ST-GILLISVOORPLEIN"
      }
     ],
     "station_id": "65"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "SCHUMAN - RUE DE LA LOI 170",
     "capacity": 40,
     "lat": 50.843359,
@@ -1388,6 +1520,8 @@
     "station_id": "66"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "PARC CINQUANTENAIRE/JUBELPARK - AVENUE D'AUDERGHEM/OUDERGEMSESTEENWEG 45",
     "capacity": 35,
     "lat": 50.83975,
@@ -1409,6 +1543,8 @@
     "station_id": "67"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JEAN REY - PLACE JEAN REY/JEAN REYPLAATS",
     "capacity": 33,
     "lat": 50.840282,
@@ -1430,6 +1566,8 @@
     "station_id": "68"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "LESBROUSSART - AVENUE LOUISE/LOUIZALAAN 192",
     "capacity": 29,
     "lat": 50.827577,
@@ -1451,6 +1589,8 @@
     "station_id": "69"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "AURORE / DAGERAAD - Av. Louise / Louizalaan 440",
     "capacity": 25,
     "lat": 50.818113,
@@ -1458,20 +1598,22 @@
     "name": [
      {
       "language": "en",
-      "text": "070 - AURORE / DAGERAAD"
+      "text": "AURORE / DAGERAAD"
      },
      {
       "language": "nl",
-      "text": "070 - AURORE / DAGERAAD"
+      "text": "AURORE / DAGERAAD"
      },
      {
       "language": "fr",
-      "text": "070 - AURORE / DAGERAAD"
+      "text": "AURORE / DAGERAAD"
      }
     ],
     "station_id": "70"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Louise 525 / Louizalaan 525",
     "capacity": 22,
     "lat": 50.815019,
@@ -1493,6 +1635,8 @@
     "station_id": "71"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "ULB SOLBOSCH / VUB SOLBOSCH - AV. F.ROOSEVELT/F.ROOSEVELTLAAN 19",
     "capacity": 24,
     "lat": 50.812489,
@@ -1514,6 +1658,8 @@
     "station_id": "72"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Louise 300 / Louizalaan 300",
     "capacity": 25,
     "lat": 50.823898,
@@ -1535,6 +1681,8 @@
     "station_id": "73"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PLACE LOIX / LOIXPLEIN - Rue Berckmans / Berckmansstraat 78 - 84",
     "capacity": 24,
     "lat": 50.831936,
@@ -1556,6 +1704,8 @@
     "station_id": "74"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GENERAL BARON / GENERAAL BARON - Av. du Parc / Parklaan 51 - 55",
     "capacity": 25,
     "lat": 50.825888,
@@ -1563,20 +1713,22 @@
     "name": [
      {
       "language": "en",
-      "text": "075 - GENERAL BARON / GENERAAL BARON"
+      "text": "GENERAL BARON / GENERAAL BARON"
      },
      {
       "language": "nl",
-      "text": "075 - GENERAL BARON / GENERAAL BARON"
+      "text": "GENERAL BARON / GENERAAL BARON"
      },
      {
       "language": "fr",
-      "text": "075 - GENERAL BARON / GENERAAL BARON"
+      "text": "GENERAL BARON / GENERAAL BARON"
      }
     ],
     "station_id": "75"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Paul Dejaer 31 / Paul Dejaerlaan 31",
     "capacity": 25,
     "lat": 50.825749,
@@ -1598,6 +1750,8 @@
     "station_id": "76"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "PAUL JANSON - CHAUSSEE DE CHARLEROI/ CHARLEROISESTEENWEG 159",
     "capacity": 25,
     "lat": 50.827399,
@@ -1619,6 +1773,8 @@
     "station_id": "77"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DUCPETIAUX - CHAUSSEE DE WATERLOO/ WATERLOOSESTEENWEG 376 - 370",
     "capacity": 25,
     "lat": 50.823699,
@@ -1640,6 +1796,8 @@
     "station_id": "78"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "LOI/WET - RUE D'ARLON/STRAAT 120",
     "capacity": 22,
     "lat": 50.84413,
@@ -1661,6 +1819,8 @@
     "station_id": "79"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "CERES - AV. F. ROOSEVELT/F. ROOSEVELTLAAN, 14",
     "capacity": 20,
     "lat": 50.814852,
@@ -1682,6 +1842,8 @@
     "station_id": "80"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PONT BOCKSTAEL / BRUG BOCKSTAEL - Bd Emile Bockstael / Emile Bockstaellaan 5",
     "capacity": 25,
     "lat": 50.870259,
@@ -1703,6 +1865,8 @@
     "station_id": "81"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.872811,
@@ -1724,6 +1888,8 @@
     "station_id": "82"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Léopold II 280 / Leopold II-laan 280",
     "capacity": 26,
     "lat": 50.86284,
@@ -1745,6 +1911,8 @@
     "station_id": "83"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "SAINTE-ANNE / SINT-ANNA - Rue de l'Église Sainte-Anne / Sint-Annakerkstraat 116",
     "capacity": 20,
     "lat": 50.85896,
@@ -1766,27 +1934,31 @@
     "station_id": "84"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ETANGS NOIRS / ZWARTE VIJVERS - Chau. de Gand / Gentsesteenweg 182",
     "capacity": 25,
-    "lat": 50.8572655240874,
-    "lon": 4.33236837868758,
+    "lat": 50.857266,
+    "lon": 4.332368,
     "name": [
      {
       "language": "en",
-      "text": "085 - ETANGS NOIRS / ZWARTE VIJVERS"
+      "text": "ETANGS NOIRS / ZWARTE VIJVERS"
      },
      {
       "language": "nl",
-      "text": "085 - ETANGS NOIRS / ZWARTE VIJVERS"
+      "text": "ETANGS NOIRS / ZWARTE VIJVERS"
      },
      {
       "language": "fr",
-      "text": "085 - ETANGS NOIRS / ZWARTE VIJVERS"
+      "text": "ETANGS NOIRS / ZWARTE VIJVERS"
      }
     ],
     "station_id": "85"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Wemmel / Wemmelsesteenweg 102",
     "capacity": 25,
     "lat": 50.876195,
@@ -1794,20 +1966,22 @@
     "name": [
      {
       "language": "en",
-      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      },
      {
       "language": "nl",
-      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      },
      {
       "language": "fr",
-      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      }
     ],
     "station_id": "86"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MIROIR / SPIEGEL - Av. de Laeken (face 36) / Lakense Laan (tegenover 36)",
     "capacity": 25,
     "lat": 50.871391,
@@ -1829,6 +2003,8 @@
     "station_id": "87"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "WOESTE - AVENUE NOTRE DAME DE LOURDES / ONZE-LIEVE-VROUW VAN LOURDESLAAN",
     "capacity": 25,
     "lat": 50.873354,
@@ -1850,6 +2026,8 @@
     "station_id": "88"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. de Levis Mirepoix 100 / de Levis Mirepoixlaan 100",
     "capacity": 25,
     "lat": 50.87106,
@@ -1871,6 +2049,8 @@
     "station_id": "89"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "BROUSTIN - AV DE JETTE/ JETSELAAN 73 - 81",
     "capacity": 17,
     "lat": 50.867448,
@@ -1892,6 +2072,8 @@
     "station_id": "90"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Place Werrie / Werrieplein 24",
     "capacity": 25,
     "lat": 50.867773,
@@ -1913,6 +2095,8 @@
     "station_id": "91"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "LENOIR - BLD DE SMET DE NAEYER/DE SMET DE NAEYERLAAN 187 - 189",
     "capacity": 24,
     "lat": 50.875826,
@@ -1934,6 +2118,8 @@
     "station_id": "92"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CLOVIS - CHAUSSEE DE LOUVAIN - LEUVENSESTEENWEG 260-264",
     "capacity": 19,
     "lat": 50.850333,
@@ -1955,6 +2141,8 @@
     "station_id": "93"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DUCHESSE DE BRABANT / HERTOGIN VAN BRABANT - Rue de Birmingham / Birminghamstraat",
     "capacity": 20,
     "lat": 50.849215,
@@ -1976,6 +2164,8 @@
     "station_id": "94"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PLACE BOCKSTAEL / BOCKSTAELPLAATS - Bd Emile Bockstael / Emile Bockstaellaan 254",
     "capacity": 25,
     "lat": 50.87808,
@@ -1997,6 +2187,8 @@
     "station_id": "95"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Roi Albert II / Koning Albert II-laan 37",
     "capacity": 25,
     "lat": 50.863875,
@@ -2018,6 +2210,8 @@
     "station_id": "96"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av du Karreveld / Karreveldlaan 1",
     "capacity": 25,
     "lat": 50.858058,
@@ -2039,6 +2233,8 @@
     "station_id": "97"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CIMETIERE / KERKHOF - Bd Mettewie 40 x Chau. de Gand / Mettewielaan 40 x Gentsesteenweg",
     "capacity": 20,
     "lat": 50.85904,
@@ -2060,6 +2256,8 @@
     "station_id": "98"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Bd du Jubilé / Jubelfeestlaan 79",
     "capacity": 25,
     "lat": 50.864992,
@@ -2067,20 +2265,22 @@
     "name": [
      {
       "language": "en",
-      "text": "099 - JUBILE / JUBELFEEST"
+      "text": "JUBILE / JUBELFEEST"
      },
      {
       "language": "nl",
-      "text": "099 - JUBILE / JUBELFEEST"
+      "text": "JUBILE / JUBELFEEST"
      },
      {
       "language": "fr",
-      "text": "099 - JUBILE / JUBELFEEST"
+      "text": "JUBILE / JUBELFEEST"
      }
     ],
     "station_id": "99"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Rue de Trèves 26 / Trierstraat 26",
     "capacity": 44,
     "lat": 50.838411,
@@ -2102,6 +2302,8 @@
     "station_id": "100"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Zellik / Zelliksesteenweg 4",
     "capacity": 25,
     "lat": 50.869204,
@@ -2123,6 +2325,8 @@
     "station_id": "101"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Wavre / Waversesteenweg 229",
     "capacity": 25,
     "lat": 50.83579,
@@ -2130,20 +2334,22 @@
     "name": [
      {
       "language": "en",
-      "text": "MUSEUM"
+      "text": "102 - MUSEUM"
      },
      {
       "language": "nl",
-      "text": "MUSEUM"
+      "text": "102 - MUSEUM"
      },
      {
       "language": "fr",
-      "text": "MUSEUM"
+      "text": "102 - MUSEUM"
      }
     ],
     "station_id": "102"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue du Prince Albert / Prins Albertstraat 9",
     "capacity": 20,
     "lat": 50.83479,
@@ -2151,20 +2357,22 @@
     "name": [
      {
       "language": "en",
-      "text": "103 - ERNEST SOLVAY"
+      "text": "ERNEST SOLVAY"
      },
      {
       "language": "nl",
-      "text": "103 - ERNEST SOLVAY"
+      "text": "ERNEST SOLVAY"
      },
      {
       "language": "fr",
-      "text": "103 - ERNEST SOLVAY"
+      "text": "ERNEST SOLVAY"
      }
     ],
     "station_id": "103"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.833304,
@@ -2186,6 +2394,8 @@
     "station_id": "104"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chau. d'Ixelles 260 / Elsensesteenweg 260",
     "capacity": 20,
     "lat": 50.830077,
@@ -2207,6 +2417,8 @@
     "station_id": "105"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. de la Couronne / Kroonlaan 94",
     "capacity": 25,
     "lat": 50.830012,
@@ -2228,6 +2440,8 @@
     "station_id": "106"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DEFACQZ - RUE DEFACQZ/ DEFACQZSTRAAT 60",
     "capacity": 25,
     "lat": 50.827652,
@@ -2235,20 +2449,22 @@
     "name": [
      {
       "language": "en",
-      "text": "107 - DEFACQZ"
+      "text": "DEFACQZ"
      },
      {
       "language": "nl",
-      "text": "107 - DEFACQZ"
+      "text": "DEFACQZ"
      },
      {
       "language": "fr",
-      "text": "107 - DEFACQZ"
+      "text": "DEFACQZ"
      }
     ],
     "station_id": "107"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Eugène Flagey 10 / Eugène Flageyplein 10",
     "capacity": 35,
     "lat": 50.828012,
@@ -2270,6 +2486,8 @@
     "station_id": "108"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue de l'Aqueduc 113 / Aquaductstraat 113",
     "capacity": 18,
     "lat": 50.824048,
@@ -2291,6 +2509,8 @@
     "station_id": "109"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "RODIN - AVENUE DE LA COURONNE (DEVANT 145 D) / KROONLAAN (N° 145 D)",
     "capacity": 22,
     "lat": 50.826992,
@@ -2312,6 +2532,8 @@
     "station_id": "110"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd du Souverain / Vorstlaan 275",
     "capacity": 25,
     "lat": 50.827831,
@@ -2333,6 +2555,8 @@
     "station_id": "111"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chaussée de Waterloo / Waterloosesteenweg 442",
     "capacity": 18,
     "lat": 50.821567,
@@ -2354,6 +2578,8 @@
     "station_id": "112"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ABBAYE DE LA CAMBRE/ABDIJ TER KAMEREN - AVENUE EMILE DURAY (FACE AU N° 2) /EMILE DURAYLAAN (TEGENOVER N° 2)",
     "capacity": 20,
     "lat": 50.820042,
@@ -2375,6 +2601,8 @@
     "station_id": "113"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. des Saisons / Jaargetijdenlaan 2",
     "capacity": 25,
     "lat": 50.820391,
@@ -2396,6 +2624,8 @@
     "station_id": "114"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. de la Petite Suisse 17 / Klein-Zwitserlandplein 17",
     "capacity": 24,
     "lat": 50.817807,
@@ -2417,6 +2647,8 @@
     "station_id": "115"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de la Plaine / Pleinlaan (ULB accès 2)",
     "capacity": 25,
     "lat": 50.818253,
@@ -2424,20 +2656,22 @@
     "name": [
      {
       "language": "en",
-      "text": "116 - ULB PLAINE"
+      "text": "ULB PLAINE"
      },
      {
       "language": "nl",
-      "text": "116 - ULB PLAINE"
+      "text": "ULB PLAINE"
      },
      {
       "language": "fr",
-      "text": "116 - ULB PLAINE"
+      "text": "ULB PLAINE"
      }
     ],
     "station_id": "116"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. de la Couronne / Kroonlaan 449",
     "capacity": 34,
     "lat": 50.816029,
@@ -2459,6 +2693,8 @@
     "station_id": "117"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "SCHWEITZER - PLACE DOCTEUR SCHWEITZER",
     "capacity": 25,
     "lat": 50.864622,
@@ -2480,6 +2716,8 @@
     "station_id": "118"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Jean Paquot /Jean Paquotstraat 46",
     "capacity": 20,
     "lat": 50.82559,
@@ -2501,6 +2739,8 @@
     "station_id": "119"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "BLYCKAERTS - PLACE RAYMOND BLYCKAERTS/RAYMOND BLYCKAERTSPLEIN",
     "capacity": 25,
     "lat": 50.832872,
@@ -2508,20 +2748,22 @@
     "name": [
      {
       "language": "en",
-      "text": "BLYCKAERTS"
+      "text": "120 - BLYCKAERTS"
      },
      {
       "language": "nl",
-      "text": "BLYCKAERTS"
+      "text": "120 - BLYCKAERTS"
      },
      {
       "language": "fr",
-      "text": "BLYCKAERTS"
+      "text": "120 - BLYCKAERTS"
      }
     ],
     "station_id": "120"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Guillaume Macau 121 / Guillaume Macaulaan 121",
     "capacity": 25,
     "lat": 50.823986,
@@ -2543,6 +2785,8 @@
     "station_id": "121"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Bd Général Jacques / Generaal Jacqueslaan",
     "capacity": 30,
     "lat": 50.822207,
@@ -2564,6 +2808,8 @@
     "station_id": "122"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chau. de Vleurgat 316 / Vleurgatsesteenweg  316",
     "capacity": 25,
     "lat": 50.817507,
@@ -2585,6 +2831,8 @@
     "station_id": "123"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "CHARLES GRAUX - CHAUSSEE DE WATERLOO (DEVANT N° 585 - 587)/ WATERLOOSESTEENWEG (N° 585 - 587)",
     "capacity": 25,
     "lat": 50.818283,
@@ -2592,20 +2840,22 @@
     "name": [
      {
       "language": "en",
-      "text": "CHARLES GRAUX"
+      "text": "124 - CHARLES GRAUX"
      },
      {
       "language": "nl",
-      "text": "CHARLES GRAUX"
+      "text": "124 - CHARLES GRAUX"
      },
      {
       "language": "fr",
-      "text": "CHARLES GRAUX"
+      "text": "124 - CHARLES GRAUX"
      }
     ],
     "station_id": "124"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "GEORGES BRUGMANN - PLACE GEORGES BRUGMANN/GEORGES BRUGMANNPLEIN N° 10 - 11",
     "capacity": 25,
     "lat": 50.817392,
@@ -2627,6 +2877,8 @@
     "station_id": "125"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "FABRY - BOULEVARD DE LA WOLUWE / WOLUWELAAN 28",
     "capacity": 25,
     "lat": 50.837288,
@@ -2648,6 +2900,8 @@
     "station_id": "126"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue des Deux Ponts / Tweebruggenstraat 4",
     "capacity": 18,
     "lat": 50.832194,
@@ -2655,20 +2909,22 @@
     "name": [
      {
       "language": "en",
-      "text": "127 - GRAY"
+      "text": "GRAY"
      },
      {
       "language": "nl",
-      "text": "127 - GRAY"
+      "text": "GRAY"
      },
      {
       "language": "fr",
-      "text": "127 - GRAY"
+      "text": "GRAY"
      }
     ],
     "station_id": "127"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. de Tervueren / Tervurenlaan (Jose de San Martin)",
     "capacity": 25,
     "lat": 50.832355,
@@ -2690,6 +2946,8 @@
     "station_id": "128"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd du Souverain 207 / Vorstlaan 207",
     "capacity": 23,
     "lat": 50.819448,
@@ -2711,6 +2969,8 @@
     "station_id": "130"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av Herrmann-Debroux x Chau. de Wavre / Herrmann Debrouxlaan x Waversesteenweg",
     "capacity": 25,
     "lat": 50.81329,
@@ -2718,20 +2978,22 @@
     "name": [
      {
       "language": "en",
-      "text": "JARDIN MASSART / MASSARTTUIN"
+      "text": "131 - JARDIN MASSART / MASSARTTUIN"
      },
      {
       "language": "nl",
-      "text": "JARDIN MASSART / MASSARTTUIN"
+      "text": "131 - JARDIN MASSART / MASSARTTUIN"
      },
      {
       "language": "fr",
-      "text": "JARDIN MASSART / MASSARTTUIN"
+      "text": "131 - JARDIN MASSART / MASSARTTUIN"
      }
     ],
     "station_id": "131"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Tervuren / Tervurenlaan 93A",
     "capacity": 19,
     "lat": 50.816338,
@@ -2739,20 +3001,22 @@
     "name": [
      {
       "language": "en",
-      "text": "132 - DEUX CHAUSSEES / TWEESTEENWEGEN"
+      "text": "DEUX CHAUSSEES / TWEESTEENWEGEN"
      },
      {
       "language": "nl",
-      "text": "132 - DEUX CHAUSSEES / TWEESTEENWEGEN"
+      "text": "DEUX CHAUSSEES / TWEESTEENWEGEN"
      },
      {
       "language": "fr",
-      "text": "132 - DEUX CHAUSSEES / TWEESTEENWEGEN"
+      "text": "DEUX CHAUSSEES / TWEESTEENWEGEN"
      }
     ],
     "station_id": "132"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. du Château / Kasteellaan 133",
     "capacity": 24,
     "lat": 50.866795,
@@ -2774,6 +3038,8 @@
     "station_id": "133"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. de Bastogne / Bastenakenplein",
     "capacity": 25,
     "lat": 50.862652,
@@ -2795,6 +3061,8 @@
     "station_id": "134"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Princesse Elisabeth / Prinses Elisabethlaan 24",
     "capacity": 25,
     "lat": 50.872343,
@@ -2816,6 +3084,8 @@
     "station_id": "135"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue du Pavillon / Paviljoenstraat 94",
     "capacity": 24,
     "lat": 50.869809,
@@ -2837,6 +3107,8 @@
     "station_id": "136"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Royale Sainte-Marie / Koninklijke Sinte-Mariastraat 243",
     "capacity": 25,
     "lat": 50.86661,
@@ -2858,6 +3130,8 @@
     "station_id": "137"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "HOUFFALIZE - Rue de Jérusalem / Jerusalemstraat 85",
     "capacity": 20,
     "lat": 50.86511,
@@ -2879,6 +3153,8 @@
     "station_id": "138"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Liedts 38 / Liedtsplein 38",
     "capacity": 25,
     "lat": 50.863872,
@@ -2886,20 +3162,22 @@
     "name": [
      {
       "language": "en",
-      "text": "139 - LIEDTS"
+      "text": "LIEDTS"
      },
      {
       "language": "nl",
-      "text": "139 - LIEDTS"
+      "text": "LIEDTS"
      },
      {
       "language": "fr",
-      "text": "139 - LIEDTS"
+      "text": "LIEDTS"
      }
     ],
     "station_id": "139"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Paul Deschanel / Paul Deschanellaan 6",
     "capacity": 25,
     "lat": 50.862704,
@@ -2921,6 +3199,8 @@
     "station_id": "140"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue du Progrès / Vooruitgangstraat 80",
     "capacity": 42,
     "lat": 50.860754,
@@ -2942,6 +3222,8 @@
     "station_id": "141"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Rogier / Rogierlaan 267",
     "capacity": 24,
     "lat": 50.857319,
@@ -2963,6 +3245,8 @@
     "station_id": "142"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "RTL  - CHAUSSEE DE LOUVAIN (DVT 770)/ LEUVENSE STEENWEG (N° 770)",
     "capacity": 25,
     "lat": 50.857218,
@@ -2984,6 +3268,8 @@
     "station_id": "143"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Royale / Koningsstraat 259",
     "capacity": 25,
     "lat": 50.85778,
@@ -2991,20 +3277,22 @@
     "name": [
      {
       "language": "en",
-      "text": "SAINTE-MARIE / SINTE-MARIA"
+      "text": "144 - SAINTE-MARIE / SINTE-MARIA"
      },
      {
       "language": "nl",
-      "text": "SAINTE-MARIE / SINTE-MARIA"
+      "text": "144 - SAINTE-MARIE / SINTE-MARIA"
      },
      {
       "language": "fr",
-      "text": "SAINTE-MARIE / SINTE-MARIA"
+      "text": "144 - SAINTE-MARIE / SINTE-MARIA"
      }
     ],
     "station_id": "144"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Avenue Rogier / Rogierlaan 128",
     "capacity": 25,
     "lat": 50.859096,
@@ -3012,20 +3300,22 @@
     "name": [
      {
       "language": "en",
-      "text": "145 - COTEAUX / WIJNHEUVELEN"
+      "text": "COTEAUX / WIJNHEUVELEN"
      },
      {
       "language": "nl",
-      "text": "145 - COTEAUX / WIJNHEUVELEN"
+      "text": "COTEAUX / WIJNHEUVELEN"
      },
      {
       "language": "fr",
-      "text": "145 - COTEAUX / WIJNHEUVELEN"
+      "text": "COTEAUX / WIJNHEUVELEN"
      }
     ],
     "station_id": "145"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Léopold III x Av. Frans Courtens / Leopold III-laan x Frans Courtenslaan",
     "capacity": 25,
     "lat": 50.859243,
@@ -3047,6 +3337,8 @@
     "station_id": "146"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chaussée de Haecht 226 / Haachtsesteenweg 226",
     "capacity": 25,
     "lat": 50.861874,
@@ -3068,6 +3360,8 @@
     "station_id": "147"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Rogier 377 / Rogierlaan 377",
     "capacity": 22,
     "lat": 50.855629,
@@ -3089,6 +3383,8 @@
     "station_id": "148"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JULES LEBRUN - CHAUSSEE DE LOUVAIN (FACE 593) / LEUVENSE STEENWEG (TEGENOVER 593)",
     "capacity": 25,
     "lat": 50.856208,
@@ -3110,6 +3406,8 @@
     "station_id": "149"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Pl. Général Meiser / Generaal Meiserplein 3",
     "capacity": 25,
     "lat": 50.854654,
@@ -3131,6 +3429,8 @@
     "station_id": "150"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Louvain / Leuvensesteenweg 494",
     "capacity": 25,
     "lat": 50.853518,
@@ -3152,6 +3452,8 @@
     "station_id": "151"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Pl. Dailly 24 / Daillyplein 24",
     "capacity": 25,
     "lat": 50.852389,
@@ -3173,6 +3475,8 @@
     "station_id": "152"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Paul Deschanel / Paul Deschanellaan 260",
     "capacity": 25,
     "lat": 50.854128,
@@ -3180,20 +3484,22 @@
     "name": [
      {
       "language": "en",
-      "text": "153 - SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
+      "text": "SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
      },
      {
       "language": "nl",
-      "text": "153 - SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
+      "text": "SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
      },
      {
       "language": "fr",
-      "text": "153 - SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
+      "text": "SQUARE ARMAND STEURS / ARMAND STEURSSQUARE"
      }
     ],
     "station_id": "153"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Square Eugène Plasky / Eugène Plaskysquare 100",
     "capacity": 25,
     "lat": 50.851241,
@@ -3201,20 +3507,22 @@
     "name": [
      {
       "language": "en",
-      "text": "154 - PLASKY"
+      "text": "PLASKY"
      },
      {
       "language": "nl",
-      "text": "154 - PLASKY"
+      "text": "PLASKY"
      },
      {
       "language": "fr",
-      "text": "154 - PLASKY"
+      "text": "PLASKY"
      }
     ],
     "station_id": "154"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chau. de Wavre 1051 / Waversesteenweg 1051",
     "capacity": 25,
     "lat": 50.824953,
@@ -3236,6 +3544,8 @@
     "station_id": "155"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Pl. Jamblinne de Meux / Jamblinne de Meuxplein 44",
     "capacity": 25,
     "lat": 50.847158,
@@ -3243,20 +3553,22 @@
     "name": [
      {
       "language": "en",
-      "text": "156 - JAMBLINNE DE MEUX"
+      "text": "JAMBLINNE DE MEUX"
      },
      {
       "language": "nl",
-      "text": "156 - JAMBLINNE DE MEUX"
+      "text": "JAMBLINNE DE MEUX"
      },
      {
       "language": "fr",
-      "text": "156 - JAMBLINNE DE MEUX"
+      "text": "JAMBLINNE DE MEUX"
      }
     ],
     "station_id": "156"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Lambermont / Lambermontlaan 374",
     "capacity": 25,
     "lat": 50.863388,
@@ -3278,6 +3590,8 @@
     "station_id": "157"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Voltaire / Voltairelaan 6",
     "capacity": 24,
     "lat": 50.867955,
@@ -3285,20 +3599,22 @@
     "name": [
      {
       "language": "en",
-      "text": "158 - VAN YSENDYCK"
+      "text": "VAN YSENDYCK"
      },
      {
       "language": "nl",
-      "text": "158 - VAN YSENDYCK"
+      "text": "VAN YSENDYCK"
      },
      {
       "language": "fr",
-      "text": "158 - VAN YSENDYCK"
+      "text": "VAN YSENDYCK"
      }
     ],
     "station_id": "158"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. de la Reine 157 / Koninginnelaan 157",
     "capacity": 25,
     "lat": 50.869297,
@@ -3320,6 +3636,8 @@
     "station_id": "159"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Princesse Elisabeth / Prinses Elisabethplein 160",
     "capacity": 23,
     "lat": 50.877501,
@@ -3327,20 +3645,22 @@
     "name": [
      {
       "language": "en",
-      "text": "ELISA"
+      "text": "160 - ELISA"
      },
      {
       "language": "nl",
-      "text": "ELISA"
+      "text": "160 - ELISA"
      },
      {
       "language": "fr",
-      "text": "ELISA"
+      "text": "160 - ELISA"
      }
     ],
     "station_id": "160"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DEMOLDER - AVENUE EUGENE DEMOLDER / EUGENE DEMOLDERLAAN 68",
     "capacity": 25,
     "lat": 50.872592,
@@ -3362,6 +3682,8 @@
     "station_id": "161"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CHAZAL - AVENUE ERNEST CAMBIER (FACE 7)/ ERNEST CAMBIERLAAN (TEGENOVER 7)",
     "capacity": 25,
     "lat": 50.859112,
@@ -3383,6 +3705,8 @@
     "station_id": "163"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "KENNIS - BOULEVARD LAMBERMONT (20 M APRES 284)/LAMBERMONTLAAN   (20 M NA N° 284)",
     "capacity": 23,
     "lat": 50.867643,
@@ -3404,6 +3728,8 @@
     "station_id": "164"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de Smet de Naeyer 322 / De Smet de Naeyerlaan 322",
     "capacity": 20,
     "lat": 50.879668,
@@ -3425,6 +3751,8 @@
     "station_id": "165"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GC ESSEGEM - RUE AMELIE GOMAND 51- 45",
     "capacity": 25,
     "lat": 50.876205,
@@ -3446,6 +3774,8 @@
     "station_id": "166"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Charles Quint / Keizer Karellaan 129",
     "capacity": 22,
     "lat": 50.869032,
@@ -3467,6 +3797,8 @@
     "station_id": "167"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Josse Goffin / Josse Goffinlaan 125",
     "capacity": 25,
     "lat": 50.866379,
@@ -3488,6 +3820,8 @@
     "station_id": "168"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GEORGES EEKHOUD - AVENUE GEORGES EEKHOUD/GEORGES EEKHOUDLAAN 56",
     "capacity": 25,
     "lat": 50.877125,
@@ -3509,6 +3843,8 @@
     "station_id": "169"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "RIGA - SQUARE FRANCOIS RIGA / FRANCOIS RIGASQUARE",
     "capacity": 20,
     "lat": 50.87453,
@@ -3530,6 +3866,8 @@
     "station_id": "170"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Charles Malis / Charles Malisstraat 71 (parking piscine / parking zwembad)",
     "capacity": 25,
     "lat": 50.854789,
@@ -3537,20 +3875,22 @@
     "name": [
      {
       "language": "en",
-      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      },
      {
       "language": "nl",
-      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      },
      {
       "language": "fr",
-      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      }
     ],
     "station_id": "171"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "AEROPOLIS - CHAUSSEE D'HAECHT (FACE 586) / HAACHTSESTEENWEG (TEGENOVER 586)",
     "capacity": 25,
     "lat": 50.869764,
@@ -3572,6 +3912,8 @@
     "station_id": "172"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "BICHON - PLACE BICHON / BICHONPLEIN",
     "capacity": 24,
     "lat": 50.864656,
@@ -3593,6 +3935,8 @@
     "station_id": "173"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Brigade Piron / Brigade Pironlaan 80",
     "capacity": 22,
     "lat": 50.853947,
@@ -3614,6 +3958,8 @@
     "station_id": "174"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "BEEKKANT - BOULEVARD EDMOND MACHTENS / EDMOND MACHTENSLAAN",
     "capacity": 25,
     "lat": 50.854166,
@@ -3635,6 +3981,8 @@
     "station_id": "175"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Colonel Bourg / Kolonel Bourgstraat 106",
     "capacity": 25,
     "lat": 50.852356,
@@ -3656,6 +4004,8 @@
     "station_id": "176"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Rue du Noyer / Notelaarstraat 85",
     "capacity": 25,
     "lat": 50.849409,
@@ -3677,6 +4027,8 @@
     "station_id": "177"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Colonel Bourg x Bd Auguste Reyers / Kolonel Bourgstraat x Auguste Reyerslaan",
     "capacity": 22,
     "lat": 50.85043,
@@ -3698,6 +4050,8 @@
     "station_id": "178"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. de Tervueren / Tervurenlaan 17",
     "capacity": 44,
     "lat": 50.839217,
@@ -3719,6 +4073,8 @@
     "station_id": "179"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JOURDAN - RUE FROISSART (FACE 3 - 5) / FROISSARTSTRAAT (TEGENOVER 3 - 5)",
     "capacity": 25,
     "lat": 50.837726,
@@ -3740,6 +4096,8 @@
     "station_id": "180"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "LOUIS TITZ - AVENUE DE LA CHASSE/ JACHTLAAN 182 - 184",
     "capacity": 25,
     "lat": 50.835723,
@@ -3761,6 +4119,8 @@
     "station_id": "181"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "BOILEAU - BOULEVARD SAINT MICHEL / SINT-MICHIELSLAAN",
     "capacity": 25,
     "lat": 50.83168,
@@ -3782,6 +4142,8 @@
     "station_id": "182"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. des Casernes 4 / Kazernenlaan 4",
     "capacity": 25,
     "lat": 50.829928,
@@ -3803,6 +4165,8 @@
     "station_id": "183"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Philippe Baucq 36 / Philippe Baucqstraat 36",
     "capacity": 25,
     "lat": 50.831592,
@@ -3824,6 +4188,8 @@
     "station_id": "184"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Père de Deken / Pater de Dekenstraat 40",
     "capacity": 25,
     "lat": 50.835797,
@@ -3845,6 +4211,8 @@
     "station_id": "185"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Gand / Gentsesteenweg 1033",
     "capacity": 17,
     "lat": 50.861783,
@@ -3866,6 +4234,8 @@
     "station_id": "186"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Louis Schmidt / Louis Schmidtlaan 2",
     "capacity": 25,
     "lat": 50.826603,
@@ -3887,6 +4257,8 @@
     "station_id": "187"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "OSSEGHEM -  AVENUE MAHATMA GANDHI/ MAHATMA GANDHILAAN 10",
     "capacity": 24,
     "lat": 50.857235,
@@ -3908,6 +4280,8 @@
     "station_id": "188"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Van Meyel / Van Meyelplein",
     "capacity": 17,
     "lat": 50.836924,
@@ -3929,6 +4303,8 @@
     "station_id": "189"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Place Terdelt / Teldertplein 6",
     "capacity": 22,
     "lat": 50.867904,
@@ -3950,6 +4326,8 @@
     "station_id": "190"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ARTAN - RUE CLAYS",
     "capacity": 24,
     "lat": 50.853973,
@@ -3971,6 +4349,8 @@
     "station_id": "191"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Delaunoy 67 x Rue de l'Éléphant 109 / Delaunoystraat 67 x Olifantstraat 109",
     "capacity": 25,
     "lat": 50.851562,
@@ -3992,6 +4372,8 @@
     "station_id": "192"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Ninove / Ninoofsesteenweg 203",
     "capacity": 30,
     "lat": 50.848866,
@@ -4013,6 +4395,8 @@
     "station_id": "193"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "AVENUE HOUBA DE STROOPER LAAN 30-32",
     "capacity": 25,
     "lat": 50.885885,
@@ -4034,6 +4418,8 @@
     "station_id": "194"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Joseph Bracops 250 / Joseph Bracopslaan 250",
     "capacity": 26,
     "lat": 50.838356,
@@ -4055,6 +4441,8 @@
     "station_id": "195"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chau. de Ninove 627 / Ninoofsesteenweg 627",
     "capacity": 25,
     "lat": 50.846874,
@@ -4062,20 +4450,22 @@
     "name": [
      {
       "language": "en",
-      "text": "196 - PRINCE DE LIEGE / PRINS VAN LUIK"
+      "text": "PRINCE DE LIEGE / PRINS VAN LUIK"
      },
      {
       "language": "nl",
-      "text": "196 - PRINCE DE LIEGE / PRINS VAN LUIK"
+      "text": "PRINCE DE LIEGE / PRINS VAN LUIK"
      },
      {
       "language": "fr",
-      "text": "196 - PRINCE DE LIEGE / PRINS VAN LUIK"
+      "text": "PRINCE DE LIEGE / PRINS VAN LUIK"
      }
     ],
     "station_id": "196"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DE SMET - PLACE HENRI DE SMET / HENRI DE SMETPLEIN",
     "capacity": 25,
     "lat": 50.848255,
@@ -4097,6 +4487,8 @@
     "station_id": "197"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.847649,
@@ -4118,6 +4510,8 @@
     "station_id": "198"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Bd Félix Paulsen / Félix Paulsenlaan 5",
     "capacity": 15,
     "lat": 50.843693,
@@ -4139,6 +4533,8 @@
     "station_id": "199"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Square des Vétérans Coloniaux / Square der Koloniale Veteranen 8",
     "capacity": 25,
     "lat": 50.844006,
@@ -4160,6 +4556,8 @@
     "station_id": "200"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Bd Maria Groeninckx-De May 26 / Maria Groeninckx-De Maylaan 26",
     "capacity": 25,
     "lat": 50.8414,
@@ -4167,20 +4565,22 @@
     "name": [
      {
       "language": "en",
-      "text": "PETERBOS"
+      "text": "201 - PETERBOS"
      },
      {
       "language": "nl",
-      "text": "PETERBOS"
+      "text": "201 - PETERBOS"
      },
      {
       "language": "fr",
-      "text": "PETERBOS"
+      "text": "201 - PETERBOS"
      }
     ],
     "station_id": "201"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue de Birmingham 341 / Birminghamstraat 341",
     "capacity": 21,
     "lat": 50.840217,
@@ -4202,6 +4602,8 @@
     "station_id": "202"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Prince de Liège / Prins van Luiklaan 218",
     "capacity": 15,
     "lat": 50.84045,
@@ -4209,20 +4611,22 @@
     "name": [
      {
       "language": "en",
-      "text": "203 - DEMOSTHENE"
+      "text": "DEMOSTHENE"
      },
      {
       "language": "nl",
-      "text": "203 - DEMOSTHENE"
+      "text": "DEMOSTHENE"
      },
      {
       "language": "fr",
-      "text": "203 - DEMOSTHENE"
+      "text": "DEMOSTHENE"
      }
     ],
     "station_id": "203"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.837326,
@@ -4244,6 +4648,8 @@
     "station_id": "204"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. De Linde 21 / Lindeplein 21",
     "capacity": 20,
     "lat": 50.835503,
@@ -4251,20 +4657,22 @@
     "name": [
      {
       "language": "en",
-      "text": "DE LINDE"
+      "text": "205 - DE LINDE"
      },
      {
       "language": "nl",
-      "text": "DE LINDE"
+      "text": "205 - DE LINDE"
      },
      {
       "language": "fr",
-      "text": "DE LINDE"
+      "text": "205 - DE LINDE"
      }
     ],
     "station_id": "205"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Cours Saint-Guidon 7 / Sint-Guidocorso 7",
     "capacity": 25,
     "lat": 50.834929,
@@ -4272,20 +4680,22 @@
     "name": [
      {
       "language": "en",
-      "text": "SAINT-GUIDON / SINT-GUIDO"
+      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
      },
      {
       "language": "nl",
-      "text": "SAINT-GUIDON / SINT-GUIDO"
+      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
      },
      {
       "language": "fr",
-      "text": "SAINT-GUIDON / SINT-GUIDO"
+      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
      }
     ],
     "station_id": "206"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Mons 591 / Bergensesteenweg 591",
     "capacity": 25,
     "lat": 50.83362,
@@ -4307,6 +4717,8 @@
     "station_id": "207"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MELBA - AV NELLIE MELBA (FACE 1 a 9) / NELLIE MELBALAAN (TEGENOVER 1 tot 9)",
     "capacity": 25,
     "lat": 50.832565,
@@ -4328,6 +4740,8 @@
     "station_id": "208"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VEEWEYDE / VEEWEIDE - BD THEO LAMBERT (FACE 5 a 9) / THEO LAMBERTLAAN (TEGENOVER ( tot 9)",
     "capacity": 25,
     "lat": 50.828602,
@@ -4349,6 +4763,8 @@
     "station_id": "209"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Charles De Tollenaere 58 / Charles De Tollenaerelaan 58",
     "capacity": 25,
     "lat": 50.827873,
@@ -4370,6 +4786,8 @@
     "station_id": "210"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Mons 1284 / Bergensesteenweg 1284",
     "capacity": 22,
     "lat": 50.816704,
@@ -4391,6 +4809,8 @@
     "station_id": "211"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "THEO LAMBERT - BD THEO LAMBERT (FACE 66) / THEO LAMBERT LAAN (TEGENOVER 66)",
     "capacity": 25,
     "lat": 50.82701,
@@ -4412,6 +4832,8 @@
     "station_id": "212"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Mons / Bergensesteenweg 1110, 1070 Anderlecht",
     "capacity": 15,
     "lat": 50.821018,
@@ -4433,6 +4855,8 @@
     "station_id": "213"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Emile Gryson 6 / Emile Grysonlaan 6",
     "capacity": 30,
     "lat": 50.815942,
@@ -4454,6 +4878,8 @@
     "station_id": "214"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.836864,
@@ -4475,6 +4901,8 @@
     "station_id": "215"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Mons 843 / Bergensesteenweg 843",
     "capacity": 25,
     "lat": 50.828873,
@@ -4482,20 +4910,22 @@
     "name": [
      {
       "language": "en",
-      "text": "216 - ARISTIDE BRIAND"
+      "text": "ARISTIDE BRIAND"
      },
      {
       "language": "nl",
-      "text": "216 - ARISTIDE BRIAND"
+      "text": "ARISTIDE BRIAND"
      },
      {
       "language": "fr",
-      "text": "216 - ARISTIDE BRIAND"
+      "text": "ARISTIDE BRIAND"
      }
     ],
     "station_id": "216"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Bizet 15 / Bizetplein 15",
     "capacity": 23,
     "lat": 50.82496,
@@ -4517,6 +4947,8 @@
     "station_id": "217"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DELACROIX - RUE DE BIRMINGHAM 96 / BIRMINGHAMSTRAAT 96",
     "capacity": 25,
     "lat": 50.845978,
@@ -4538,6 +4970,8 @@
     "station_id": "218"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VAN HELLEMONT - RUE DE NEERPEDE 372-374 / NEERPEDESTRAAT 372-374",
     "capacity": 23,
     "lat": 50.829491,
@@ -4559,6 +4993,8 @@
     "station_id": "219"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "LUTHER KING - BD MAURICE CAREME 30 / MAURICE CAREMELAAN 30",
     "capacity": 25,
     "lat": 50.824867,
@@ -4580,6 +5016,8 @@
     "station_id": "220"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Sq. Marie Curie 50 / Marie Curiesquare 50",
     "capacity": 25,
     "lat": 50.821793,
@@ -4601,6 +5039,8 @@
     "station_id": "221"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MERCKX - ROUTE DE LENNIK / LENNIKSEBAAN",
     "capacity": 25,
     "lat": 50.817246,
@@ -4622,6 +5062,8 @@
     "station_id": "222"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "WIELS - AV.WIELEMANS CEUPPENS/LAAN 7",
     "capacity": 12,
     "lat": 50.824055,
@@ -4643,6 +5085,8 @@
     "station_id": "223"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Wielemans Ceuppens 188 / Wielemans Ceuppenslaan 188",
     "capacity": 25,
     "lat": 50.824379,
@@ -4664,6 +5108,8 @@
     "station_id": "224"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.846755,
@@ -4685,6 +5131,8 @@
     "station_id": "225"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de la Deuxième Armée Britannique 2 / Brits Tweedelegerlaan 2",
     "capacity": 25,
     "lat": 50.819892,
@@ -4706,6 +5154,8 @@
     "station_id": "226"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Saint-Denis 122 / Sint-Denijsstraat 122",
     "capacity": 20,
     "lat": 50.816695,
@@ -4727,6 +5177,8 @@
     "station_id": "227"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "ALTITUDE CENT / HOOGTE HONDERD - Pl. de l'Altitude Cent face n°31 / Hoogte Honderdplein tegenover n°31",
     "capacity": 25,
     "lat": 50.816525,
@@ -4748,6 +5200,8 @@
     "station_id": "228"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Van Volxem 2 / Van Volxemlaan 2",
     "capacity": 18,
     "lat": 50.813708,
@@ -4769,6 +5223,8 @@
     "station_id": "229"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "BERKENDAEL / BERKENDAAL - AVENUE ALBERT / ALBERTLAAN 134",
     "capacity": 24,
     "lat": 50.818382,
@@ -4790,6 +5246,8 @@
     "station_id": "230"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "KERSBEEK - AV KERSBEEK 107 / KERSBEEKLAAN 107",
     "capacity": 19,
     "lat": 50.805801,
@@ -4811,6 +5269,8 @@
     "station_id": "231"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DOMAINE / DOMEIN - AV DU DOMAINE (FACE 150) / DOMEINELAAN (VOOR 150)",
     "capacity": 25,
     "lat": 50.810875,
@@ -4832,6 +5292,8 @@
     "station_id": "232"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Victor Rousseau 132 / Victor Rousseaulaan 132",
     "capacity": 20,
     "lat": 50.813938,
@@ -4853,6 +5315,8 @@
     "station_id": "233"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Saint-Denis 70 / Sint-Denijsplein 70",
     "capacity": 20,
     "lat": 50.809799,
@@ -4874,6 +5338,8 @@
     "station_id": "234"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "FOREST NATIONAL / VORST NATIONAAL - AV VICTOR ROUSSEAU DVT FOREST NATIONAL / VICTOR ROUSSEAU LAAN VOOR VORST NATIONAAL",
     "capacity": 25,
     "lat": 50.810085,
@@ -4895,6 +5361,8 @@
     "station_id": "235"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Saint-Denis 4 / Sint-Denijsstraat 4",
     "capacity": 25,
     "lat": 50.812482,
@@ -4916,6 +5384,8 @@
     "station_id": "236"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue de Mérode 292 / De Mérodestraat 292",
     "capacity": 25,
     "lat": 50.827999,
@@ -4937,6 +5407,8 @@
     "station_id": "237"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Bruxelles 364 / Brusselsesteenweg 364",
     "capacity": 20,
     "lat": 50.820199,
@@ -4958,6 +5430,8 @@
     "station_id": "238"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Brugmann / Brugmannlaan 141",
     "capacity": 25,
     "lat": 50.817777,
@@ -4979,6 +5453,8 @@
     "station_id": "239"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Albert 272 / Albertlaan 272",
     "capacity": 23,
     "lat": 50.81418,
@@ -5000,6 +5476,8 @@
     "station_id": "240"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. De Fré 60-62 / De Frélaan 60-62",
     "capacity": 25,
     "lat": 50.804006,
@@ -5021,6 +5499,8 @@
     "station_id": "241"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Jean Vander Elst 23 / Jean Vander Elstplein 23",
     "capacity": 25,
     "lat": 50.803791,
@@ -5042,6 +5522,8 @@
     "station_id": "242"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. de Messidor 243 / Messidorlaan 243",
     "capacity": 25,
     "lat": 50.811696,
@@ -5063,6 +5545,8 @@
     "station_id": "243"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Chaussée de Waterloo 781 / Waterloosesteenweg 781",
     "capacity": 20,
     "lat": 50.81218,
@@ -5084,6 +5568,8 @@
     "station_id": "244"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Waterloo 1040 / Waterloosesteenweg 1040",
     "capacity": 25,
     "lat": 50.798988,
@@ -5105,6 +5591,8 @@
     "station_id": "245"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GATTI DE GAMMOND - RUE DE STALLE PROLONGEE/STALLE STRAAT 160",
     "capacity": 20,
     "lat": 50.796471,
@@ -5126,6 +5614,8 @@
     "station_id": "246"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "STALLE - RUE DE STALLE PROLONGEE/VERLENGDE STALLESTRAAT",
     "capacity": 25,
     "lat": 50.79586,
@@ -5133,20 +5623,22 @@
     "name": [
      {
       "language": "en",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      },
      {
       "language": "nl",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      },
      {
       "language": "fr",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      }
     ],
     "station_id": "247"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. du Prince de Ligne 1 / Prins de Lignelaan 1",
     "capacity": 22,
     "lat": 50.795777,
@@ -5168,6 +5660,8 @@
     "station_id": "248"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. de Saint-Job (à côté de l'église) / Sint-Jobsplein (naast de kerk)",
     "capacity": 25,
     "lat": 50.794173,
@@ -5175,20 +5669,22 @@
     "name": [
      {
       "language": "en",
-      "text": "SAINT-JOB / SINT-JOB"
+      "text": "249 - SAINT-JOB / SINT-JOB"
      },
      {
       "language": "nl",
-      "text": "SAINT-JOB / SINT-JOB"
+      "text": "249 - SAINT-JOB / SINT-JOB"
      },
      {
       "language": "fr",
-      "text": "SAINT-JOB / SINT-JOB"
+      "text": "249 - SAINT-JOB / SINT-JOB"
      }
     ],
     "station_id": "249"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Waterloo x Av. De Fré / Waterloosesteenweg x De Frélaan",
     "capacity": 25,
     "lat": 50.805409,
@@ -5210,6 +5706,8 @@
     "station_id": "250"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Victor Allard 212 / Victor Allardstraat 212",
     "capacity": 20,
     "lat": 50.800377,
@@ -5231,6 +5729,8 @@
     "station_id": "251"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chaussée de Neerstalle / Neerstalsesteenweg 226",
     "capacity": 23,
     "lat": 50.803413,
@@ -5252,6 +5752,8 @@
     "station_id": "252"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Reine Fabiola 10 / Koningin Fabiolaplein 10",
     "capacity": 25,
     "lat": 50.872676,
@@ -5273,6 +5775,8 @@
     "station_id": "253"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Gloires Nationales x Av. Jacques Sermon / Nationale Glorielaan x Jacques Sermonlaan",
     "capacity": 22,
     "lat": 50.867393,
@@ -5294,6 +5798,8 @@
     "station_id": "254"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Charles-Quint 27 / Keizer Karellaan 27",
     "capacity": 25,
     "lat": 50.868038,
@@ -5315,6 +5821,8 @@
     "station_id": "255"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VAN OVERBEKE / AV VAN OVERBEKE / VAN OVERBEKELAAN",
     "capacity": 24,
     "lat": 50.874767,
@@ -5336,6 +5844,8 @@
     "station_id": "256"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Marguerite d'Autriche 4 / Margaretha van Oostenrijkplein 4",
     "capacity": 25,
     "lat": 50.872249,
@@ -5357,6 +5867,8 @@
     "station_id": "257"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. de la Liberté 44 / Vrijheidslaan 44",
     "capacity": 18,
     "lat": 50.862199,
@@ -5378,6 +5890,8 @@
     "station_id": "258"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Square de Noville / Novillesquare",
     "capacity": 20,
     "lat": 50.859608,
@@ -5399,6 +5913,8 @@
     "station_id": "259"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "TRITON - AVENUE DES ANCIENS COMBATTANTS - PISCINE / OUD-STRIJDERSLAAN - ZWEMBAD",
     "capacity": 25,
     "lat": 50.86702,
@@ -5420,6 +5936,8 @@
     "station_id": "260"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CONSCIENCE - AVENUE HENRI CONSCIENCE / HENRI CONSCIENCELAAN 83",
     "capacity": 20,
     "lat": 50.86879,
@@ -5441,6 +5959,8 @@
     "station_id": "261"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PLACE DE LA PAIX / VREDEPLEIN 24",
     "capacity": 20,
     "lat": 50.87693,
@@ -5462,6 +5982,8 @@
     "station_id": "262"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Square Hoedemaekers 7 / Hoedemaekerssquare 7",
     "capacity": 19,
     "lat": 50.871919,
@@ -5483,6 +6005,8 @@
     "station_id": "263"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Notre-Dame 57 / Onze Lieve Vrouwlaan 57",
     "capacity": 20,
     "lat": 50.871013,
@@ -5504,6 +6028,8 @@
     "station_id": "264"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "EVERE SHOPPING - AV DES LOISIRS / VRIJETIJDSLAAN",
     "capacity": 25,
     "lat": 50.867241,
@@ -5525,6 +6051,8 @@
     "station_id": "265"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Haecht 1145 / Haachtsesteenweg 1145",
     "capacity": 21,
     "lat": 50.877476,
@@ -5546,6 +6074,8 @@
     "station_id": "266"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GENEVE - RUE DE GENEVE /  GENEVESTRAT 12",
     "capacity": 25,
     "lat": 50.862912,
@@ -5553,20 +6083,22 @@
     "name": [
      {
       "language": "en",
-      "text": "GENEVE"
+      "text": "267 - GENEVE"
      },
      {
       "language": "nl",
-      "text": "GENEVE"
+      "text": "267 - GENEVE"
      },
      {
       "language": "fr",
-      "text": "GENEVE"
+      "text": "267 - GENEVE"
      }
     ],
     "station_id": "267"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DUNANT - AV HENRI DUNANT / HENRI DUNANTLAAN",
     "capacity": 20,
     "lat": 50.862808,
@@ -5588,6 +6120,8 @@
     "station_id": "268"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Louvain 951 / Leuvensesteenweg 951",
     "capacity": 25,
     "lat": 50.860957,
@@ -5609,6 +6143,8 @@
     "station_id": "269"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. des Anciens Combattants / Oud-Strijderslaan 1",
     "capacity": 25,
     "lat": 50.859215,
@@ -5630,6 +6166,8 @@
     "station_id": "270"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Edmond Machtens 130 / Edmond Machtenslaan 130",
     "capacity": 25,
     "lat": 50.851158,
@@ -5637,20 +6175,22 @@
     "name": [
      {
       "language": "en",
-      "text": "271 - DUBOIS"
+      "text": "DUBOIS"
      },
      {
       "language": "nl",
-      "text": "271 - DUBOIS"
+      "text": "DUBOIS"
      },
      {
       "language": "fr",
-      "text": "271 - DUBOIS"
+      "text": "DUBOIS"
      }
     ],
     "station_id": "271"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Louis Mettewie 419 / Louis Mettewielaan 419",
     "capacity": 24,
     "lat": 50.851129,
@@ -5672,6 +6212,8 @@
     "station_id": "272"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Louis Mettewie 76 / Louis Mettewielaan 76",
     "capacity": 25,
     "lat": 50.854809,
@@ -5693,6 +6235,8 @@
     "station_id": "273"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de Gand 585 / Gentsesteenweg 585",
     "capacity": 25,
     "lat": 50.860027,
@@ -5714,6 +6258,8 @@
     "station_id": "274"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VERSAILLES - AVENUE DE VERSAILLES / VERSAILLESLAAN 125",
     "capacity": 20,
     "lat": 50.896278,
@@ -5735,6 +6281,8 @@
     "station_id": "275"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. des Croix de Guerre 106 / Oorlogskruisenlaan 106",
     "capacity": 25,
     "lat": 50.889521,
@@ -5756,6 +6304,8 @@
     "station_id": "276"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de Lambermont x Chau. de Vilvorde 1 / Lambermontlaan x Vilvoordelaan 1",
     "capacity": 21,
     "lat": 50.881588,
@@ -5777,6 +6327,8 @@
     "station_id": "277"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Houba de Strooper 510 / Houba de Strooperlaan 510",
     "capacity": 25,
     "lat": 50.893923,
@@ -5798,6 +6350,8 @@
     "station_id": "278"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Houba de Strooper 141 / Houba de Strooperlaan 141",
     "capacity": 25,
     "lat": 50.890231,
@@ -5819,6 +6373,8 @@
     "station_id": "279"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Impératrice Charlotte x Av. des Athlètes / Keizerin Charlottelaan x Atletenlaan",
     "capacity": 25,
     "lat": 50.897522,
@@ -5840,6 +6396,8 @@
     "station_id": "280"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ATOMIUM - BOULEVARD DU CENTENAIRE / EEUWFEESTLAAN",
     "capacity": 25,
     "lat": 50.895485,
@@ -5861,6 +6419,8 @@
     "station_id": "281"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CENTENAIRE / EEUWFEEST - BOULEVARD DU CENTENAIRE / EEUWFEESTLAAN",
     "capacity": 25,
     "lat": 50.89097,
@@ -5882,6 +6442,8 @@
     "station_id": "282"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue de Lombartzyde 118 / Lombartsijdestraat 118",
     "capacity": 14,
     "lat": 50.893166,
@@ -5903,6 +6465,8 @@
     "station_id": "283"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "CLAESSENS - RUE CLAESSENS FACE 7 / CLAESSENSSTRAAT VOOR 7",
     "capacity": 25,
     "lat": 50.873085,
@@ -5924,6 +6488,8 @@
     "station_id": "284"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "COGHEN - AV COGHEN 1 A 5 / COGHENSTRAAT 1 TOT 5",
     "capacity": 25,
     "lat": 50.813469,
@@ -5945,6 +6511,8 @@
     "station_id": "285"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. d'Alsemberg 615 / Alsembergsesteenweg 615",
     "capacity": 18,
     "lat": 50.8081,
@@ -5952,20 +6520,22 @@
     "name": [
      {
       "language": "en",
-      "text": "BENS"
+      "text": "286 - BENS"
      },
      {
       "language": "nl",
-      "text": "BENS"
+      "text": "286 - BENS"
      },
      {
       "language": "fr",
-      "text": "BENS"
+      "text": "286 - BENS"
      }
     ],
     "station_id": "286"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "FLOREAL - AV BRUGMANN 359 / BRUGMANNLAAN 359",
     "capacity": 23,
     "lat": 50.809334,
@@ -5973,20 +6543,22 @@
     "name": [
      {
       "language": "en",
-      "text": "FLOREAL"
+      "text": "287 - FLOREAL"
      },
      {
       "language": "nl",
-      "text": "FLOREAL"
+      "text": "287 - FLOREAL"
      },
      {
       "language": "fr",
-      "text": "FLOREAL"
+      "text": "287 - FLOREAL"
      }
     ],
     "station_id": "287"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "HOUZEAU - AVENUE HOUZEAU 21 / HOUZEAULAAN 21",
     "capacity": 18,
     "lat": 50.80351,
@@ -6008,6 +6580,8 @@
     "station_id": "288"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Square Georges Marlow 4 / Georges Marlowsquare 4",
     "capacity": 25,
     "lat": 50.801818,
@@ -6029,6 +6603,8 @@
     "station_id": "289"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. d'Alsemberg 1006 / Alsembergsesteenweg 1006",
     "capacity": 24,
     "lat": 50.791568,
@@ -6050,6 +6626,8 @@
     "station_id": "290"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DECROLY - RUE GATTI DE GAMMOND / GATTI DE GAMMOND STRAAT",
     "capacity": 19,
     "lat": 50.804661,
@@ -6071,6 +6649,8 @@
     "station_id": "291"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "RITTWEGER - RUE RITTWEGER 6-8 / RITTWEGERSTRAAT 6-8",
     "capacity": 20,
     "lat": 50.797739,
@@ -6078,20 +6658,22 @@
     "name": [
      {
       "language": "en",
-      "text": "RITTWEGER"
+      "text": "292 - RITTWEGER"
      },
      {
       "language": "nl",
-      "text": "RITTWEGER"
+      "text": "292 - RITTWEGER"
      },
      {
       "language": "fr",
-      "text": "RITTWEGER"
+      "text": "292 - RITTWEGER"
      }
     ],
     "station_id": "292"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "KEYM - AVENUE DU COLVERT",
     "capacity": 25,
     "lat": 50.810528,
@@ -6099,20 +6681,22 @@
     "name": [
      {
       "language": "en",
-      "text": "KEYM"
+      "text": "293 - KEYM"
      },
      {
       "language": "nl",
-      "text": "KEYM"
+      "text": "293 - KEYM"
      },
      {
       "language": "fr",
-      "text": "KEYM"
+      "text": "293 - KEYM"
      }
     ],
     "station_id": "293"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Léopold Wiener 2 / Léopold Wienerplein 2",
     "capacity": 25,
     "lat": 50.798344,
@@ -6134,6 +6718,8 @@
     "station_id": "294"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. de la Foresterie 2 / Vorsterielaan 2",
     "capacity": 25,
     "lat": 50.793682,
@@ -6141,20 +6727,22 @@
     "name": [
      {
       "language": "en",
-      "text": "295 - COIN DU BALAI / BEZEMHOEK"
+      "text": "COIN DU BALAI / BEZEMHOEK"
      },
      {
       "language": "nl",
-      "text": "295 - COIN DU BALAI / BEZEMHOEK"
+      "text": "COIN DU BALAI / BEZEMHOEK"
      },
      {
       "language": "fr",
-      "text": "295 - COIN DU BALAI / BEZEMHOEK"
+      "text": "COIN DU BALAI / BEZEMHOEK"
      }
     ],
     "station_id": "295"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Chau. de la Hulpe 191 / Terhulpsesteenweg 191",
     "capacity": 25,
     "lat": 50.795209,
@@ -6162,20 +6750,22 @@
     "name": [
      {
       "language": "en",
-      "text": "296 - BOITSFORT GARE / BOSVOORDE STATION"
+      "text": "BOITSFORT GARE / BOSVOORDE STATION"
      },
      {
       "language": "nl",
-      "text": "296 - BOITSFORT GARE / BOSVOORDE STATION"
+      "text": "BOITSFORT GARE / BOSVOORDE STATION"
      },
      {
       "language": "fr",
-      "text": "296 - BOITSFORT GARE / BOSVOORDE STATION"
+      "text": "BOITSFORT GARE / BOSVOORDE STATION"
      }
     ],
     "station_id": "296"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd du Souverain 76 / Vorstlaan 76",
     "capacity": 25,
     "lat": 50.804951,
@@ -6197,6 +6787,8 @@
     "station_id": "297"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Vanderveken 157B / Vandervekenstraat 157B",
     "capacity": 25,
     "lat": 50.877082,
@@ -6218,6 +6810,8 @@
     "station_id": "298"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. du Pesage 24 / Waaglaan 24",
     "capacity": 20,
     "lat": 50.809494,
@@ -6239,6 +6833,8 @@
     "station_id": "299"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. de la Forêt 23 / Vorstlaan 23",
     "capacity": 25,
     "lat": 50.801455,
@@ -6260,6 +6856,8 @@
     "station_id": "300"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MARIE-JOSE - PLACE MARIE-JOSE FACE 14 / MARIE-JOSE PLAATS VOOR 14",
     "capacity": 22,
     "lat": 50.806552,
@@ -6281,6 +6879,8 @@
     "station_id": "301"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. du Bois de la Cambre 111 / Terkamerenboslaan 111",
     "capacity": 25,
     "lat": 50.807938,
@@ -6302,6 +6902,8 @@
     "station_id": "303"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.893497,
@@ -6323,6 +6925,8 @@
     "station_id": "304"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "PETER BENOIT - PLACE PETER BENOIT PLAATS 2-4",
     "capacity": 25,
     "lat": 50.895592,
@@ -6344,6 +6948,8 @@
     "station_id": "305"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. des Pagodes 13 / Pagodenlaan 13",
     "capacity": 25,
     "lat": 50.889187,
@@ -6365,6 +6971,8 @@
     "station_id": "306"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Emile Bockstael 307 / Emile Bockstaellaan 307",
     "capacity": 20,
     "lat": 50.88194,
@@ -6372,20 +6980,22 @@
     "name": [
      {
       "language": "en",
-      "text": "307 - KAREL BOGAERD"
+      "text": "KAREL BOGAERD"
      },
      {
       "language": "nl",
-      "text": "307 - KAREL BOGAERD"
+      "text": "KAREL BOGAERD"
      },
      {
       "language": "fr",
-      "text": "307 - KAREL BOGAERD"
+      "text": "KAREL BOGAERD"
      }
     ],
     "station_id": "307"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue de Molenbeek x Rue de Wautier / Molenbeeksestraat x De Wautierstraat",
     "capacity": 19,
     "lat": 50.872276,
@@ -6407,6 +7017,8 @@
     "station_id": "308"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Square du Centenaire 37 / Eeuwfeestsquare 37",
     "capacity": 25,
     "lat": 50.875535,
@@ -6414,20 +7026,22 @@
     "name": [
      {
       "language": "en",
-      "text": "SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
+      "text": "309 - SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
      },
      {
       "language": "nl",
-      "text": "SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
+      "text": "309 - SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
      },
      {
       "language": "fr",
-      "text": "SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
+      "text": "309 - SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
      }
     ],
     "station_id": "309"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Stroobants 75 / Stroobantsstraat 75",
     "capacity": 20,
     "lat": 50.87992,
@@ -6449,6 +7063,8 @@
     "station_id": "310"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "DELTA - BD DES INVALIDES / INVALIDENLAAN",
     "capacity": 22,
     "lat": 50.818322,
@@ -6470,6 +7086,8 @@
     "station_id": "311"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd du Souverain 182 / Vorstlaan 182",
     "capacity": 25,
     "lat": 50.817087,
@@ -6477,20 +7095,22 @@
     "name": [
      {
       "language": "en",
-      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
      },
      {
       "language": "nl",
-      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
      },
      {
       "language": "fr",
-      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
      }
     ],
     "station_id": "312"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DEMEY - INTERSECTION BD INVALIDENLAAN / AV LOUIS DEHOUXLAAN",
     "capacity": 25,
     "lat": 50.814858,
@@ -6498,20 +7118,22 @@
     "name": [
      {
       "language": "en",
-      "text": "DEMEY"
+      "text": "313 - DEMEY"
      },
      {
       "language": "nl",
-      "text": "DEMEY"
+      "text": "313 - DEMEY"
      },
      {
       "language": "fr",
-      "text": "DEMEY"
+      "text": "313 - DEMEY"
      }
     ],
     "station_id": "313"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Herrmann-Debroux 1 / Herrmann-Debrouxlaan 1",
     "capacity": 30,
     "lat": 50.812325,
@@ -6533,6 +7155,8 @@
     "station_id": "314"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Square du Sacré-Coeur / Heilig Hartsquare",
     "capacity": 19,
     "lat": 50.810322,
@@ -6554,6 +7178,8 @@
     "station_id": "315"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Isidore Geyskens 108 / Isidore Geyskenslaan 108",
     "capacity": 20,
     "lat": 50.820097,
@@ -6575,6 +7201,8 @@
     "station_id": "317"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Cardinal Mercier 10 / Kardinaal Mercierplein 10",
     "capacity": 20,
     "lat": 50.880539,
@@ -6596,6 +7224,8 @@
     "station_id": "318"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. de l'Ancienne Barrière 11 / Oude Afspanningsplein 11",
     "capacity": 20,
     "lat": 50.884954,
@@ -6617,6 +7247,8 @@
     "station_id": "319"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "UZ BRUSSEL - AVENUE DE L'ARBRE BALLON / DIKKE-BEUKLAAN",
     "capacity": 20,
     "lat": 50.886451,
@@ -6624,20 +7256,22 @@
     "name": [
      {
       "language": "en",
-      "text": "320 - UZ BRUSSEL"
+      "text": "UZ BRUSSEL"
      },
      {
       "language": "nl",
-      "text": "320 - UZ BRUSSEL"
+      "text": "UZ BRUSSEL"
      },
      {
       "language": "fr",
-      "text": "320 - UZ BRUSSEL"
+      "text": "UZ BRUSSEL"
      }
     ],
     "station_id": "320"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. du Sacré-Cœur 8 / Heilig-Hartlaan 8",
     "capacity": 19,
     "lat": 50.884229,
@@ -6659,6 +7293,8 @@
     "station_id": "321"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue J.-B. Moyens 20 / J.-B. Moyensstraat 20",
     "capacity": 20,
     "lat": 50.889582,
@@ -6680,6 +7316,8 @@
     "station_id": "322"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. Léon Grosjean 103 / Léon Grosjeanlaan 103",
     "capacity": 20,
     "lat": 50.85517,
@@ -6701,6 +7339,8 @@
     "station_id": "323"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "THOMAS BALIS - CHEE DE WAVRE 1395 à 1403 / WAVERSESTEENWEG 1395 TOT 1403",
     "capacity": 25,
     "lat": 50.819641,
@@ -6722,6 +7362,8 @@
     "station_id": "324"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "HANKAR - CHEE DE WAVRE / WAVERSESTEENWEG 1208",
     "capacity": 25,
     "lat": 50.821441,
@@ -6729,20 +7371,22 @@
     "name": [
      {
       "language": "en",
-      "text": "HANKAR"
+      "text": "325 - HANKAR"
      },
      {
       "language": "nl",
-      "text": "HANKAR"
+      "text": "325 - HANKAR"
      },
      {
       "language": "fr",
-      "text": "HANKAR"
+      "text": "325 - HANKAR"
      }
     ],
     "station_id": "325"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ADEPS - CHEE DE WAVRE / WAVERSESTEENWEG 2057",
     "capacity": 22,
     "lat": 50.809406,
@@ -6764,6 +7408,8 @@
     "station_id": "326"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "SIBELGA - QUAI DES USINES / WERKHUIZENKAAI 16",
     "capacity": 20,
     "lat": 50.874082,
@@ -6785,6 +7431,8 @@
     "station_id": "327"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "HEYDENBERG - AV HEYDENBERG FACE 99-101",
     "capacity": 20,
     "lat": 50.849386,
@@ -6806,6 +7454,8 @@
     "station_id": "328"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "ROODEBEEK - AV PAUL HYMANS FACE À L'ARRÊT METRO ROODEBEEK",
     "capacity": 24,
     "lat": 50.847617,
@@ -6827,6 +7477,8 @@
     "station_id": "329"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VANDERVELDE - AVENUE EMILE VANDERVELDE 90",
     "capacity": 25,
     "lat": 50.847546,
@@ -6848,6 +7500,8 @@
     "station_id": "330"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "GEORGES HENRI - AV GEORGES HENRI",
     "capacity": 20,
     "lat": 50.842319,
@@ -6869,6 +7523,8 @@
     "station_id": "331"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "VERGOTE - BD BRAND WHITLOK",
     "capacity": 24,
     "lat": 50.845229,
@@ -6890,6 +7546,8 @@
     "station_id": "332"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "TRACTEBEL - AV MARCEL THIRY FACE AU N°93",
     "capacity": 25,
     "lat": 50.856582,
@@ -6911,6 +7569,8 @@
     "station_id": "333"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MARCEL THIRY - AV MARCEL THIRY FACE 23",
     "capacity": 20,
     "lat": 50.855593,
@@ -6932,6 +7592,8 @@
     "station_id": "334"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd de la Woluwe / Woluwelaan 100",
     "capacity": 20,
     "lat": 50.854231,
@@ -6953,6 +7615,8 @@
     "station_id": "335"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "KRAAINEM - AV DE WEZEMBEEK 7A",
     "capacity": 17,
     "lat": 50.848578,
@@ -6960,20 +7624,22 @@
     "name": [
      {
       "language": "en",
-      "text": "KRAAINEM"
+      "text": "336 - KRAAINEM"
      },
      {
       "language": "nl",
-      "text": "KRAAINEM"
+      "text": "336 - KRAAINEM"
      },
      {
       "language": "fr",
-      "text": "KRAAINEM"
+      "text": "336 - KRAAINEM"
      }
     ],
     "station_id": "336"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "SHOPPING - BD DE LA WOLUWE",
     "capacity": 20,
     "lat": 50.843779,
@@ -6995,6 +7661,8 @@
     "station_id": "337"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "UCL - AVENUE E.MOUNIER,40",
     "capacity": 24,
     "lat": 50.851073,
@@ -7016,6 +7684,8 @@
     "station_id": "338"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MEUDON - SQUARE MEUDON",
     "capacity": 22,
     "lat": 50.845365,
@@ -7037,6 +7707,8 @@
     "station_id": "339"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "AVENUE PAUL HYMANSLAAN",
     "capacity": 24,
     "lat": 50.843617,
@@ -7058,6 +7730,8 @@
     "station_id": "340"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "",
     "capacity": 0,
     "lat": 50.840942,
@@ -7079,6 +7753,8 @@
     "station_id": "341"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. du Roi Albert 38 / Koning Albertlaan 38",
     "capacity": 20,
     "lat": 50.864771,
@@ -7100,6 +7776,8 @@
     "station_id": "342"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue J.-B. Vandendriesch 24 / J.-B. Vandendrieschstraat 24",
     "capacity": 20,
     "lat": 50.861754,
@@ -7121,6 +7799,8 @@
     "station_id": "343"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. de Bethléem 10 / Bethlehemplein 10",
     "capacity": 20,
     "lat": 50.830235,
@@ -7142,6 +7822,8 @@
     "station_id": "344"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. des Ortolans 2 / Ortolanenlaan 2",
     "capacity": 18,
     "lat": 50.802713,
@@ -7163,6 +7845,8 @@
     "station_id": "345"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Route de Lennik 445 / Lenniksebaan 445",
     "capacity": 20,
     "lat": 50.81595,
@@ -7184,6 +7868,8 @@
     "station_id": "346"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Route de Lennik 808 / Lenniksebaan 808",
     "capacity": 25,
     "lat": 50.814961,
@@ -7205,6 +7891,8 @@
     "station_id": "347"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "HANSEN-SOULIE - AVENUE HANSEN-SOULIE 42",
     "capacity": 24,
     "lat": 50.831078,
@@ -7226,6 +7914,8 @@
     "station_id": "348"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "FONSNY - AVENUE FONSNY EN FACE DES DEBOUCHES DES RUES COENRAETS ET J. CLAES",
     "capacity": 20,
     "lat": 50.833444,
@@ -7233,20 +7923,22 @@
     "name": [
      {
       "language": "en",
-      "text": "349 - FONSNY"
+      "text": "FONSNY"
      },
      {
       "language": "nl",
-      "text": "349 - FONSNY"
+      "text": "FONSNY"
      },
      {
       "language": "fr",
-      "text": "349 - FONSNY"
+      "text": "FONSNY"
      }
     ],
     "station_id": "349"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Pl. Verheyleweghen / Verheyleweghenplein 34",
     "capacity": 22,
     "lat": 50.848184,
@@ -7268,6 +7960,8 @@
     "station_id": "350"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Av. Paul Héger 42 x Av. Adolphe Buyl 140 / Paul Hégerlaan 42 x Adolphe Buyllaan 140",
     "capacity": 25,
     "lat": 50.813945,
@@ -7289,6 +7983,8 @@
     "station_id": "351"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue du Rouge-Cloître (parking Centre d'Art) / Roodkloosterstraat (parking Kunstencentrum)",
     "capacity": 23,
     "lat": 50.814264,
@@ -7310,6 +8006,8 @@
     "station_id": "352"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Avenue Nippone / Nipponelaan 2",
     "capacity": 20,
     "lat": 50.815681,
@@ -7331,6 +8029,8 @@
     "station_id": "353"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": true,
     "address": "Bd du Triomphe 105 / Triomflaan 105",
     "capacity": 20,
     "lat": 50.821515,
@@ -7338,20 +8038,22 @@
     "name": [
      {
       "language": "en",
-      "text": "354 - TRIOMPHE / TRIOMF"
+      "text": "TRIOMPHE / TRIOMF"
      },
      {
       "language": "nl",
-      "text": "354 - TRIOMPHE / TRIOMF"
+      "text": "TRIOMPHE / TRIOMF"
      },
      {
       "language": "fr",
-      "text": "354 - TRIOMPHE / TRIOMF"
+      "text": "TRIOMPHE / TRIOMF"
      }
     ],
     "station_id": "354"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue du Trône 66 / Troonstraat 66",
     "capacity": 22,
     "lat": 50.837738,
@@ -7373,6 +8075,8 @@
     "station_id": "355"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rond-point du Tibet / Tibetplein",
     "capacity": 16,
     "lat": 50.829715,
@@ -7394,6 +8098,8 @@
     "station_id": "356"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. de l'Aviation 59 / Luchtvaartlaan 59",
     "capacity": 20,
     "lat": 50.834556,
@@ -7415,6 +8121,8 @@
     "station_id": "357"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "MADOUX - AVENUE DE TERVUREN FACE 403",
     "capacity": 25,
     "lat": 50.82708,
@@ -7436,6 +8144,8 @@
     "station_id": "358"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "JCDECAUX - ALLÉE VERTE 50 À 1000 BRUXELLES",
     "capacity": 20,
     "lat": 50.867708,
@@ -7457,6 +8167,8 @@
     "station_id": "359"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Av. d'Ophem 1 / Oppemlaan 1",
     "capacity": 24,
     "lat": 50.841609,
@@ -7478,6 +8190,8 @@
     "station_id": "360"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Rue Bois des Iles 2 / Eilandenhoutstraat 2",
     "capacity": 20,
     "lat": 50.872491,
@@ -7499,6 +8213,8 @@
     "station_id": "362"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "DOCKS BRUXSEL - AVENUE JULES VAN PRAETLAAN",
     "capacity": 20,
     "lat": 50.879086,
@@ -7520,6 +8236,8 @@
     "station_id": "364"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "Bd Adolphe Max 101 / Adolphe Maxlaan 101",
     "capacity": 21,
     "lat": 50.854062,
@@ -7541,10 +8259,12 @@
     "station_id": "365"
    },
    {
+    "_has_overflow": false,
+    "_is_bonus": false,
     "address": "BORNE ATELIER MECANOS SPL - CHAUSSÉE DE MONS 173 - SAINT-PIETERS-LEEUW",
     "capacity": 2,
-    "lat": 50.7978687517766,
-    "lon": 4.28980290893378,
+    "lat": 50.797869,
+    "lon": 4.289803,
     "name": [
      {
       "language": "en",
