@@ -33,7 +33,7 @@
     "is_virtual_station": false,
     "lat": 50.88995,
     "lon": 4.27459,
-    "name": "Zellik station (2+1)",
+    "name": "Zellik station (3+2)",
     "region_id": "1100",
     "rental_uris": {
      "android": "https://app.nextbike.net/station?id=518289665",
@@ -47,7 +47,7 @@
     "is_virtual_station": false,
     "lat": 50.905446,
     "lon": 4.209522,
-    "name": "Asse station (4+2)",
+    "name": "Asse station (3+1)",
     "region_id": "1100",
     "rental_uris": {
      "android": "https://app.nextbike.net/station?id=518289758",
