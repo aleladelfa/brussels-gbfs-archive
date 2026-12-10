@@ -829,23 +829,9 @@
    },
    {
     "is_virtual_station": false,
-    "lat": 50.759425,
-    "lon": 4.385101,
-    "name": "Sint-Genesius-Rode Middenhut (3+1)",
-    "region_id": "1242",
-    "rental_uris": {
-     "android": "https://app.nextbike.net/station?id=611612872",
-     "ios": "https://app.nextbike.net/station?id=611612872",
-     "web": "https://nxtb.it/p/611612872"
-    },
-    "short_name": "65053",
-    "station_id": "611612872"
-   },
-   {
-    "is_virtual_station": false,
     "lat": 50.747894,
     "lon": 4.36127,
-    "name": "Sint-Genesius-Rode Station (3+1)",
+    "name": "Sint-Genesius-Rode Station (3+2)",
     "region_id": "1242",
     "rental_uris": {
      "android": "https://app.nextbike.net/station?id=611613271",
@@ -854,6 +840,20 @@
     },
     "short_name": "65054",
     "station_id": "611613271"
+   },
+   {
+    "is_virtual_station": false,
+    "lat": 50.738483,
+    "lon": 4.371305,
+    "name": "De Hoek (Sint-Genesius-Rode) (3+0)",
+    "region_id": "1242",
+    "rental_uris": {
+     "android": "https://app.nextbike.net/station?id=664177508",
+     "ios": "https://app.nextbike.net/station?id=664177508",
+     "web": "https://nxtb.it/p/664177508"
+    },
+    "short_name": "65042",
+    "station_id": "664177508"
    },
    {
     "is_virtual_station": false,

@@ -347,17 +347,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83349267,
-    "lon": 4.33526978,
-    "name": "Saint-Gilles 63",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "186c0b48-34ea-4418-b70a-7c1d4840c8bc",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.83838823,
     "lon": 4.361999048,
     "name": "Ville 163",
@@ -1184,7 +1173,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "16ba9598-1df0-42d7-8b8c-590d44e2ed28",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -1796,18 +1785,6 @@
     "name": "Saint-Gilles 30",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "952e3956-dc46-4f5b-8978-0aa59f465468",
-    "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83070767,
-    "lon": 4.343828699,
-    "name": "Saint-Gilles 3",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "15f2562d-6844-44e6-89ae-62cd8a13fd48",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -2568,8 +2545,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "0adc48b4-eecc-4e1f-ac6c-5a3b54cd9450",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -4484,17 +4461,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83715566,
-    "lon": 4.336417505,
-    "name": "Saint-Gilles 67",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "07de82cb-78ce-4b92-a3a2-bf14dafe57ac",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.8382579,
     "lon": 4.361692243,
     "name": "Ville 143",
@@ -5020,7 +4986,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "b93da452-86e5-4314-9582-f2099cadf0f4",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -5280,8 +5246,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "d55a55ba-9d88-45de-9f4c-bc42df2f2804",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -6561,7 +6527,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7251da16-e2f4-48a0-b18a-ab7076557338",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -6620,8 +6586,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "abb1b3a4-d4d8-4440-83ab-4b5c957c51c0",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -6682,17 +6648,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83694431,
-    "lon": 4.341298709,
-    "name": "Saint-Gilles 57",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "52b06197-8f75-4c48-a759-b3d022f3ee50",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -7205,17 +7160,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83570722,
-    "lon": 4.333127594,
-    "name": "-UNKNOWN- 8",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "508599ec-040c-43af-9b89-3279d946f7b4",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.89324673,
     "lon": 4.327978047,
     "name": "Machelen 10",
@@ -7488,17 +7432,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.8321553,
-    "lon": 4.333566825,
-    "name": "Saint-Gilles 65",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "29908f05-c058-4d0a-8ba7-0d7924b8c9dc",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -7853,8 +7786,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "71480f55-dc97-4690-8769-8c80a9c6fb90",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -8826,7 +8759,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7ce43328-929c-47a5-801f-5876644f2d60",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -9159,17 +9092,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.8380222,
-    "lon": 4.340703886,
-    "name": "Saint-Gilles 92",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "ef643dea-7bf9-42a3-a6aa-133b2f968a40",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -10300,17 +10222,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83774916,
-    "lon": 4.336169858,
-    "name": "Saint-Gilles 85",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "b7b06c87-6780-4db9-9716-5b1117992d10",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.79703202,
     "lon": 4.331986112,
     "name": "Uccle ARV 174",
@@ -10412,8 +10323,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "03ccc443-a8d9-4ad7-bb09-ca5180872654",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -10822,18 +10733,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83077976,
-    "lon": 4.34464884,
-    "name": "Saint-Gilles 13",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "971c5ff1-ca2a-4043-91ce-ee44ad91f608",
-    "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.82675045,
     "lon": 4.400389997,
     "name": "Etterbeek 55",
@@ -10997,17 +10896,6 @@
     "station_id": "3649680b-d632-4be1-81df-755c8c5a6978",
     "vehicle_capacity": {
      "dott_bicycle": 2
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.8377227,
-    "lon": 4.340664535,
-    "name": "Saint-Gilles 44",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "1509e2ba-c8e2-440e-8457-091d169ad524",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -11870,17 +11758,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83560157,
-    "lon": 4.333319572,
-    "name": "Saint-Gilles 55",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "88a23111-340a-4dcc-a065-7dbd34561ea8",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.81169669,
     "lon": 4.366472661,
     "name": "Uccle ARV 160",
@@ -12429,8 +12306,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "3c253636-8a64-4c51-b61f-8d760c1ddb64",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -12792,17 +12669,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83412208,
-    "lon": 4.336240926,
-    "name": "Saint-Gilles 97",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "96578ced-9d0f-4f58-b32c-9a48c6ac50cc",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.89545496,
     "lon": 4.371127441,
     "name": "Ville 558",
@@ -13047,8 +12913,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "9a62e0bc-5455-4d11-b67f-01deb50c5ba8",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -13366,8 +13232,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ccde6171-287b-416b-8f30-892d72fcf3e0",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -13897,24 +13763,13 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83720256,
-    "lon": 4.34000578,
-    "name": "Saint-Gilles 68",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "4572c0e8-1bb7-4290-b78a-a2b0d0e168ac",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.80754375,
     "lon": 4.35723908,
     "name": "Uccle ARV 102",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "40644e02-4024-4409-b6d5-1a4fa679ef3c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -14045,8 +13900,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "eeb17989-1760-4646-846c-3d76b0409c00",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -14295,8 +14150,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "58d6637f-0f39-48bb-83af-a14fc7cdeccc",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -14806,17 +14661,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83649024,
-    "lon": 4.339112744,
-    "name": "Saint-Gilles 82",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "6ece65d4-eb51-42e5-8ce5-eb3be22dfba4",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.87634391,
     "lon": 4.333315122,
     "name": "Jette 86",
@@ -15320,8 +15164,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ab470623-36f5-4e30-865c-bcea7a802aa4",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -15545,8 +15389,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "42e7f413-de17-4c4f-b793-b45240d458f4",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -16019,8 +15863,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "41a8a2b0-ab32-42ef-8e12-17e7baa14aa4",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -16233,8 +16077,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c3d4297a-b6e9-418a-9fef-5a84d0b41d10",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -16245,7 +16089,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c9bf1ccb-c267-4562-91ab-0149cce6e210",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -16483,8 +16327,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "30acaf93-1d1d-4309-b4b2-750ef5cd3a00",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -16756,7 +16600,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "a782d65e-902d-4c3c-9ea0-be7d4568e43c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -18265,8 +18109,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "cae13a58-fd48-4273-a3ac-aa0e2c0054e8",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -18503,8 +18347,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "11e0e1a3-9678-4d60-8cca-f85e2fa8ae60",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -19144,7 +18988,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "e939462c-5b59-4eda-ae99-9c9a5909cc44",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -19906,7 +19750,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "12e0010b-79e3-403a-b190-39ce09faa5d4",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -21310,17 +21154,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83714207,
-    "lon": 4.335071003,
-    "name": "Saint-Gilles 53",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "5d8d4de1-6c6f-45b7-9b89-ab6964959a80",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.82656018,
     "lon": 4.396592956,
     "name": "Etterbeek 58",
@@ -21563,8 +21396,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "63b8987a-6d8f-4916-9e89-4a96d14b8fd0",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -21694,17 +21527,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83851532,
-    "lon": 4.336703138,
-    "name": "Saint-Gilles 84",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "f783fa89-2992-43d9-967e-8df771e751a0",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -22174,7 +21996,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "6e7aa584-8c24-4cc6-b009-6bd6629b563c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -22630,17 +22452,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83509105,
-    "lon": 4.338024884,
-    "name": "Saint-Gilles 35",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "a9f18e8a-2d93-4da0-931e-6bd8bcc6a6ec",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.81565751,
     "lon": 4.366970874,
     "name": "Uccle ARV 155",
@@ -22990,7 +22801,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "4e598ae9-9814-4e1e-9f73-5da262ebdd74",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -23608,8 +23419,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "86e34fd8-a23a-4567-8204-2e8ac618de14",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -23622,17 +23433,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83591602,
-    "lon": 4.338022803,
-    "name": "Saint-Gilles 87",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "ec4f0778-02a4-4f74-894c-6e53c96331a8",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -24011,17 +23811,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83538578,
-    "lon": 4.339789709,
-    "name": "Saint-Gilles 11",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "092213b9-338a-4aab-b7bb-3110f3a7b098",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -24696,17 +24485,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83449543,
-    "lon": 4.337008968,
-    "name": "Saint-Gilles 14",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "7ed722b9-37d1-4733-8ba6-8693e081b428",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.83626164,
     "lon": 4.415117253,
     "name": "Woluwe-Saint-Pierre 161",
@@ -25024,17 +24802,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.79479905,
-    "lon": 4.343101885,
-    "name": "Uccle ARV 77",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "d5930524-bb27-4984-bd61-4b8f736801c4",
-    "vehicle_capacity": {
-     "dott_bicycle": 0
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.84392855,
     "lon": 4.344940186,
     "name": "Ville 270",
@@ -25067,17 +24834,6 @@
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83547788,
-    "lon": 4.341807127,
-    "name": "Saint-Gilles 94",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "91be2126-8806-453b-a32d-677aed706b34",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -25205,8 +24961,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "bc15b23d-3b24-4b67-985c-75202aaf6eec",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -26034,8 +25790,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "59899c41-e9f2-45da-b203-527264d4bb1c",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -26487,7 +26243,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "a6341d86-1ae0-4062-a0e7-0a6ff264fd98",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -27371,8 +27127,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "955eda63-64e0-4ba3-a0c7-54320c30c100",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
