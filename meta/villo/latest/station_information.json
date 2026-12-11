@@ -34,15 +34,15 @@
     "name": [
      {
       "language": "en",
-      "text": "002 - ELOY"
+      "text": "ELOY"
      },
      {
       "language": "nl",
-      "text": "002 - ELOY"
+      "text": "ELOY"
      },
      {
       "language": "fr",
-      "text": "002 - ELOY"
+      "text": "ELOY"
      }
     ],
     "station_id": "2"
@@ -402,15 +402,15 @@
     "name": [
      {
       "language": "en",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      },
      {
       "language": "nl",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      },
      {
       "language": "fr",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      }
     ],
     "station_id": "18"
@@ -719,20 +719,20 @@
     "_is_bonus": false,
     "address": "Rue Antoine Dansaert 64 / Antoine Dansaertstraat 64",
     "capacity": 35,
-    "lat": 50.8502235708238,
-    "lon": 4.34613673736941,
+    "lat": 50.850224,
+    "lon": 4.346137,
     "name": [
      {
       "language": "en",
-      "text": "032 - DANSAERT"
+      "text": "DANSAERT"
      },
      {
       "language": "nl",
-      "text": "032 - DANSAERT"
+      "text": "DANSAERT"
      },
      {
       "language": "fr",
-      "text": "032 - DANSAERT"
+      "text": "DANSAERT"
      }
     ],
     "station_id": "32"
@@ -747,15 +747,15 @@
     "name": [
      {
       "language": "en",
-      "text": "033 - MORT SUBITE"
+      "text": "MORT SUBITE"
      },
      {
       "language": "nl",
-      "text": "033 - MORT SUBITE"
+      "text": "MORT SUBITE"
      },
      {
       "language": "fr",
-      "text": "033 - MORT SUBITE"
+      "text": "MORT SUBITE"
      }
     ],
     "station_id": "33"
@@ -1138,15 +1138,15 @@
     "name": [
      {
       "language": "en",
-      "text": "050 - RIBAUCOURT"
+      "text": "RIBAUCOURT"
      },
      {
       "language": "nl",
-      "text": "050 - RIBAUCOURT"
+      "text": "RIBAUCOURT"
      },
      {
       "language": "fr",
-      "text": "050 - RIBAUCOURT"
+      "text": "RIBAUCOURT"
      }
     ],
     "station_id": "50"
@@ -1299,15 +1299,15 @@
     "name": [
      {
       "language": "en",
-      "text": "057 - MADOU"
+      "text": "MADOU"
      },
      {
       "language": "nl",
-      "text": "057 - MADOU"
+      "text": "MADOU"
      },
      {
       "language": "fr",
-      "text": "057 - MADOU"
+      "text": "MADOU"
      }
     ],
     "station_id": "57"
@@ -1690,15 +1690,15 @@
     "name": [
      {
       "language": "en",
-      "text": "074 - PLACE LOIX / LOIXPLEIN"
+      "text": "PLACE LOIX / LOIXPLEIN"
      },
      {
       "language": "nl",
-      "text": "074 - PLACE LOIX / LOIXPLEIN"
+      "text": "PLACE LOIX / LOIXPLEIN"
      },
      {
       "language": "fr",
-      "text": "074 - PLACE LOIX / LOIXPLEIN"
+      "text": "PLACE LOIX / LOIXPLEIN"
      }
     ],
     "station_id": "74"
@@ -2196,15 +2196,15 @@
     "name": [
      {
       "language": "en",
-      "text": "096 - HOTEL PRESIDENT / PRESIDENT HOTEL"
+      "text": "HOTEL PRESIDENT / PRESIDENT HOTEL"
      },
      {
       "language": "nl",
-      "text": "096 - HOTEL PRESIDENT / PRESIDENT HOTEL"
+      "text": "HOTEL PRESIDENT / PRESIDENT HOTEL"
      },
      {
       "language": "fr",
-      "text": "096 - HOTEL PRESIDENT / PRESIDENT HOTEL"
+      "text": "HOTEL PRESIDENT / PRESIDENT HOTEL"
      }
     ],
     "station_id": "96"
@@ -2472,15 +2472,15 @@
     "name": [
      {
       "language": "en",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      },
      {
       "language": "nl",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      },
      {
       "language": "fr",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      }
     ],
     "station_id": "108"
@@ -2495,15 +2495,15 @@
     "name": [
      {
       "language": "en",
-      "text": "109 - CHATELAIN / KASTELEIN"
+      "text": "CHATELAIN / KASTELEIN"
      },
      {
       "language": "nl",
-      "text": "109 - CHATELAIN / KASTELEIN"
+      "text": "CHATELAIN / KASTELEIN"
      },
      {
       "language": "fr",
-      "text": "109 - CHATELAIN / KASTELEIN"
+      "text": "CHATELAIN / KASTELEIN"
      }
     ],
     "station_id": "109"
@@ -2541,15 +2541,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ETANGS MELLAERTS / MELLAERTS VIJVERS"
+      "text": "111 - ETANGS MELLAERTS / MELLAERTS VIJVERS"
      },
      {
       "language": "nl",
-      "text": "ETANGS MELLAERTS / MELLAERTS VIJVERS"
+      "text": "111 - ETANGS MELLAERTS / MELLAERTS VIJVERS"
      },
      {
       "language": "fr",
-      "text": "ETANGS MELLAERTS / MELLAERTS VIJVERS"
+      "text": "111 - ETANGS MELLAERTS / MELLAERTS VIJVERS"
      }
     ],
     "station_id": "111"
@@ -2725,15 +2725,15 @@
     "name": [
      {
       "language": "en",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      },
      {
       "language": "nl",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      },
      {
       "language": "fr",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      }
     ],
     "station_id": "119"
@@ -2978,15 +2978,15 @@
     "name": [
      {
       "language": "en",
-      "text": "131 - JARDIN MASSART / MASSARTTUIN"
+      "text": "JARDIN MASSART / MASSARTTUIN"
      },
      {
       "language": "nl",
-      "text": "131 - JARDIN MASSART / MASSARTTUIN"
+      "text": "JARDIN MASSART / MASSARTTUIN"
      },
      {
       "language": "fr",
-      "text": "131 - JARDIN MASSART / MASSARTTUIN"
+      "text": "JARDIN MASSART / MASSARTTUIN"
      }
     ],
     "station_id": "131"
@@ -4289,15 +4289,15 @@
     "name": [
      {
       "language": "en",
-      "text": "189 - PLACE VAN MEYEL / VAN MEYELPLEIN"
+      "text": "PLACE VAN MEYEL / VAN MEYELPLEIN"
      },
      {
       "language": "nl",
-      "text": "189 - PLACE VAN MEYEL / VAN MEYELPLEIN"
+      "text": "PLACE VAN MEYEL / VAN MEYELPLEIN"
      },
      {
       "language": "fr",
-      "text": "189 - PLACE VAN MEYEL / VAN MEYELPLEIN"
+      "text": "PLACE VAN MEYEL / VAN MEYELPLEIN"
      }
     ],
     "station_id": "189"
@@ -4703,15 +4703,15 @@
     "name": [
      {
       "language": "en",
-      "text": "207 - BIESTEBROECK / BIESTEBROEK"
+      "text": "BIESTEBROECK / BIESTEBROEK"
      },
      {
       "language": "nl",
-      "text": "207 - BIESTEBROECK / BIESTEBROEK"
+      "text": "BIESTEBROECK / BIESTEBROEK"
      },
      {
       "language": "fr",
-      "text": "207 - BIESTEBROECK / BIESTEBROEK"
+      "text": "BIESTEBROECK / BIESTEBROEK"
      }
     ],
     "station_id": "207"
@@ -4795,15 +4795,15 @@
     "name": [
      {
       "language": "en",
-      "text": "211 - METRO CERIA / METRO COOVI"
+      "text": "METRO CERIA / METRO COOVI"
      },
      {
       "language": "nl",
-      "text": "211 - METRO CERIA / METRO COOVI"
+      "text": "METRO CERIA / METRO COOVI"
      },
      {
       "language": "fr",
-      "text": "211 - METRO CERIA / METRO COOVI"
+      "text": "METRO CERIA / METRO COOVI"
      }
     ],
     "station_id": "211"
@@ -4951,20 +4951,20 @@
     "_is_bonus": false,
     "address": "DELACROIX - RUE DE BIRMINGHAM 96 / BIRMINGHAMSTRAAT 96",
     "capacity": 25,
-    "lat": 50.845978218314,
-    "lon": 4.3232258415201,
+    "lat": 50.845978,
+    "lon": 4.323226,
     "name": [
      {
       "language": "en",
-      "text": "218 - DELACROIX"
+      "text": "DELACROIX"
      },
      {
       "language": "nl",
-      "text": "218 - DELACROIX"
+      "text": "DELACROIX"
      },
      {
       "language": "fr",
-      "text": "218 - DELACROIX"
+      "text": "DELACROIX"
      }
     ],
     "station_id": "218"
@@ -5301,15 +5301,15 @@
     "name": [
      {
       "language": "en",
-      "text": "233 - PARC DUDEN / DUDENPARK"
+      "text": "PARC DUDEN / DUDENPARK"
      },
      {
       "language": "nl",
-      "text": "233 - PARC DUDEN / DUDENPARK"
+      "text": "PARC DUDEN / DUDENPARK"
      },
      {
       "language": "fr",
-      "text": "233 - PARC DUDEN / DUDENPARK"
+      "text": "PARC DUDEN / DUDENPARK"
      }
     ],
     "station_id": "233"
@@ -5853,15 +5853,15 @@
     "name": [
      {
       "language": "en",
-      "text": "257 - MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
+      "text": "MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
      },
      {
       "language": "nl",
-      "text": "257 - MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
+      "text": "MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
      },
      {
       "language": "fr",
-      "text": "257 - MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
+      "text": "MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
      }
     ],
     "station_id": "257"
@@ -6106,15 +6106,15 @@
     "name": [
      {
       "language": "en",
-      "text": "268 - DUNANT"
+      "text": "DUNANT"
      },
      {
       "language": "nl",
-      "text": "268 - DUNANT"
+      "text": "DUNANT"
      },
      {
       "language": "fr",
-      "text": "268 - DUNANT"
+      "text": "DUNANT"
      }
     ],
     "station_id": "268"
@@ -6704,15 +6704,15 @@
     "name": [
      {
       "language": "en",
-      "text": "294 - WIENER"
+      "text": "WIENER"
      },
      {
       "language": "nl",
-      "text": "294 - WIENER"
+      "text": "WIENER"
      },
      {
       "language": "fr",
-      "text": "294 - WIENER"
+      "text": "WIENER"
      }
     ],
     "station_id": "294"
@@ -7095,15 +7095,15 @@
     "name": [
      {
       "language": "en",
-      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
      },
      {
       "language": "nl",
-      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
      },
      {
       "language": "fr",
-      "text": "312 - CENTRE CULTUREL / CULTUREEL CENTRUM"
+      "text": "CENTRE CULTUREL / CULTUREEL CENTRUM"
      }
     ],
     "station_id": "312"
@@ -7532,15 +7532,15 @@
     "name": [
      {
       "language": "en",
-      "text": "332 - VERGOTE"
+      "text": "VERGOTE"
      },
      {
       "language": "nl",
-      "text": "332 - VERGOTE"
+      "text": "VERGOTE"
      },
      {
       "language": "fr",
-      "text": "332 - VERGOTE"
+      "text": "VERGOTE"
      }
     ],
     "station_id": "332"
