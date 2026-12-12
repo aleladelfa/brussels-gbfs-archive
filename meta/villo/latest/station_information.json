@@ -34,15 +34,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ELOY"
+      "text": "002 - ELOY"
      },
      {
       "language": "nl",
-      "text": "ELOY"
+      "text": "002 - ELOY"
      },
      {
       "language": "fr",
-      "text": "ELOY"
+      "text": "002 - ELOY"
      }
     ],
     "station_id": "2"
@@ -57,15 +57,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
      }
     ],
     "station_id": "3"
@@ -126,15 +126,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GARE CENTRALE / CENTRAAL STATION"
+      "text": "006 - GARE CENTRALE / CENTRAAL STATION"
      },
      {
       "language": "nl",
-      "text": "GARE CENTRALE / CENTRAAL STATION"
+      "text": "006 - GARE CENTRALE / CENTRAAL STATION"
      },
      {
       "language": "fr",
-      "text": "GARE CENTRALE / CENTRAAL STATION"
+      "text": "006 - GARE CENTRALE / CENTRAAL STATION"
      }
     ],
     "station_id": "6"
@@ -218,15 +218,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CHAPELLE / KAPELLEKERK"
+      "text": "010 - CHAPELLE / KAPELLEKERK"
      },
      {
       "language": "nl",
-      "text": "CHAPELLE / KAPELLEKERK"
+      "text": "010 - CHAPELLE / KAPELLEKERK"
      },
      {
       "language": "fr",
-      "text": "CHAPELLE / KAPELLEKERK"
+      "text": "010 - CHAPELLE / KAPELLEKERK"
      }
     ],
     "station_id": "10"
@@ -719,20 +719,20 @@
     "_is_bonus": false,
     "address": "Rue Antoine Dansaert 64 / Antoine Dansaertstraat 64",
     "capacity": 35,
-    "lat": 50.850224,
-    "lon": 4.346137,
+    "lat": 50.8502235708238,
+    "lon": 4.34613673736941,
     "name": [
      {
       "language": "en",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "nl",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "fr",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      }
     ],
     "station_id": "32"
@@ -770,15 +770,15 @@
     "name": [
      {
       "language": "en",
-      "text": "FONTAINAS"
+      "text": "034 - FONTAINAS"
      },
      {
       "language": "nl",
-      "text": "FONTAINAS"
+      "text": "034 - FONTAINAS"
      },
      {
       "language": "fr",
-      "text": "FONTAINAS"
+      "text": "034 - FONTAINAS"
      }
     ],
     "station_id": "34"
@@ -954,15 +954,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      }
     ],
     "station_id": "42"
@@ -1046,15 +1046,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ALBERTINE / ALBERTINA"
+      "text": "046 - ALBERTINE / ALBERTINA"
      },
      {
       "language": "nl",
-      "text": "ALBERTINE / ALBERTINA"
+      "text": "046 - ALBERTINE / ALBERTINA"
      },
      {
       "language": "fr",
-      "text": "ALBERTINE / ALBERTINA"
+      "text": "046 - ALBERTINE / ALBERTINA"
      }
     ],
     "station_id": "46"
@@ -2334,15 +2334,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MUSEUM"
+      "text": "102 - MUSEUM"
      },
      {
       "language": "nl",
-      "text": "MUSEUM"
+      "text": "102 - MUSEUM"
      },
      {
       "language": "fr",
-      "text": "MUSEUM"
+      "text": "102 - MUSEUM"
      }
     ],
     "station_id": "102"
@@ -4082,15 +4082,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JOURDAN"
+      "text": "180 - JOURDAN"
      },
      {
       "language": "nl",
-      "text": "JOURDAN"
+      "text": "180 - JOURDAN"
      },
      {
       "language": "fr",
-      "text": "JOURDAN"
+      "text": "180 - JOURDAN"
      }
     ],
     "station_id": "180"
@@ -4197,15 +4197,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PERE DE DEKEN / PATER DE DEKEN"
+      "text": "185 - PERE DE DEKEN / PATER DE DEKEN"
      },
      {
       "language": "nl",
-      "text": "PERE DE DEKEN / PATER DE DEKEN"
+      "text": "185 - PERE DE DEKEN / PATER DE DEKEN"
      },
      {
       "language": "fr",
-      "text": "PERE DE DEKEN / PATER DE DEKEN"
+      "text": "185 - PERE DE DEKEN / PATER DE DEKEN"
      }
     ],
     "station_id": "185"
@@ -4473,15 +4473,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DE SMET"
+      "text": "197 - DE SMET"
      },
      {
       "language": "nl",
-      "text": "DE SMET"
+      "text": "197 - DE SMET"
      },
      {
       "language": "fr",
-      "text": "DE SMET"
+      "text": "197 - DE SMET"
      }
     ],
     "station_id": "197"
@@ -4542,15 +4542,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VETERANS COLONIAUX / KOLONIALE VETERANEN"
+      "text": "200 - VETERANS COLONIAUX / KOLONIALE VETERANEN"
      },
      {
       "language": "nl",
-      "text": "VETERANS COLONIAUX / KOLONIALE VETERANEN"
+      "text": "200 - VETERANS COLONIAUX / KOLONIALE VETERANEN"
      },
      {
       "language": "fr",
-      "text": "VETERANS COLONIAUX / KOLONIALE VETERANEN"
+      "text": "200 - VETERANS COLONIAUX / KOLONIALE VETERANEN"
      }
     ],
     "station_id": "200"
@@ -5255,15 +5255,15 @@
     "name": [
      {
       "language": "en",
-      "text": "KERSBEEK"
+      "text": "231 - KERSBEEK"
      },
      {
       "language": "nl",
-      "text": "KERSBEEK"
+      "text": "231 - KERSBEEK"
      },
      {
       "language": "fr",
-      "text": "KERSBEEK"
+      "text": "231 - KERSBEEK"
      }
     ],
     "station_id": "231"
@@ -5462,15 +5462,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VANDERKINDERE"
+      "text": "240 - VANDERKINDERE"
      },
      {
       "language": "nl",
-      "text": "VANDERKINDERE"
+      "text": "240 - VANDERKINDERE"
      },
      {
       "language": "fr",
-      "text": "VANDERKINDERE"
+      "text": "240 - VANDERKINDERE"
      }
     ],
     "station_id": "240"
@@ -5508,15 +5508,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "nl",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "fr",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      }
     ],
     "station_id": "242"
@@ -5761,15 +5761,15 @@
     "name": [
      {
       "language": "en",
-      "text": "REINE FABIOLA / KONINGIN FABIOLA"
+      "text": "253 - REINE FABIOLA / KONINGIN FABIOLA"
      },
      {
       "language": "nl",
-      "text": "REINE FABIOLA / KONINGIN FABIOLA"
+      "text": "253 - REINE FABIOLA / KONINGIN FABIOLA"
      },
      {
       "language": "fr",
-      "text": "REINE FABIOLA / KONINGIN FABIOLA"
+      "text": "253 - REINE FABIOLA / KONINGIN FABIOLA"
      }
     ],
     "station_id": "253"
@@ -5853,15 +5853,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
+      "text": "257 - MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
      },
      {
       "language": "nl",
-      "text": "MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
+      "text": "257 - MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
      },
      {
       "language": "fr",
-      "text": "MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
+      "text": "257 - MARGUERITE D'AUTR. / MARGARETHA VAN OOSTENR."
      }
     ],
     "station_id": "257"
@@ -5899,15 +5899,15 @@
     "name": [
      {
       "language": "en",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      },
      {
       "language": "nl",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      },
      {
       "language": "fr",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      }
     ],
     "station_id": "259"
@@ -6221,15 +6221,15 @@
     "name": [
      {
       "language": "en",
-      "text": "TAMARIS / TAMARISKEN"
+      "text": "273 - TAMARIS / TAMARISKEN"
      },
      {
       "language": "nl",
-      "text": "TAMARIS / TAMARISKEN"
+      "text": "273 - TAMARIS / TAMARISKEN"
      },
      {
       "language": "fr",
-      "text": "TAMARIS / TAMARISKEN"
+      "text": "273 - TAMARIS / TAMARISKEN"
      }
     ],
     "station_id": "273"
@@ -6428,15 +6428,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CENTENAIRE / EEUWFEEST"
+      "text": "282 - CENTENAIRE / EEUWFEEST"
      },
      {
       "language": "nl",
-      "text": "CENTENAIRE / EEUWFEEST"
+      "text": "282 - CENTENAIRE / EEUWFEEST"
      },
      {
       "language": "fr",
-      "text": "CENTENAIRE / EEUWFEEST"
+      "text": "282 - CENTENAIRE / EEUWFEEST"
      }
     ],
     "station_id": "282"
@@ -6474,15 +6474,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CLAESSENS"
+      "text": "284 - CLAESSENS"
      },
      {
       "language": "nl",
-      "text": "CLAESSENS"
+      "text": "284 - CLAESSENS"
      },
      {
       "language": "fr",
-      "text": "CLAESSENS"
+      "text": "284 - CLAESSENS"
      }
     ],
     "station_id": "284"
@@ -6773,15 +6773,15 @@
     "name": [
      {
       "language": "en",
-      "text": "TENREUKEN"
+      "text": "297 - TENREUKEN"
      },
      {
       "language": "nl",
-      "text": "TENREUKEN"
+      "text": "297 - TENREUKEN"
      },
      {
       "language": "fr",
-      "text": "TENREUKEN"
+      "text": "297 - TENREUKEN"
      }
     ],
     "station_id": "297"
@@ -7072,15 +7072,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      },
      {
       "language": "nl",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      },
      {
       "language": "fr",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      }
     ],
     "station_id": "311"
@@ -7348,15 +7348,15 @@
     "name": [
      {
       "language": "en",
-      "text": "THOMAS BALIS"
+      "text": "324 - THOMAS BALIS"
      },
      {
       "language": "nl",
-      "text": "THOMAS BALIS"
+      "text": "324 - THOMAS BALIS"
      },
      {
       "language": "fr",
-      "text": "THOMAS BALIS"
+      "text": "324 - THOMAS BALIS"
      }
     ],
     "station_id": "324"
@@ -7463,15 +7463,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ROODEBEEK"
+      "text": "329 - ROODEBEEK"
      },
      {
       "language": "nl",
-      "text": "ROODEBEEK"
+      "text": "329 - ROODEBEEK"
      },
      {
       "language": "fr",
-      "text": "ROODEBEEK"
+      "text": "329 - ROODEBEEK"
      }
     ],
     "station_id": "329"
@@ -7854,15 +7854,15 @@
     "name": [
      {
       "language": "en",
-      "text": "RECHERCHE / RESEARCH"
+      "text": "346 - RECHERCHE / RESEARCH"
      },
      {
       "language": "nl",
-      "text": "RECHERCHE / RESEARCH"
+      "text": "346 - RECHERCHE / RESEARCH"
      },
      {
       "language": "fr",
-      "text": "RECHERCHE / RESEARCH"
+      "text": "346 - RECHERCHE / RESEARCH"
      }
     ],
     "station_id": "346"
