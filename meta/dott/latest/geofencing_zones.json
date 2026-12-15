@@ -2437,6 +2437,58 @@
        [
         [
          [
+          4.344476465159888,
+          50.84700403577425
+         ],
+         [
+          4.346337918216223,
+          50.84606242419129
+         ],
+         [
+          4.3470031060519165,
+          50.84700403577425
+         ],
+         [
+          4.344760779315466,
+          50.84712258264814
+         ],
+         [
+          4.344476465159888,
+          50.84700403577425
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       },
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_scooter"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
           4.32715701236392,
           50.881154435273636
          ],
@@ -3439,6 +3491,58 @@
        {
         "maximum_speed_kph": 7,
         "ride_allowed": true,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_scooter"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.40751302794494,
+          50.795397103560305
+         ],
+         [
+          4.40752912119903,
+          50.795203827370244
+         ],
+         [
+          4.408065563002008,
+          50.7951648329543
+         ],
+         [
+          4.408081656256098,
+          50.795397103560305
+         ],
+         [
+          4.40751302794494,
+          50.795397103560305
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       },
+       {
+        "ride_allowed": false,
         "ride_through_allowed": true,
         "station_parking": false,
         "vehicle_type_id": [
