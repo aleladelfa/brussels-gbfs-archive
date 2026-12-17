@@ -405,6 +405,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86371323,
+    "lon": 4.289543309,
+    "name": "Berchem-Sainte-Agathe 4",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "defd2b6a-e938-464f-8b4e-368890904d1c",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.83244172,
     "lon": 4.443749246,
     "name": "Woluwe-Saint-Pierre 84",
@@ -489,6 +501,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86234537,
+    "lon": 4.300797284,
+    "name": "Woluwe-Saint-Lambert 69",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "c6cc68e2-4c72-480a-b824-c8f838b9318c",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.86345771,
     "lon": 4.324664884,
     "name": "Koekelberg 8",
@@ -553,6 +577,18 @@
     "name": "Anderlecht 187",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "b25390db-99c3-454a-acac-70bc96438fc8",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86363171,
+    "lon": 4.30445131,
+    "name": "Berchem-Sainte-Agathe 14",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "4ccd2ae6-7cd1-47f4-a754-d0e3ca9e06a4",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -1344,6 +1380,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86527234,
+    "lon": 4.300067086,
+    "name": "Berchem-Sainte-Agathe 22",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "91b89e2d-fb5b-4aa4-891d-f910999b9d34",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.86454417,
     "lon": 4.394587617,
     "name": "Schaerbeek 70",
@@ -1894,6 +1942,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86034514,
+    "lon": 4.283209783,
+    "name": "Berchem-Sainte-Agathe 2",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "b4fa335e-8b7b-48b9-b6ca-4dd9200f5770",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.83275231,
     "lon": 4.394290657,
     "name": "Etterbeek 7",
@@ -2271,8 +2331,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c4ecbcb3-d883-4a01-b550-bc48c116ebd8",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -2460,6 +2520,18 @@
     "name": "Ville 89",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "56a41113-6752-4eec-9f4a-059aa6a61634",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86692291,
+    "lon": 4.309610764,
+    "name": "Berchem-Sainte-Agathe 28",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "0dc2536a-46db-4985-8a7c-a663707013dc",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -3766,6 +3838,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86443563,
+    "lon": 4.282170144,
+    "name": "Berchem-Sainte-Agathe 5",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "0df8e2e2-8040-412d-9316-97f32f0284e8",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.84024971,
     "lon": 4.465210245,
     "name": "Woluwe-Saint-Pierre 98",
@@ -4852,6 +4936,18 @@
     "name": "Ville 92",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "755cbda9-7171-41f4-a02a-51b4c0149908",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86840367,
+    "lon": 4.311959785,
+    "name": "Ganshoren 49",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "be5d4754-572e-41ee-b792-9323cd7c4d64",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -5986,6 +6082,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86856726,
+    "lon": 4.303217855,
+    "name": "Berchem-Sainte-Agathe 17",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "64eb5f03-5df1-4bf4-9ec9-5776e8fae600",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.80390164,
     "lon": 4.334562891,
     "name": "Uccle ARV 216",
@@ -6506,18 +6614,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.84252744,
-    "lon": 4.383172001,
-    "name": "Ville 7",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "abb1b3a4-d4d8-4440-83ab-4b5c957c51c0",
-    "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.84814902,
     "lon": 4.331592098,
     "name": "Molenbeek-Saint-Jean 3",
@@ -6559,6 +6655,18 @@
     "name": "Ville 375",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "1f3150c4-4896-4bf4-abc6-87d2ddfb9c68",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.87115048,
+    "lon": 4.290533014,
+    "name": "Berchem-Sainte-Agathe 31",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "f59f4a46-9ef3-42e1-b10f-4819aa49e994",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -7437,7 +7545,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ced9449a-e60f-4134-8575-f48a42eb3688",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -7608,18 +7716,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.84406257,
-    "lon": 4.380480716,
-    "name": "Ville 508",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "5ea6e701-5c0f-41b1-aab9-8a6de9f0a190",
-    "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.81406633,
     "lon": 4.433932948,
     "name": "Auderghem 42",
@@ -7661,6 +7757,18 @@
     "name": "Jette 8",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "17b4ed25-0a7d-479c-b93d-e59aaaf661cc",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.85984466,
+    "lon": 4.295910668,
+    "name": "Berchem-Sainte-Agathe 20",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "47656b69-577d-46cd-9911-ae50541f1e9c",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -7732,6 +7840,18 @@
     "name": "Schaerbeek 124",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ef925eeb-d36b-439e-9c79-8f001207c9ec",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86361865,
+    "lon": 4.298611045,
+    "name": "Berchem-Sainte-Agathe 32",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "66424d06-bb94-40f1-adcd-9d943b8dcd88",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -8176,7 +8296,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7b770f8a-4b02-4d63-a8e2-298f2eb12f14",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -8330,7 +8450,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "a7b1f89d-0961-4946-91e0-89479cd01370",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -8364,18 +8484,6 @@
     "name": "Etterbeek 43",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "b64c1ed8-b176-4e4d-b0b2-29b775935978",
-    "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.84318564,
-    "lon": 4.381167099,
-    "name": "Ville 6",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "4d3e89f1-9df2-49f3-905e-9078db7e1bec",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -8704,7 +8812,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "329e502e-1862-41ce-8697-0c924ca1c188",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -8786,7 +8894,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "39299df7-27d8-4155-8162-4beac4a3016c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -8892,6 +9000,18 @@
     "name": "Etterbeek 90",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7b9ec88e-2ce3-4e50-ac89-6aaaef627a5c",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86597255,
+    "lon": 4.302115711,
+    "name": "Berchem-Sainte-Agathe 23",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "5e72d07c-0eac-43a3-8ca9-4161346aab3c",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -10738,6 +10858,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.8727357,
+    "lon": 4.289142865,
+    "name": "Berchem-Sainte-Agathe 27",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "3dcb1ee8-f4e9-4d46-ab95-8703db434ad0",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.80108487,
     "lon": 4.336473357,
     "name": "Uccle 5",
@@ -11015,6 +11147,18 @@
     "name": "Etterbeek 79",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7906f41d-118e-4c08-8408-ef7346c0b3d4",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86473378,
+    "lon": 4.294862179,
+    "name": "Berchem-Sainte-Agathe 12",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "8c1c8a2d-d89e-476c-a18e-9426db0988c0",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -11924,6 +12068,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86920938,
+    "lon": 4.292232287,
+    "name": "Berchem-Sainte-Agathe 24",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "282422e8-d28f-49df-8600-e6d6708a6180",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.78883714,
     "lon": 4.333788908,
     "name": "Uccle ARV 258",
@@ -12000,18 +12156,6 @@
     "name": "Saint-Gilles 1",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "2dced20c-5257-4419-8d7d-f35881018b68",
-    "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.84280809,
-    "lon": 4.383737947,
-    "name": "Ville 8",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "0a6949db-b3fb-4539-b14a-fea3ad64a954",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -12564,6 +12708,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86687263,
+    "lon": 4.284456021,
+    "name": "Berchem-Sainte-Agathe 6",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "887b9e7e-2c6f-442b-9658-da64b5a996d8",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.83637731,
     "lon": 4.318066585,
     "name": "Anderlecht 209",
@@ -12803,6 +12959,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.868827,
+    "lon": 4.309938193,
+    "name": "Berchem-Sainte-Agathe 16",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "4d6c05e5-42ee-4740-8982-490013088fb4",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.81402949,
     "lon": 4.354436423,
     "name": "Uccle ARV 135",
@@ -12890,7 +13058,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "04f3edb0-5c47-438e-8a55-48cda67dfbd8",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -13389,8 +13557,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "4e422565-feb4-4686-8233-231ab076cdf4",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -13448,6 +13616,18 @@
     "name": "Woluwe-Saint-Pierre 8",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "25bbbb39-5525-4664-b8f0-a096652f2cd8",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.85865733,
+    "lon": 4.303178595,
+    "name": "Berchem-Sainte-Agathe 21",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "b88be67d-45aa-4502-88cd-7edf4a577524",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -13887,6 +14067,18 @@
     "name": "Molenbeek-Saint-Jean 48",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "10b893eb-87ed-4e47-b7d2-d1447ce2435c",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86059118,
+    "lon": 4.287206322,
+    "name": "Berchem-Sainte-Agathe 1",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "2ee375a1-73fd-42e1-a774-c4a67ccad040",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -14371,6 +14563,18 @@
     "name": "Ville 542",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "802a0a49-d140-4835-b093-0a27b5e74098",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.8660845,
+    "lon": 4.305198444,
+    "name": "Berchem-Sainte-Agathe 15",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "bd65ef71-5744-4e30-b5ce-20f3de864d74",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -14997,8 +15201,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "094265e0-fc33-4320-b8d3-24897f8af518",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -17869,8 +18073,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "4cb631d1-e453-462d-9671-5f2e4abc6ea4",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -18263,8 +18467,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "11e0e1a3-9678-4d60-8cca-f85e2fa8ae60",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -18417,8 +18621,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "3c184a94-913d-4d64-aa53-35d03aca59dc",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -18774,7 +18978,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7881bd6a-ebee-41ef-b86d-1539424895b8",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -19820,7 +20024,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "0577afc9-a32f-4cc5-840a-def6c5bd86f0",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -19861,6 +20065,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86643535,
+    "lon": 4.303455535,
+    "name": "Berchem-Sainte-Agathe 34",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "e115cb03-045f-49b7-8f74-e6467596f910",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.81503866,
     "lon": 4.266367332,
     "name": "Anderlecht 199",
@@ -19878,6 +20094,18 @@
     "name": "Schaerbeek 96",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c33ce7f5-bed1-4500-b41e-e1aec6a92a28",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.87251293,
+    "lon": 4.290314575,
+    "name": "Berchem-Sainte-Agathe 11",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "d919f328-4342-4031-8942-3862e1b48b74",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -20454,6 +20682,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86972039,
+    "lon": 4.287270757,
+    "name": "Berchem-Sainte-Agathe 9",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "3ebaca72-d641-4002-aaa5-253b4f9f19c4",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.8269105,
     "lon": 4.385123836,
     "name": "Etterbeek 26",
@@ -20754,6 +20994,18 @@
     "name": "Woluwe-Saint-Pierre 4",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "4294f258-7818-4f5b-b1a0-04b53d380c0c",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86699877,
+    "lon": 4.299048255,
+    "name": "Berchem-Sainte-Agathe 18",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "da04805a-09cd-48a0-82e2-242592d16bc0",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -22608,8 +22860,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "55037812-1524-4166-a168-cc7957ba2d84",
     "vehicle_capacity": {
-     "dott_bicycle": 0,
-     "dott_scooter": 0
+     "dott_bicycle": 5,
+     "dott_scooter": 5
     }
    },
    {
@@ -22842,6 +23094,18 @@
     "name": "Molenbeek-Saint-Jean 51",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "926d5294-9129-4f64-a2d4-34bd125861ec",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86117634,
+    "lon": 4.30363431,
+    "name": "Berchem-Sainte-Agathe 29",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "c5b0d8c7-8e6b-4ce6-a39f-c44dcaf409c8",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -23308,8 +23572,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "86e34fd8-a23a-4567-8204-2e8ac618de14",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -23556,7 +23820,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "2c0a4020-49d5-406b-a3bc-7dc9116c0d8c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -23989,6 +24253,18 @@
     "name": "Anderlecht 101",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "026313cf-d6d6-42f3-af17-c4e419596f38",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.87061677,
+    "lon": 4.293337128,
+    "name": "Berchem-Sainte-Agathe 26",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "4a0acf03-652a-4b25-b866-1984deacce30",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -24871,7 +25147,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "9f702aca-a886-4be8-ab31-7293d4383364",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -24941,6 +25217,18 @@
     "name": "Forest 58",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "6cf750d0-26e0-45b3-ae7c-b52337a5a258",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86712167,
+    "lon": 4.281630131,
+    "name": "Berchem-Sainte-Agathe 7",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "74563060-f814-4d02-9cc8-288682bf5a7c",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -25311,7 +25599,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "3c256e9c-1641-4863-8394-5ceae9eaa3e8",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -27030,6 +27318,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.8684708,
+    "lon": 4.286607735,
+    "name": "Berchem-Sainte-Agathe 8",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "30a7d45f-1e53-4a52-830a-23acd8fefcbc",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.83732709,
     "lon": 4.353401882,
     "name": "Ville 184",
@@ -27373,6 +27673,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86778459,
+    "lon": 4.29365346,
+    "name": "Berchem-Sainte-Agathe 25",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "574156da-64e7-4483-ace7-7012b6a881dc",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.79749679,
     "lon": 4.417544472,
     "name": "Watermael-Boitsfort 75",
@@ -27533,6 +27845,18 @@
     "name": "Forest 68",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "2d9c71e4-26b1-46dc-90d0-a3afea79e7bc",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.87072231,
+    "lon": 4.291361649,
+    "name": "Berchem-Sainte-Agathe 33",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "6245de1d-0261-4858-95f0-f7043e45d304",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5
@@ -27785,8 +28109,8 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "74dcf952-16ab-4637-bda2-deedea2a8e58",
     "vehicle_capacity": {
-     "dott_bicycle": 5,
-     "dott_scooter": 5
+     "dott_bicycle": 0,
+     "dott_scooter": 0
     }
    },
    {
@@ -28310,6 +28634,18 @@
    },
    {
     "is_virtual_station": true,
+    "lat": 50.86452071,
+    "lon": 4.297767066,
+    "name": "Berchem-Sainte-Agathe 13",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "0a7ee2c1-8278-446f-a6de-f30ab3621ad0",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
     "lat": 50.80713975,
     "lon": 4.405032385,
     "name": "Watermael-Boitsfort 21",
@@ -28409,6 +28745,18 @@
     "name": "Jette 84",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "a1b30364-fcec-40f4-bc06-3f7ad8f6b20c",
+    "vehicle_capacity": {
+     "dott_bicycle": 5,
+     "dott_scooter": 5
+    }
+   },
+   {
+    "is_virtual_station": true,
+    "lat": 50.86413682,
+    "lon": 4.297363862,
+    "name": "Berchem-Sainte-Agathe 10",
+    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
+    "station_id": "8436b739-4cb9-49d7-82d2-23d933c34660",
     "vehicle_capacity": {
      "dott_bicycle": 5,
      "dott_scooter": 5

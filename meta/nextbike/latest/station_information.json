@@ -952,6 +952,20 @@
     },
     "short_name": "65047",
     "station_id": "606706911"
+   },
+   {
+    "is_virtual_station": false,
+    "lat": 50.717357,
+    "lon": 3.942134,
+    "name": "Bever Gemeentehuis",
+    "region_id": "1387",
+    "rental_uris": {
+     "android": "https://app.nextbike.net/station?id=662017343",
+     "ios": "https://app.nextbike.net/station?id=662017343",
+     "web": "https://nxtb.it/p/662017343"
+    },
+    "short_name": "65040",
+    "station_id": "662017343"
    }
   ]
  },
