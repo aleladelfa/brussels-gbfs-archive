@@ -16094,7 +16094,7 @@
     "station_id": "7cb9b39f-4a14-40dd-b627-4935499d8227"
    },
    {
-    "capacity": 16,
+    "capacity": 8,
     "is_virtual_station": true,
     "lat": 50.8662,
     "lon": 4.4229,
