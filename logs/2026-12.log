@@ -492,3 +492,16 @@ cooltra: 264 vehicles
 nextbike: 248 vehicles
 nextbike: 69 stations
 lime: 2 vehicles
+run 2026-12-21T08:53:54.235487+00:00
+bolt: 4956 vehicles
+bolt: meta station_information changed, stored
+bolt: meta geofencing_zones changed, stored
+dott: 1913 vehicles
+dott: meta station_information changed, stored
+villo: 360 stations
+villo: meta station_information changed, stored
+cooltra: 263 vehicles
+cooltra: meta geofencing_zones changed, stored
+nextbike: 246 vehicles
+nextbike: 69 stations
+lime: 0 vehicles
