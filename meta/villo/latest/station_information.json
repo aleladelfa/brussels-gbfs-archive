@@ -149,15 +149,15 @@
     "name": [
      {
       "language": "en",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      },
      {
       "language": "nl",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      },
      {
       "language": "fr",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      }
     ],
     "station_id": "7"
@@ -287,15 +287,15 @@
     "name": [
      {
       "language": "en",
-      "text": "LEMONNIER"
+      "text": "013 - LEMONNIER"
      },
      {
       "language": "nl",
-      "text": "LEMONNIER"
+      "text": "013 - LEMONNIER"
      },
      {
       "language": "fr",
-      "text": "LEMONNIER"
+      "text": "013 - LEMONNIER"
      }
     ],
     "station_id": "13"
@@ -719,20 +719,20 @@
     "_is_bonus": false,
     "address": "Rue Antoine Dansaert 64 / Antoine Dansaertstraat 64",
     "capacity": 35,
-    "lat": 50.850224,
-    "lon": 4.346137,
+    "lat": 50.8502235708238,
+    "lon": 4.34613673736941,
     "name": [
      {
       "language": "en",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "nl",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "fr",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      }
     ],
     "station_id": "32"
@@ -1161,15 +1161,15 @@
     "name": [
      {
       "language": "en",
-      "text": "051 - MIDI FONSNY / ZUID FONSNY"
+      "text": "MIDI FONSNY / ZUID FONSNY"
      },
      {
       "language": "nl",
-      "text": "051 - MIDI FONSNY / ZUID FONSNY"
+      "text": "MIDI FONSNY / ZUID FONSNY"
      },
      {
       "language": "fr",
-      "text": "051 - MIDI FONSNY / ZUID FONSNY"
+      "text": "MIDI FONSNY / ZUID FONSNY"
      }
     ],
     "station_id": "51"
@@ -1966,15 +1966,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      },
      {
       "language": "nl",
-      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      },
      {
       "language": "fr",
-      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      }
     ],
     "station_id": "86"
@@ -2334,15 +2334,15 @@
     "name": [
      {
       "language": "en",
-      "text": "102 - MUSEUM"
+      "text": "MUSEUM"
      },
      {
       "language": "nl",
-      "text": "102 - MUSEUM"
+      "text": "MUSEUM"
      },
      {
       "language": "fr",
-      "text": "102 - MUSEUM"
+      "text": "MUSEUM"
      }
     ],
     "station_id": "102"
@@ -2449,15 +2449,15 @@
     "name": [
      {
       "language": "en",
-      "text": "107 - DEFACQZ"
+      "text": "DEFACQZ"
      },
      {
       "language": "nl",
-      "text": "107 - DEFACQZ"
+      "text": "DEFACQZ"
      },
      {
       "language": "fr",
-      "text": "107 - DEFACQZ"
+      "text": "DEFACQZ"
      }
     ],
     "station_id": "107"
@@ -2472,15 +2472,15 @@
     "name": [
      {
       "language": "en",
-      "text": "FLAGEY"
+      "text": "108 - FLAGEY"
      },
      {
       "language": "nl",
-      "text": "FLAGEY"
+      "text": "108 - FLAGEY"
      },
      {
       "language": "fr",
-      "text": "FLAGEY"
+      "text": "108 - FLAGEY"
      }
     ],
     "station_id": "108"
@@ -2725,15 +2725,15 @@
     "name": [
      {
       "language": "en",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      },
      {
       "language": "nl",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      },
      {
       "language": "fr",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      }
     ],
     "station_id": "119"
@@ -2748,15 +2748,15 @@
     "name": [
      {
       "language": "en",
-      "text": "120 - BLYCKAERTS"
+      "text": "BLYCKAERTS"
      },
      {
       "language": "nl",
-      "text": "120 - BLYCKAERTS"
+      "text": "BLYCKAERTS"
      },
      {
       "language": "fr",
-      "text": "120 - BLYCKAERTS"
+      "text": "BLYCKAERTS"
      }
     ],
     "station_id": "120"
@@ -2817,15 +2817,15 @@
     "name": [
      {
       "language": "en",
-      "text": "123 - BASCULE"
+      "text": "BASCULE"
      },
      {
       "language": "nl",
-      "text": "123 - BASCULE"
+      "text": "BASCULE"
      },
      {
       "language": "fr",
-      "text": "123 - BASCULE"
+      "text": "BASCULE"
      }
     ],
     "station_id": "123"
@@ -3691,15 +3691,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CHAZAL"
+      "text": "163 - CHAZAL"
      },
      {
       "language": "nl",
-      "text": "CHAZAL"
+      "text": "163 - CHAZAL"
      },
      {
       "language": "fr",
-      "text": "CHAZAL"
+      "text": "163 - CHAZAL"
      }
     ],
     "station_id": "163"
@@ -3829,15 +3829,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GEORGES EEKHOUD"
+      "text": "169 - GEORGES EEKHOUD"
      },
      {
       "language": "nl",
-      "text": "GEORGES EEKHOUD"
+      "text": "169 - GEORGES EEKHOUD"
      },
      {
       "language": "fr",
-      "text": "GEORGES EEKHOUD"
+      "text": "169 - GEORGES EEKHOUD"
      }
     ],
     "station_id": "169"
@@ -4128,15 +4128,15 @@
     "name": [
      {
       "language": "en",
-      "text": "BOILEAU"
+      "text": "182 - BOILEAU"
      },
      {
       "language": "nl",
-      "text": "BOILEAU"
+      "text": "182 - BOILEAU"
      },
      {
       "language": "fr",
-      "text": "BOILEAU"
+      "text": "182 - BOILEAU"
      }
     ],
     "station_id": "182"
@@ -4289,15 +4289,15 @@
     "name": [
      {
       "language": "en",
-      "text": "189 - PLACE VAN MEYEL / VAN MEYELPLEIN"
+      "text": "PLACE VAN MEYEL / VAN MEYELPLEIN"
      },
      {
       "language": "nl",
-      "text": "189 - PLACE VAN MEYEL / VAN MEYELPLEIN"
+      "text": "PLACE VAN MEYEL / VAN MEYELPLEIN"
      },
      {
       "language": "fr",
-      "text": "189 - PLACE VAN MEYEL / VAN MEYELPLEIN"
+      "text": "PLACE VAN MEYEL / VAN MEYELPLEIN"
      }
     ],
     "station_id": "189"
@@ -4680,15 +4680,15 @@
     "name": [
      {
       "language": "en",
-      "text": "SAINT-GUIDON / SINT-GUIDO"
+      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
      },
      {
       "language": "nl",
-      "text": "SAINT-GUIDON / SINT-GUIDO"
+      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
      },
      {
       "language": "fr",
-      "text": "SAINT-GUIDON / SINT-GUIDO"
+      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
      }
     ],
     "station_id": "206"
@@ -4841,15 +4841,15 @@
     "name": [
      {
       "language": "en",
-      "text": "213 - LA ROUE / HET RAD"
+      "text": "LA ROUE / HET RAD"
      },
      {
       "language": "nl",
-      "text": "213 - LA ROUE / HET RAD"
+      "text": "LA ROUE / HET RAD"
      },
      {
       "language": "fr",
-      "text": "213 - LA ROUE / HET RAD"
+      "text": "LA ROUE / HET RAD"
      }
     ],
     "station_id": "213"
@@ -5186,15 +5186,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
      },
      {
       "language": "nl",
-      "text": "ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
      },
      {
       "language": "fr",
-      "text": "ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
      }
     ],
     "station_id": "228"
@@ -6497,15 +6497,15 @@
     "name": [
      {
       "language": "en",
-      "text": "COGHEN"
+      "text": "285 - COGHEN"
      },
      {
       "language": "nl",
-      "text": "COGHEN"
+      "text": "285 - COGHEN"
      },
      {
       "language": "fr",
-      "text": "COGHEN"
+      "text": "285 - COGHEN"
      }
     ],
     "station_id": "285"
@@ -6681,15 +6681,15 @@
     "name": [
      {
       "language": "en",
-      "text": "KEYM"
+      "text": "293 - KEYM"
      },
      {
       "language": "nl",
-      "text": "KEYM"
+      "text": "293 - KEYM"
      },
      {
       "language": "fr",
-      "text": "KEYM"
+      "text": "293 - KEYM"
      }
     ],
     "station_id": "293"
@@ -8153,15 +8153,15 @@
     "name": [
      {
       "language": "en",
-      "text": "359 - JCDECAUX"
+      "text": "JCDECAUX"
      },
      {
       "language": "nl",
-      "text": "359 - JCDECAUX"
+      "text": "JCDECAUX"
      },
      {
       "language": "fr",
-      "text": "359 - JCDECAUX"
+      "text": "JCDECAUX"
      }
     ],
     "station_id": "359"
