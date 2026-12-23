@@ -287,15 +287,15 @@
     "name": [
      {
       "language": "en",
-      "text": "013 - LEMONNIER"
+      "text": "LEMONNIER"
      },
      {
       "language": "nl",
-      "text": "013 - LEMONNIER"
+      "text": "LEMONNIER"
      },
      {
       "language": "fr",
-      "text": "013 - LEMONNIER"
+      "text": "LEMONNIER"
      }
     ],
     "station_id": "13"
@@ -402,15 +402,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GUTENBERG"
+      "text": "018 - GUTENBERG"
      },
      {
       "language": "nl",
-      "text": "GUTENBERG"
+      "text": "018 - GUTENBERG"
      },
      {
       "language": "fr",
-      "text": "GUTENBERG"
+      "text": "018 - GUTENBERG"
      }
     ],
     "station_id": "18"
@@ -448,15 +448,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PALAIS ROYAL / KONINKLIJK PALEIS"
+      "text": "020 - PALAIS ROYAL / KONINKLIJK PALEIS"
      },
      {
       "language": "nl",
-      "text": "PALAIS ROYAL / KONINKLIJK PALEIS"
+      "text": "020 - PALAIS ROYAL / KONINKLIJK PALEIS"
      },
      {
       "language": "fr",
-      "text": "PALAIS ROYAL / KONINKLIJK PALEIS"
+      "text": "020 - PALAIS ROYAL / KONINKLIJK PALEIS"
      }
     ],
     "station_id": "20"
@@ -563,15 +563,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      }
     ],
     "station_id": "25"
@@ -719,20 +719,20 @@
     "_is_bonus": false,
     "address": "Rue Antoine Dansaert 64 / Antoine Dansaertstraat 64",
     "capacity": 35,
-    "lat": 50.8502235708238,
-    "lon": 4.34613673736941,
+    "lat": 50.850224,
+    "lon": 4.346137,
     "name": [
      {
       "language": "en",
-      "text": "032 - DANSAERT"
+      "text": "DANSAERT"
      },
      {
       "language": "nl",
-      "text": "032 - DANSAERT"
+      "text": "DANSAERT"
      },
      {
       "language": "fr",
-      "text": "032 - DANSAERT"
+      "text": "DANSAERT"
      }
     ],
     "station_id": "32"
@@ -862,15 +862,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "nl",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "fr",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      }
     ],
     "station_id": "38"
@@ -954,15 +954,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
      }
     ],
     "station_id": "42"
@@ -1966,15 +1966,15 @@
     "name": [
      {
       "language": "en",
-      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      },
      {
       "language": "nl",
-      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      },
      {
       "language": "fr",
-      "text": "086 - MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
+      "text": "MAISON COMMUNALE JETTE / GEMEENTEHUIS JETTE"
      }
     ],
     "station_id": "86"
@@ -2288,15 +2288,15 @@
     "name": [
      {
       "language": "en",
-      "text": "100 - LUXEMBOURG / LUXEMBURG"
+      "text": "LUXEMBOURG / LUXEMBURG"
      },
      {
       "language": "nl",
-      "text": "100 - LUXEMBOURG / LUXEMBURG"
+      "text": "LUXEMBOURG / LUXEMBURG"
      },
      {
       "language": "fr",
-      "text": "100 - LUXEMBOURG / LUXEMBURG"
+      "text": "LUXEMBOURG / LUXEMBURG"
      }
     ],
     "station_id": "100"
@@ -2771,15 +2771,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ETANGS / VIJVERS"
+      "text": "121 - ETANGS / VIJVERS"
      },
      {
       "language": "nl",
-      "text": "ETANGS / VIJVERS"
+      "text": "121 - ETANGS / VIJVERS"
      },
      {
       "language": "fr",
-      "text": "ETANGS / VIJVERS"
+      "text": "121 - ETANGS / VIJVERS"
      }
     ],
     "station_id": "121"
@@ -3162,15 +3162,15 @@
     "name": [
      {
       "language": "en",
-      "text": "LIEDTS"
+      "text": "139 - LIEDTS"
      },
      {
       "language": "nl",
-      "text": "LIEDTS"
+      "text": "139 - LIEDTS"
      },
      {
       "language": "fr",
-      "text": "LIEDTS"
+      "text": "139 - LIEDTS"
      }
     ],
     "station_id": "139"
@@ -3553,15 +3553,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JAMBLINNE DE MEUX"
+      "text": "156 - JAMBLINNE DE MEUX"
      },
      {
       "language": "nl",
-      "text": "JAMBLINNE DE MEUX"
+      "text": "156 - JAMBLINNE DE MEUX"
      },
      {
       "language": "fr",
-      "text": "JAMBLINNE DE MEUX"
+      "text": "156 - JAMBLINNE DE MEUX"
      }
     ],
     "station_id": "156"
@@ -3622,15 +3622,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      },
      {
       "language": "nl",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      },
      {
       "language": "fr",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      }
     ],
     "station_id": "159"
@@ -3691,15 +3691,15 @@
     "name": [
      {
       "language": "en",
-      "text": "163 - CHAZAL"
+      "text": "CHAZAL"
      },
      {
       "language": "nl",
-      "text": "163 - CHAZAL"
+      "text": "CHAZAL"
      },
      {
       "language": "fr",
-      "text": "163 - CHAZAL"
+      "text": "CHAZAL"
      }
     ],
     "station_id": "163"
@@ -3829,15 +3829,15 @@
     "name": [
      {
       "language": "en",
-      "text": "169 - GEORGES EEKHOUD"
+      "text": "GEORGES EEKHOUD"
      },
      {
       "language": "nl",
-      "text": "169 - GEORGES EEKHOUD"
+      "text": "GEORGES EEKHOUD"
      },
      {
       "language": "fr",
-      "text": "169 - GEORGES EEKHOUD"
+      "text": "GEORGES EEKHOUD"
      }
     ],
     "station_id": "169"
@@ -3898,15 +3898,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      },
      {
       "language": "nl",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      },
      {
       "language": "fr",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      }
     ],
     "station_id": "172"
@@ -4082,15 +4082,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JOURDAN"
+      "text": "180 - JOURDAN"
      },
      {
       "language": "nl",
-      "text": "JOURDAN"
+      "text": "180 - JOURDAN"
      },
      {
       "language": "fr",
-      "text": "JOURDAN"
+      "text": "180 - JOURDAN"
      }
     ],
     "station_id": "180"
@@ -4128,15 +4128,15 @@
     "name": [
      {
       "language": "en",
-      "text": "182 - BOILEAU"
+      "text": "BOILEAU"
      },
      {
       "language": "nl",
-      "text": "182 - BOILEAU"
+      "text": "BOILEAU"
      },
      {
       "language": "fr",
-      "text": "182 - BOILEAU"
+      "text": "BOILEAU"
      }
     ],
     "station_id": "182"
@@ -4680,15 +4680,15 @@
     "name": [
      {
       "language": "en",
-      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
+      "text": "SAINT-GUIDON / SINT-GUIDO"
      },
      {
       "language": "nl",
-      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
+      "text": "SAINT-GUIDON / SINT-GUIDO"
      },
      {
       "language": "fr",
-      "text": "206 - SAINT-GUIDON / SINT-GUIDO"
+      "text": "SAINT-GUIDON / SINT-GUIDO"
      }
     ],
     "station_id": "206"
@@ -5186,15 +5186,15 @@
     "name": [
      {
       "language": "en",
-      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "ALTITUDE CENT / HOOGTE HONDERD"
      },
      {
       "language": "nl",
-      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "ALTITUDE CENT / HOOGTE HONDERD"
      },
      {
       "language": "fr",
-      "text": "228 - ALTITUDE CENT / HOOGTE HONDERD"
+      "text": "ALTITUDE CENT / HOOGTE HONDERD"
      }
     ],
     "station_id": "228"
@@ -5508,15 +5508,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "nl",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "fr",
-      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      }
     ],
     "station_id": "242"
@@ -5623,15 +5623,15 @@
     "name": [
      {
       "language": "en",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      },
      {
       "language": "nl",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      },
      {
       "language": "fr",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      }
     ],
     "station_id": "247"
@@ -5991,15 +5991,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
+      "text": "263 - MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
      },
      {
       "language": "nl",
-      "text": "MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
+      "text": "263 - MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
      },
      {
       "language": "fr",
-      "text": "MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
+      "text": "263 - MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
      }
     ],
     "station_id": "263"
@@ -6497,15 +6497,15 @@
     "name": [
      {
       "language": "en",
-      "text": "285 - COGHEN"
+      "text": "COGHEN"
      },
      {
       "language": "nl",
-      "text": "285 - COGHEN"
+      "text": "COGHEN"
      },
      {
       "language": "fr",
-      "text": "285 - COGHEN"
+      "text": "COGHEN"
      }
     ],
     "station_id": "285"
@@ -6543,15 +6543,15 @@
     "name": [
      {
       "language": "en",
-      "text": "FLOREAL"
+      "text": "287 - FLOREAL"
      },
      {
       "language": "nl",
-      "text": "FLOREAL"
+      "text": "287 - FLOREAL"
      },
      {
       "language": "fr",
-      "text": "FLOREAL"
+      "text": "287 - FLOREAL"
      }
     ],
     "station_id": "287"
@@ -6681,15 +6681,15 @@
     "name": [
      {
       "language": "en",
-      "text": "293 - KEYM"
+      "text": "KEYM"
      },
      {
       "language": "nl",
-      "text": "293 - KEYM"
+      "text": "KEYM"
      },
      {
       "language": "fr",
-      "text": "293 - KEYM"
+      "text": "KEYM"
      }
     ],
     "station_id": "293"

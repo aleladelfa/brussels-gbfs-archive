@@ -46,15 +46,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -107,15 +98,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -178,15 +160,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -231,15 +204,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -302,15 +266,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -366,14 +321,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -464,15 +411,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -517,15 +455,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -588,15 +517,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -654,15 +574,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -708,15 +619,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -760,19 +662,7 @@
       ],
       "type": "MultiPolygon"
      },
-     "properties": {
-      "rules": [
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
-       }
-      ]
-     },
+     "properties": {},
      "type": "Feature"
     },
     {
@@ -875,15 +765,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -948,15 +829,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -1043,15 +915,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1129,15 +992,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1186,15 +1040,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -1251,14 +1096,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -1361,15 +1198,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1434,15 +1262,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -1572,14 +1391,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1673,15 +1484,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1726,15 +1528,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -1785,15 +1578,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1838,15 +1622,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -1908,14 +1683,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -1961,15 +1728,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -2014,15 +1772,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -2256,14 +2005,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -2308,14 +2049,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -2359,14 +2092,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -2415,14 +2140,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -2517,15 +2234,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -2574,15 +2282,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -2657,15 +2356,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -2723,15 +2413,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -2788,15 +2469,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -2878,15 +2550,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -3065,15 +2728,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -3126,15 +2780,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -3217,15 +2862,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -3269,14 +2905,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -3322,15 +2950,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -3432,14 +3051,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -3492,15 +3103,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -3631,15 +3233,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -3760,15 +3353,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -4121,18 +3705,7 @@
       ],
       "type": "MultiPolygon"
      },
-     "properties": {
-      "rules": [
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
-       }
-      ]
-     },
+     "properties": {},
      "type": "Feature"
     },
     {
@@ -4190,15 +3763,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -4373,15 +3937,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -4467,15 +4022,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -4533,15 +4079,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -4586,15 +4123,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -4648,15 +4176,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -4727,15 +4246,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -4779,14 +4289,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -4837,15 +4339,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -4893,14 +4386,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -4954,15 +4439,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -5028,15 +4504,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -5133,14 +4600,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -5307,15 +4766,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -5364,15 +4814,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -5454,15 +4895,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -5869,15 +5301,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -5955,15 +5378,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6008,15 +5422,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6078,14 +5483,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6130,15 +5527,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6217,15 +5605,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6298,14 +5677,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6357,14 +5728,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6426,15 +5789,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6540,14 +5894,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6604,15 +5950,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6683,15 +6020,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6736,15 +6064,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6803,15 +6122,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -6860,15 +6170,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -6930,15 +6231,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": false,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7012,15 +6304,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7118,14 +6401,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -7178,15 +6453,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7241,15 +6507,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -7299,15 +6556,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -7352,15 +6600,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7410,15 +6649,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7485,15 +6715,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -7538,15 +6759,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7625,15 +6837,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -7694,15 +6897,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -7817,15 +7011,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -7931,15 +7116,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -8005,15 +7181,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -8058,15 +7225,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -8129,15 +7287,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -8181,19 +7330,7 @@
       ],
       "type": "MultiPolygon"
      },
-     "properties": {
-      "rules": [
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
-       }
-      ]
-     },
+     "properties": {},
      "type": "Feature"
     },
     {
@@ -8243,15 +7380,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -8317,15 +7445,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -8416,15 +7535,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -8468,14 +7578,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -8529,15 +7631,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -8612,15 +7705,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -8677,15 +7761,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -8954,14 +8029,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -9336,15 +8403,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -9409,15 +8467,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -9528,15 +8577,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -9581,15 +8621,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -9672,15 +8703,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -9729,15 +8751,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -9791,15 +8804,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -9874,15 +8878,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -9943,14 +8938,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -10003,15 +8990,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -10114,15 +9092,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -10171,15 +9140,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -10250,15 +9210,6 @@
         "vehicle_type_id": [
          "dott_bicycle"
         ]
-       },
-       {
-        "maximum_speed_kph": 7,
-        "ride_allowed": true,
-        "ride_through_allowed": true,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
-        ]
        }
       ]
      },
@@ -10302,14 +9253,6 @@
         "station_parking": false,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
@@ -11736,15 +10679,6 @@
         "station_parking": true,
         "vehicle_type_id": [
          "dott_bicycle"
-        ]
-       },
-       {
-        "maximum_speed_kph": 20,
-        "ride_allowed": false,
-        "ride_through_allowed": true,
-        "station_parking": true,
-        "vehicle_type_id": [
-         "dott_scooter"
         ]
        }
       ]
