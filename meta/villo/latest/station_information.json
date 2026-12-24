@@ -57,15 +57,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
      }
     ],
     "station_id": "3"
@@ -149,15 +149,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PARC / PARK"
+      "text": "007 - PARC / PARK"
      },
      {
       "language": "nl",
-      "text": "PARC / PARK"
+      "text": "007 - PARC / PARK"
      },
      {
       "language": "fr",
-      "text": "PARC / PARK"
+      "text": "007 - PARC / PARK"
      }
     ],
     "station_id": "7"
@@ -172,15 +172,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ARTS-LOI / KUNST-WET"
+      "text": "008 - ARTS-LOI / KUNST-WET"
      },
      {
       "language": "nl",
-      "text": "ARTS-LOI / KUNST-WET"
+      "text": "008 - ARTS-LOI / KUNST-WET"
      },
      {
       "language": "fr",
-      "text": "ARTS-LOI / KUNST-WET"
+      "text": "008 - ARTS-LOI / KUNST-WET"
      }
     ],
     "station_id": "8"
@@ -333,15 +333,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MONTGOMERY"
+      "text": "015 - MONTGOMERY"
      },
      {
       "language": "nl",
-      "text": "MONTGOMERY"
+      "text": "015 - MONTGOMERY"
      },
      {
       "language": "fr",
-      "text": "MONTGOMERY"
+      "text": "015 - MONTGOMERY"
      }
     ],
     "station_id": "15"
@@ -379,15 +379,15 @@
     "name": [
      {
       "language": "en",
-      "text": "COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
+      "text": "017 - COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
      },
      {
       "language": "nl",
-      "text": "COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
+      "text": "017 - COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
      },
      {
       "language": "fr",
-      "text": "COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
+      "text": "017 - COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
      }
     ],
     "station_id": "17"
@@ -402,15 +402,15 @@
     "name": [
      {
       "language": "en",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      },
      {
       "language": "nl",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      },
      {
       "language": "fr",
-      "text": "018 - GUTENBERG"
+      "text": "GUTENBERG"
      }
     ],
     "station_id": "18"
@@ -448,15 +448,15 @@
     "name": [
      {
       "language": "en",
-      "text": "020 - PALAIS ROYAL / KONINKLIJK PALEIS"
+      "text": "PALAIS ROYAL / KONINKLIJK PALEIS"
      },
      {
       "language": "nl",
-      "text": "020 - PALAIS ROYAL / KONINKLIJK PALEIS"
+      "text": "PALAIS ROYAL / KONINKLIJK PALEIS"
      },
      {
       "language": "fr",
-      "text": "020 - PALAIS ROYAL / KONINKLIJK PALEIS"
+      "text": "PALAIS ROYAL / KONINKLIJK PALEIS"
      }
     ],
     "station_id": "20"
@@ -563,15 +563,15 @@
     "name": [
      {
       "language": "en",
-      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      },
      {
       "language": "nl",
-      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      },
      {
       "language": "fr",
-      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      }
     ],
     "station_id": "25"
@@ -954,15 +954,15 @@
     "name": [
      {
       "language": "en",
-      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "nl",
-      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
      },
      {
       "language": "fr",
-      "text": "042 - PORTE DE NINOVE / NINOOFSEPOORT"
+      "text": "PORTE DE NINOVE / NINOOFSEPOORT"
      }
     ],
     "station_id": "42"
@@ -2472,15 +2472,15 @@
     "name": [
      {
       "language": "en",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      },
      {
       "language": "nl",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      },
      {
       "language": "fr",
-      "text": "108 - FLAGEY"
+      "text": "FLAGEY"
      }
     ],
     "station_id": "108"
@@ -2771,15 +2771,15 @@
     "name": [
      {
       "language": "en",
-      "text": "121 - ETANGS / VIJVERS"
+      "text": "ETANGS / VIJVERS"
      },
      {
       "language": "nl",
-      "text": "121 - ETANGS / VIJVERS"
+      "text": "ETANGS / VIJVERS"
      },
      {
       "language": "fr",
-      "text": "121 - ETANGS / VIJVERS"
+      "text": "ETANGS / VIJVERS"
      }
     ],
     "station_id": "121"
@@ -3553,15 +3553,15 @@
     "name": [
      {
       "language": "en",
-      "text": "156 - JAMBLINNE DE MEUX"
+      "text": "JAMBLINNE DE MEUX"
      },
      {
       "language": "nl",
-      "text": "156 - JAMBLINNE DE MEUX"
+      "text": "JAMBLINNE DE MEUX"
      },
      {
       "language": "fr",
-      "text": "156 - JAMBLINNE DE MEUX"
+      "text": "JAMBLINNE DE MEUX"
      }
     ],
     "station_id": "156"
@@ -3622,15 +3622,15 @@
     "name": [
      {
       "language": "en",
-      "text": "159 - MASUI"
+      "text": "MASUI"
      },
      {
       "language": "nl",
-      "text": "159 - MASUI"
+      "text": "MASUI"
      },
      {
       "language": "fr",
-      "text": "159 - MASUI"
+      "text": "MASUI"
      }
     ],
     "station_id": "159"
@@ -3898,15 +3898,15 @@
     "name": [
      {
       "language": "en",
-      "text": "172 - AEROPOLIS"
+      "text": "AEROPOLIS"
      },
      {
       "language": "nl",
-      "text": "172 - AEROPOLIS"
+      "text": "AEROPOLIS"
      },
      {
       "language": "fr",
-      "text": "172 - AEROPOLIS"
+      "text": "AEROPOLIS"
      }
     ],
     "station_id": "172"
@@ -4519,15 +4519,15 @@
     "name": [
      {
       "language": "en",
-      "text": "HENRI REY"
+      "text": "199 - HENRI REY"
      },
      {
       "language": "nl",
-      "text": "HENRI REY"
+      "text": "199 - HENRI REY"
      },
      {
       "language": "fr",
-      "text": "HENRI REY"
+      "text": "199 - HENRI REY"
      }
     ],
     "station_id": "199"
@@ -5508,15 +5508,15 @@
     "name": [
      {
       "language": "en",
-      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "nl",
-      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      },
      {
       "language": "fr",
-      "text": "242 - MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
+      "text": "MAISON COMMUNALE UCCLE / GEMEENTEHUIS UKKEL"
      }
     ],
     "station_id": "242"
@@ -5623,15 +5623,15 @@
     "name": [
      {
       "language": "en",
-      "text": "247 - STALLE"
+      "text": "STALLE"
      },
      {
       "language": "nl",
-      "text": "247 - STALLE"
+      "text": "STALLE"
      },
      {
       "language": "fr",
-      "text": "247 - STALLE"
+      "text": "STALLE"
      }
     ],
     "station_id": "247"
@@ -5692,15 +5692,15 @@
     "name": [
      {
       "language": "en",
-      "text": "SAINTE-ELISABETH / SINT-ELISABETH"
+      "text": "250 - SAINTE-ELISABETH / SINT-ELISABETH"
      },
      {
       "language": "nl",
-      "text": "SAINTE-ELISABETH / SINT-ELISABETH"
+      "text": "250 - SAINTE-ELISABETH / SINT-ELISABETH"
      },
      {
       "language": "fr",
-      "text": "SAINTE-ELISABETH / SINT-ELISABETH"
+      "text": "250 - SAINTE-ELISABETH / SINT-ELISABETH"
      }
     ],
     "station_id": "250"
@@ -5715,15 +5715,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PAOLA"
+      "text": "251 - PAOLA"
      },
      {
       "language": "nl",
-      "text": "PAOLA"
+      "text": "251 - PAOLA"
      },
      {
       "language": "fr",
-      "text": "PAOLA"
+      "text": "251 - PAOLA"
      }
     ],
     "station_id": "251"
@@ -5899,15 +5899,15 @@
     "name": [
      {
       "language": "en",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      },
      {
       "language": "nl",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      },
      {
       "language": "fr",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      }
     ],
     "station_id": "259"
@@ -5991,15 +5991,15 @@
     "name": [
      {
       "language": "en",
-      "text": "263 - MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
+      "text": "MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
      },
      {
       "language": "nl",
-      "text": "263 - MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
+      "text": "MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
      },
      {
       "language": "fr",
-      "text": "263 - MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
+      "text": "MAISON COMMUNALE EVERE / GEMEENTEHUIS EVERE"
      }
     ],
     "station_id": "263"
@@ -6543,15 +6543,15 @@
     "name": [
      {
       "language": "en",
-      "text": "287 - FLOREAL"
+      "text": "FLOREAL"
      },
      {
       "language": "nl",
-      "text": "287 - FLOREAL"
+      "text": "FLOREAL"
      },
      {
       "language": "fr",
-      "text": "287 - FLOREAL"
+      "text": "FLOREAL"
      }
     ],
     "station_id": "287"
