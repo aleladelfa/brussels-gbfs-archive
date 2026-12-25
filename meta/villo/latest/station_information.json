@@ -57,15 +57,15 @@
     "name": [
      {
       "language": "en",
-      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "nl",
-      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "fr",
-      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
      }
     ],
     "station_id": "3"
@@ -172,15 +172,15 @@
     "name": [
      {
       "language": "en",
-      "text": "008 - ARTS-LOI / KUNST-WET"
+      "text": "ARTS-LOI / KUNST-WET"
      },
      {
       "language": "nl",
-      "text": "008 - ARTS-LOI / KUNST-WET"
+      "text": "ARTS-LOI / KUNST-WET"
      },
      {
       "language": "fr",
-      "text": "008 - ARTS-LOI / KUNST-WET"
+      "text": "ARTS-LOI / KUNST-WET"
      }
     ],
     "station_id": "8"
@@ -333,15 +333,15 @@
     "name": [
      {
       "language": "en",
-      "text": "015 - MONTGOMERY"
+      "text": "MONTGOMERY"
      },
      {
       "language": "nl",
-      "text": "015 - MONTGOMERY"
+      "text": "MONTGOMERY"
      },
      {
       "language": "fr",
-      "text": "015 - MONTGOMERY"
+      "text": "MONTGOMERY"
      }
     ],
     "station_id": "15"
@@ -379,15 +379,15 @@
     "name": [
      {
       "language": "en",
-      "text": "017 - COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
+      "text": "COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
      },
      {
       "language": "nl",
-      "text": "017 - COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
+      "text": "COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
      },
      {
       "language": "fr",
-      "text": "017 - COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
+      "text": "COMTE DE FLANDRE / GRAAF VAN VLAANDEREN"
      }
     ],
     "station_id": "17"
@@ -862,15 +862,15 @@
     "name": [
      {
       "language": "en",
-      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
+      "text": "JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "nl",
-      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
+      "text": "JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "fr",
-      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
+      "text": "JEU DE BALLE / VOSSENPLEIN"
      }
     ],
     "station_id": "38"
@@ -931,15 +931,15 @@
     "name": [
      {
       "language": "en",
-      "text": "SAINT-ROCH / SINT-ROCHUS"
+      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
      },
      {
       "language": "nl",
-      "text": "SAINT-ROCH / SINT-ROCHUS"
+      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
      },
      {
       "language": "fr",
-      "text": "SAINT-ROCH / SINT-ROCHUS"
+      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
      }
     ],
     "station_id": "41"
@@ -2679,15 +2679,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
+      "text": "117 - CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
      },
      {
       "language": "nl",
-      "text": "CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
+      "text": "117 - CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
      },
      {
       "language": "fr",
-      "text": "CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
+      "text": "117 - CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
      }
     ],
     "station_id": "117"
@@ -3162,15 +3162,15 @@
     "name": [
      {
       "language": "en",
-      "text": "139 - LIEDTS"
+      "text": "LIEDTS"
      },
      {
       "language": "nl",
-      "text": "139 - LIEDTS"
+      "text": "LIEDTS"
      },
      {
       "language": "fr",
-      "text": "139 - LIEDTS"
+      "text": "LIEDTS"
      }
     ],
     "station_id": "139"
@@ -3622,15 +3622,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      },
      {
       "language": "nl",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      },
      {
       "language": "fr",
-      "text": "MASUI"
+      "text": "159 - MASUI"
      }
     ],
     "station_id": "159"
@@ -4082,15 +4082,15 @@
     "name": [
      {
       "language": "en",
-      "text": "180 - JOURDAN"
+      "text": "JOURDAN"
      },
      {
       "language": "nl",
-      "text": "180 - JOURDAN"
+      "text": "JOURDAN"
      },
      {
       "language": "fr",
-      "text": "180 - JOURDAN"
+      "text": "JOURDAN"
      }
     ],
     "station_id": "180"
@@ -4128,15 +4128,15 @@
     "name": [
      {
       "language": "en",
-      "text": "BOILEAU"
+      "text": "182 - BOILEAU"
      },
      {
       "language": "nl",
-      "text": "BOILEAU"
+      "text": "182 - BOILEAU"
      },
      {
       "language": "fr",
-      "text": "BOILEAU"
+      "text": "182 - BOILEAU"
      }
     ],
     "station_id": "182"
@@ -4519,15 +4519,15 @@
     "name": [
      {
       "language": "en",
-      "text": "199 - HENRI REY"
+      "text": "HENRI REY"
      },
      {
       "language": "nl",
-      "text": "199 - HENRI REY"
+      "text": "HENRI REY"
      },
      {
       "language": "fr",
-      "text": "199 - HENRI REY"
+      "text": "HENRI REY"
      }
     ],
     "station_id": "199"
@@ -5025,15 +5025,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CURIE"
+      "text": "221 - CURIE"
      },
      {
       "language": "nl",
-      "text": "CURIE"
+      "text": "221 - CURIE"
      },
      {
       "language": "fr",
-      "text": "CURIE"
+      "text": "221 - CURIE"
      }
     ],
     "station_id": "221"
@@ -5692,15 +5692,15 @@
     "name": [
      {
       "language": "en",
-      "text": "250 - SAINTE-ELISABETH / SINT-ELISABETH"
+      "text": "SAINTE-ELISABETH / SINT-ELISABETH"
      },
      {
       "language": "nl",
-      "text": "250 - SAINTE-ELISABETH / SINT-ELISABETH"
+      "text": "SAINTE-ELISABETH / SINT-ELISABETH"
      },
      {
       "language": "fr",
-      "text": "250 - SAINTE-ELISABETH / SINT-ELISABETH"
+      "text": "SAINTE-ELISABETH / SINT-ELISABETH"
      }
     ],
     "station_id": "250"
@@ -5715,15 +5715,15 @@
     "name": [
      {
       "language": "en",
-      "text": "251 - PAOLA"
+      "text": "PAOLA"
      },
      {
       "language": "nl",
-      "text": "251 - PAOLA"
+      "text": "PAOLA"
      },
      {
       "language": "fr",
-      "text": "251 - PAOLA"
+      "text": "PAOLA"
      }
     ],
     "station_id": "251"
@@ -5899,15 +5899,15 @@
     "name": [
      {
       "language": "en",
-      "text": "259 - NOVILLE"
+      "text": "NOVILLE"
      },
      {
       "language": "nl",
-      "text": "259 - NOVILLE"
+      "text": "NOVILLE"
      },
      {
       "language": "fr",
-      "text": "259 - NOVILLE"
+      "text": "NOVILLE"
      }
     ],
     "station_id": "259"
@@ -6451,15 +6451,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PISCINE / ZWEMBAD"
+      "text": "283 - PISCINE / ZWEMBAD"
      },
      {
       "language": "nl",
-      "text": "PISCINE / ZWEMBAD"
+      "text": "283 - PISCINE / ZWEMBAD"
      },
      {
       "language": "fr",
-      "text": "PISCINE / ZWEMBAD"
+      "text": "283 - PISCINE / ZWEMBAD"
      }
     ],
     "station_id": "283"
@@ -7808,15 +7808,15 @@
     "name": [
      {
       "language": "en",
-      "text": "BETHLEEM / BETHLEHEM"
+      "text": "344 - BETHLEEM / BETHLEHEM"
      },
      {
       "language": "nl",
-      "text": "BETHLEEM / BETHLEHEM"
+      "text": "344 - BETHLEEM / BETHLEHEM"
      },
      {
       "language": "fr",
-      "text": "BETHLEEM / BETHLEHEM"
+      "text": "344 - BETHLEEM / BETHLEHEM"
      }
     ],
     "station_id": "344"
