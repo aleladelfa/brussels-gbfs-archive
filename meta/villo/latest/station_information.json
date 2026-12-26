@@ -149,15 +149,15 @@
     "name": [
      {
       "language": "en",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      },
      {
       "language": "nl",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      },
      {
       "language": "fr",
-      "text": "007 - PARC / PARK"
+      "text": "PARC / PARK"
      }
     ],
     "station_id": "7"
@@ -287,15 +287,15 @@
     "name": [
      {
       "language": "en",
-      "text": "LEMONNIER"
+      "text": "013 - LEMONNIER"
      },
      {
       "language": "nl",
-      "text": "LEMONNIER"
+      "text": "013 - LEMONNIER"
      },
      {
       "language": "fr",
-      "text": "LEMONNIER"
+      "text": "013 - LEMONNIER"
      }
     ],
     "station_id": "13"
@@ -931,15 +931,15 @@
     "name": [
      {
       "language": "en",
-      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
+      "text": "SAINT-ROCH / SINT-ROCHUS"
      },
      {
       "language": "nl",
-      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
+      "text": "SAINT-ROCH / SINT-ROCHUS"
      },
      {
       "language": "fr",
-      "text": "041 - SAINT-ROCH / SINT-ROCHUS"
+      "text": "SAINT-ROCH / SINT-ROCHUS"
      }
     ],
     "station_id": "41"
@@ -2679,15 +2679,15 @@
     "name": [
      {
       "language": "en",
-      "text": "117 - CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
+      "text": "CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
      },
      {
       "language": "nl",
-      "text": "117 - CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
+      "text": "CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
      },
      {
       "language": "fr",
-      "text": "117 - CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
+      "text": "CIMETIERE D'IXELLES/BEGRAAFPLAATS VAN ELSENE"
      }
     ],
     "station_id": "117"
@@ -3622,15 +3622,15 @@
     "name": [
      {
       "language": "en",
-      "text": "159 - MASUI"
+      "text": "MASUI"
      },
      {
       "language": "nl",
-      "text": "159 - MASUI"
+      "text": "MASUI"
      },
      {
       "language": "fr",
-      "text": "159 - MASUI"
+      "text": "MASUI"
      }
     ],
     "station_id": "159"
@@ -4473,15 +4473,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DE SMET"
+      "text": "197 - DE SMET"
      },
      {
       "language": "nl",
-      "text": "DE SMET"
+      "text": "197 - DE SMET"
      },
      {
       "language": "fr",
-      "text": "DE SMET"
+      "text": "197 - DE SMET"
      }
     ],
     "station_id": "197"
@@ -4933,15 +4933,15 @@
     "name": [
      {
       "language": "en",
-      "text": "BIZET"
+      "text": "217 - BIZET"
      },
      {
       "language": "nl",
-      "text": "BIZET"
+      "text": "217 - BIZET"
      },
      {
       "language": "fr",
-      "text": "BIZET"
+      "text": "217 - BIZET"
      }
     ],
     "station_id": "217"
@@ -5025,15 +5025,15 @@
     "name": [
      {
       "language": "en",
-      "text": "221 - CURIE"
+      "text": "CURIE"
      },
      {
       "language": "nl",
-      "text": "221 - CURIE"
+      "text": "CURIE"
      },
      {
       "language": "fr",
-      "text": "221 - CURIE"
+      "text": "CURIE"
      }
     ],
     "station_id": "221"
@@ -5140,15 +5140,15 @@
     "name": [
      {
       "language": "en",
-      "text": "UNION / UNIE"
+      "text": "226 - UNION / UNIE"
      },
      {
       "language": "nl",
-      "text": "UNION / UNIE"
+      "text": "226 - UNION / UNIE"
      },
      {
       "language": "fr",
-      "text": "UNION / UNIE"
+      "text": "226 - UNION / UNIE"
      }
     ],
     "station_id": "226"
@@ -5899,15 +5899,15 @@
     "name": [
      {
       "language": "en",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      },
      {
       "language": "nl",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      },
      {
       "language": "fr",
-      "text": "NOVILLE"
+      "text": "259 - NOVILLE"
      }
     ],
     "station_id": "259"
@@ -6451,15 +6451,15 @@
     "name": [
      {
       "language": "en",
-      "text": "283 - PISCINE / ZWEMBAD"
+      "text": "PISCINE / ZWEMBAD"
      },
      {
       "language": "nl",
-      "text": "283 - PISCINE / ZWEMBAD"
+      "text": "PISCINE / ZWEMBAD"
      },
      {
       "language": "fr",
-      "text": "283 - PISCINE / ZWEMBAD"
+      "text": "PISCINE / ZWEMBAD"
      }
     ],
     "station_id": "283"
@@ -6612,15 +6612,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GARE DE CALEVOET / KALEVOET STATION"
+      "text": "290 - GARE DE CALEVOET / KALEVOET STATION"
      },
      {
       "language": "nl",
-      "text": "GARE DE CALEVOET / KALEVOET STATION"
+      "text": "290 - GARE DE CALEVOET / KALEVOET STATION"
      },
      {
       "language": "fr",
-      "text": "GARE DE CALEVOET / KALEVOET STATION"
+      "text": "290 - GARE DE CALEVOET / KALEVOET STATION"
      }
     ],
     "station_id": "290"
@@ -7348,15 +7348,15 @@
     "name": [
      {
       "language": "en",
-      "text": "THOMAS BALIS"
+      "text": "324 - THOMAS BALIS"
      },
      {
       "language": "nl",
-      "text": "THOMAS BALIS"
+      "text": "324 - THOMAS BALIS"
      },
      {
       "language": "fr",
-      "text": "THOMAS BALIS"
+      "text": "324 - THOMAS BALIS"
      }
     ],
     "station_id": "324"
@@ -7808,15 +7808,15 @@
     "name": [
      {
       "language": "en",
-      "text": "344 - BETHLEEM / BETHLEHEM"
+      "text": "BETHLEEM / BETHLEHEM"
      },
      {
       "language": "nl",
-      "text": "344 - BETHLEEM / BETHLEHEM"
+      "text": "BETHLEEM / BETHLEHEM"
      },
      {
       "language": "fr",
-      "text": "344 - BETHLEEM / BETHLEHEM"
+      "text": "BETHLEEM / BETHLEHEM"
      }
     ],
     "station_id": "344"
