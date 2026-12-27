@@ -494,15 +494,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JACQMAIN"
+      "text": "022 - JACQMAIN"
      },
      {
       "language": "nl",
-      "text": "JACQMAIN"
+      "text": "022 - JACQMAIN"
      },
      {
       "language": "fr",
-      "text": "JACQMAIN"
+      "text": "022 - JACQMAIN"
      }
     ],
     "station_id": "22"
@@ -719,20 +719,20 @@
     "_is_bonus": false,
     "address": "Rue Antoine Dansaert 64 / Antoine Dansaertstraat 64",
     "capacity": 35,
-    "lat": 50.850224,
-    "lon": 4.346137,
+    "lat": 50.8502235708238,
+    "lon": 4.34613673736941,
     "name": [
      {
       "language": "en",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "nl",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      },
      {
       "language": "fr",
-      "text": "DANSAERT"
+      "text": "032 - DANSAERT"
      }
     ],
     "station_id": "32"
@@ -1161,15 +1161,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MIDI FONSNY / ZUID FONSNY"
+      "text": "051 - MIDI FONSNY / ZUID FONSNY"
      },
      {
       "language": "nl",
-      "text": "MIDI FONSNY / ZUID FONSNY"
+      "text": "051 - MIDI FONSNY / ZUID FONSNY"
      },
      {
       "language": "fr",
-      "text": "MIDI FONSNY / ZUID FONSNY"
+      "text": "051 - MIDI FONSNY / ZUID FONSNY"
      }
     ],
     "station_id": "51"
@@ -1276,15 +1276,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ARCHIMEDE / ARCHIMEDES"
+      "text": "056 - ARCHIMEDE / ARCHIMEDES"
      },
      {
       "language": "nl",
-      "text": "ARCHIMEDE / ARCHIMEDES"
+      "text": "056 - ARCHIMEDE / ARCHIMEDES"
      },
      {
       "language": "fr",
-      "text": "ARCHIMEDE / ARCHIMEDES"
+      "text": "056 - ARCHIMEDE / ARCHIMEDES"
      }
     ],
     "station_id": "56"
@@ -3898,15 +3898,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      },
      {
       "language": "nl",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      },
      {
       "language": "fr",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      }
     ],
     "station_id": "172"
@@ -4013,15 +4013,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CHASSEURS ARDENNAIS / ARDENSE JAGERS"
+      "text": "177 - CHASSEURS ARDENNAIS / ARDENSE JAGERS"
      },
      {
       "language": "nl",
-      "text": "CHASSEURS ARDENNAIS / ARDENSE JAGERS"
+      "text": "177 - CHASSEURS ARDENNAIS / ARDENSE JAGERS"
      },
      {
       "language": "fr",
-      "text": "CHASSEURS ARDENNAIS / ARDENSE JAGERS"
+      "text": "177 - CHASSEURS ARDENNAIS / ARDENSE JAGERS"
      }
     ],
     "station_id": "177"
@@ -4473,15 +4473,15 @@
     "name": [
      {
       "language": "en",
-      "text": "197 - DE SMET"
+      "text": "DE SMET"
      },
      {
       "language": "nl",
-      "text": "197 - DE SMET"
+      "text": "DE SMET"
      },
      {
       "language": "fr",
-      "text": "197 - DE SMET"
+      "text": "DE SMET"
      }
     ],
     "station_id": "197"
@@ -4933,15 +4933,15 @@
     "name": [
      {
       "language": "en",
-      "text": "217 - BIZET"
+      "text": "BIZET"
      },
      {
       "language": "nl",
-      "text": "217 - BIZET"
+      "text": "BIZET"
      },
      {
       "language": "fr",
-      "text": "217 - BIZET"
+      "text": "BIZET"
      }
     ],
     "station_id": "217"
@@ -5462,15 +5462,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VANDERKINDERE"
+      "text": "240 - VANDERKINDERE"
      },
      {
       "language": "nl",
-      "text": "VANDERKINDERE"
+      "text": "240 - VANDERKINDERE"
      },
      {
       "language": "fr",
-      "text": "VANDERKINDERE"
+      "text": "240 - VANDERKINDERE"
      }
     ],
     "station_id": "240"
@@ -5899,15 +5899,15 @@
     "name": [
      {
       "language": "en",
-      "text": "259 - NOVILLE"
+      "text": "NOVILLE"
      },
      {
       "language": "nl",
-      "text": "259 - NOVILLE"
+      "text": "NOVILLE"
      },
      {
       "language": "fr",
-      "text": "259 - NOVILLE"
+      "text": "NOVILLE"
      }
     ],
     "station_id": "259"
@@ -6612,15 +6612,15 @@
     "name": [
      {
       "language": "en",
-      "text": "290 - GARE DE CALEVOET / KALEVOET STATION"
+      "text": "GARE DE CALEVOET / KALEVOET STATION"
      },
      {
       "language": "nl",
-      "text": "290 - GARE DE CALEVOET / KALEVOET STATION"
+      "text": "GARE DE CALEVOET / KALEVOET STATION"
      },
      {
       "language": "fr",
-      "text": "290 - GARE DE CALEVOET / KALEVOET STATION"
+      "text": "GARE DE CALEVOET / KALEVOET STATION"
      }
     ],
     "station_id": "290"
@@ -7072,15 +7072,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      },
      {
       "language": "nl",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      },
      {
       "language": "fr",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      }
     ],
     "station_id": "311"
@@ -7348,15 +7348,15 @@
     "name": [
      {
       "language": "en",
-      "text": "324 - THOMAS BALIS"
+      "text": "THOMAS BALIS"
      },
      {
       "language": "nl",
-      "text": "324 - THOMAS BALIS"
+      "text": "THOMAS BALIS"
      },
      {
       "language": "fr",
-      "text": "324 - THOMAS BALIS"
+      "text": "THOMAS BALIS"
      }
     ],
     "station_id": "324"
