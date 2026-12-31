@@ -410,17 +410,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.82957787,
-    "lon": 4.378632727,
-    "name": "Ixelles 105",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "7aadf0e3-d766-425b-9d82-d9093e713054",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.79770042,
     "lon": 4.410998952,
     "name": "Watermael-Boitsfort 76",
@@ -592,7 +581,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c8ca803f-bd56-413b-b371-41c7a41f09c8",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -718,17 +707,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.81673144,
-    "lon": 4.381692411,
-    "name": "Ixelles 97",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "348b62c8-c9a8-43eb-9ecf-c7b3235e7610",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.82640715,
     "lon": 4.296349184,
     "name": "Anderlecht 67",
@@ -823,7 +801,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "16ba9598-1df0-42d7-8b8c-590d44e2ed28",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -3496,7 +3474,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "6ebb5e08-43b1-4d42-a0e6-5b02dbb15cd0",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -4079,7 +4057,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "cc0d255c-f0a2-4744-b2f2-497bb03d958c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -4663,17 +4641,6 @@
     "station_id": "5efdbd95-30c3-4ac1-99da-601d9296f720",
     "vehicle_capacity": {
      "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.87639546,
-    "lon": 4.356771601,
-    "name": "Ville 472",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "62e554e0-6e0a-4abc-ab5c-7889a6b9e640",
-    "vehicle_capacity": {
-     "dott_bicycle": 2
     }
    },
    {
@@ -5454,7 +5421,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ced9449a-e60f-4134-8575-f48a42eb3688",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -5739,17 +5706,6 @@
     "name": "Forest 21",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "58948fcc-a894-4576-8555-056d1e769f5c",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.81514354,
-    "lon": 4.383657789,
-    "name": "Ixelles 36",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "f0cbe31e-b2f8-4e63-870d-abf382ecfb18",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }
@@ -6048,7 +6004,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7b770f8a-4b02-4d63-a8e2-298f2eb12f14",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -6455,7 +6411,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "329e502e-1862-41ce-8697-0c924ca1c188",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -6521,7 +6477,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "39299df7-27d8-4155-8162-4beac4a3016c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -7021,17 +6977,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.82623855,
-    "lon": 4.36075291,
-    "name": "Ixelles 84",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "42e3c4a2-8587-4d2e-a5dc-76196d6a5214",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.81008075,
     "lon": 4.416966915,
     "name": "Watermael-Boitsfort 37",
@@ -7137,7 +7082,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "8ed6e227-b21c-4b9a-b7c8-3a018f112df4",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -7797,7 +7742,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "e7b8d957-4aba-486c-8b7f-3a5ec8b5dd4c",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -8512,7 +8457,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "1613c27b-7c02-41fc-a864-46c21088d10c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -8952,7 +8897,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7bd9ba04-8d0c-447a-89e9-080e98379968",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -9271,7 +9216,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "93acdec1-d99d-4e6e-8704-849c669c8064",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -9293,7 +9238,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "9d012f49-8091-4448-ade9-205e77611b6c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -9470,17 +9415,6 @@
     "station_id": "1835ca90-32d4-4091-b25c-43ca71952324",
     "vehicle_capacity": {
      "dott_bicycle": 2
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.89566208,
-    "lon": 4.389511139,
-    "name": "Ville 565",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "9a62e0bc-5455-4d11-b67f-01deb50c5ba8",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -9821,7 +9755,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "f7335ddb-7cba-4db0-a42f-22450e137600",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -10327,7 +10261,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "532a70c1-f58e-41b1-aa3a-92191e45b330",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -10415,7 +10349,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "a7d4efd2-1ee0-4afb-a5c3-73f51b63d36c",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -11482,7 +11416,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "566e0ab4-d756-40c1-9d72-912888b8d8ec",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -11724,7 +11658,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c3d4297a-b6e9-418a-9fef-5a84d0b41d10",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -11834,7 +11768,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ea3efc03-1682-40a8-a9f2-81ce17605be8",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -12714,7 +12648,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "24e995a2-72f3-46d8-8ba0-5490ee2a4b8c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -13099,7 +13033,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "b47e7a3f-a658-4bf9-aa5c-552437003cb0",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -13473,7 +13407,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "51683122-5328-4885-a8d9-1dd9b8ae201c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -13561,7 +13495,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "3982ef49-72c9-4520-ab3f-98b981412568",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -16470,17 +16404,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.82724177,
-    "lon": 4.355070344,
-    "name": "Saint-Gilles 49",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "ef49aaec-89da-4371-9c07-78ddde9eeac0",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.80777834,
     "lon": 4.420224763,
     "name": "Watermael-Boitsfort 43",
@@ -17323,7 +17246,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "2c0a4020-49d5-406b-a3bc-7dc9116c0d8c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -17873,7 +17796,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "d11494e9-caa5-4b73-8146-3ca6b7658744",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -18059,17 +17982,6 @@
     "name": "Schaerbeek 107",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "22f669b7-80c1-47bd-8816-76cd9707663c",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.82608145,
-    "lon": 4.360919976,
-    "name": "Ixelles 65",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "4b6a2a7e-aa8b-4601-94e8-da79d0fdc244",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }
@@ -18577,7 +18489,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "68ad4cec-75da-450b-87f1-632f79a40cdc",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -18588,7 +18500,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "3c256e9c-1641-4863-8394-5ceae9eaa3e8",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -19297,17 +19209,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.86434883,
-    "lon": 4.373575035,
-    "name": "Schaerbeek 172",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "531492af-4e9b-4a65-b493-9defc131c8ac",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.86780379,
     "lon": 4.335948525,
     "name": "Jette 75",
@@ -19649,33 +19550,11 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.81356848,
-    "lon": 4.384243768,
-    "name": "Ixelles 35",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "614f36be-610e-42f5-9c1f-acd7d10df3bc",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.81234621,
     "lon": 4.427173017,
     "name": "Auderghem 27",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7a3a212f-799b-4dad-bd26-2233065e11f4",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.82904703,
-    "lon": 4.35564501,
-    "name": "Saint-Gilles 48",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "2cf65645-9b8c-4cba-84c6-0a001ab33860",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }
@@ -20089,17 +19968,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83162713,
-    "lon": 4.356471435,
-    "name": "Saint-Gilles 59",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "04a67dc8-1612-4ed4-846b-5ed23a2196d8",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.85213336,
     "lon": 4.342216716,
     "name": "Ville 309",
@@ -20183,7 +20051,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "067e5133-2f1b-4f51-83d5-c9d1e1da4578",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -20436,7 +20304,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "16824904-dc9d-44ca-8840-5d4d918dc810",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -20655,17 +20523,6 @@
     "name": "Woluwe-Saint-Pierre 51",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "6c90d37b-1e03-441b-9870-7e043986fb94",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83124158,
-    "lon": 4.356478797,
-    "name": "Saint-Gilles 47",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "8e4374c3-04dd-44e0-bb71-caf22b30b854",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }

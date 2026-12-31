@@ -57,15 +57,15 @@
     "name": [
      {
       "language": "en",
-      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "nl",
-      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
      },
      {
       "language": "fr",
-      "text": "003 - PORTE DE FLANDRE / VLAAMSEPOORT"
+      "text": "PORTE DE FLANDRE / VLAAMSEPOORT"
      }
     ],
     "station_id": "3"
@@ -356,15 +356,15 @@
     "name": [
      {
       "language": "en",
-      "text": "LOUISE / LOUIZA"
+      "text": "016 - LOUISE / LOUIZA"
      },
      {
       "language": "nl",
-      "text": "LOUISE / LOUIZA"
+      "text": "016 - LOUISE / LOUIZA"
      },
      {
       "language": "fr",
-      "text": "LOUISE / LOUIZA"
+      "text": "016 - LOUISE / LOUIZA"
      }
     ],
     "station_id": "16"
@@ -563,15 +563,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      },
      {
       "language": "nl",
-      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      },
      {
       "language": "fr",
-      "text": "PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
+      "text": "025 - PORTE D'ANDERLECHT / ANDERLECHTSEPOORT"
      }
     ],
     "station_id": "25"
@@ -701,15 +701,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MUSEE DE LA BD / STRIPMUSEUM"
+      "text": "031 - MUSEE DE LA BD / STRIPMUSEUM"
      },
      {
       "language": "nl",
-      "text": "MUSEE DE LA BD / STRIPMUSEUM"
+      "text": "031 - MUSEE DE LA BD / STRIPMUSEUM"
      },
      {
       "language": "fr",
-      "text": "MUSEE DE LA BD / STRIPMUSEUM"
+      "text": "031 - MUSEE DE LA BD / STRIPMUSEUM"
      }
     ],
     "station_id": "31"
@@ -862,15 +862,15 @@
     "name": [
      {
       "language": "en",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "nl",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      },
      {
       "language": "fr",
-      "text": "JEU DE BALLE / VOSSENPLEIN"
+      "text": "038 - JEU DE BALLE / VOSSENPLEIN"
      }
     ],
     "station_id": "38"
@@ -1161,15 +1161,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MIDI FONSNY / ZUID FONSNY"
+      "text": "051 - MIDI FONSNY / ZUID FONSNY"
      },
      {
       "language": "nl",
-      "text": "MIDI FONSNY / ZUID FONSNY"
+      "text": "051 - MIDI FONSNY / ZUID FONSNY"
      },
      {
       "language": "fr",
-      "text": "MIDI FONSNY / ZUID FONSNY"
+      "text": "051 - MIDI FONSNY / ZUID FONSNY"
      }
     ],
     "station_id": "51"
@@ -1828,15 +1828,15 @@
     "name": [
      {
       "language": "en",
-      "text": "080 - CERES"
+      "text": "CERES"
      },
      {
       "language": "nl",
-      "text": "080 - CERES"
+      "text": "CERES"
      },
      {
       "language": "fr",
-      "text": "080 - CERES"
+      "text": "CERES"
      }
     ],
     "station_id": "80"
@@ -2541,15 +2541,15 @@
     "name": [
      {
       "language": "en",
-      "text": "ETANGS MELLAERTS / MELLAERTS VIJVERS"
+      "text": "111 - ETANGS MELLAERTS / MELLAERTS VIJVERS"
      },
      {
       "language": "nl",
-      "text": "ETANGS MELLAERTS / MELLAERTS VIJVERS"
+      "text": "111 - ETANGS MELLAERTS / MELLAERTS VIJVERS"
      },
      {
       "language": "fr",
-      "text": "ETANGS MELLAERTS / MELLAERTS VIJVERS"
+      "text": "111 - ETANGS MELLAERTS / MELLAERTS VIJVERS"
      }
     ],
     "station_id": "111"
@@ -2725,15 +2725,15 @@
     "name": [
      {
       "language": "en",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      },
      {
       "language": "nl",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      },
      {
       "language": "fr",
-      "text": "119 - PAQUOT"
+      "text": "PAQUOT"
      }
     ],
     "station_id": "119"
@@ -2909,15 +2909,15 @@
     "name": [
      {
       "language": "en",
-      "text": "GRAY"
+      "text": "127 - GRAY"
      },
      {
       "language": "nl",
-      "text": "GRAY"
+      "text": "127 - GRAY"
      },
      {
       "language": "fr",
-      "text": "GRAY"
+      "text": "127 - GRAY"
      }
     ],
     "station_id": "127"
@@ -3875,15 +3875,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      },
      {
       "language": "nl",
-      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      },
      {
       "language": "fr",
-      "text": "PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
+      "text": "171 - PISCINE LOUIS NAMECHE/ZWEMBAD LOUIS NAMECHE"
      }
     ],
     "station_id": "171"
@@ -3898,15 +3898,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      },
      {
       "language": "nl",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      },
      {
       "language": "fr",
-      "text": "AEROPOLIS"
+      "text": "172 - AEROPOLIS"
      }
     ],
     "station_id": "172"
@@ -4358,15 +4358,15 @@
     "name": [
      {
       "language": "en",
-      "text": "AUBERGE DE JEUNESSE / JEUGDHERBERG"
+      "text": "192 - AUBERGE DE JEUNESSE / JEUGDHERBERG"
      },
      {
       "language": "nl",
-      "text": "AUBERGE DE JEUNESSE / JEUGDHERBERG"
+      "text": "192 - AUBERGE DE JEUNESSE / JEUGDHERBERG"
      },
      {
       "language": "fr",
-      "text": "AUBERGE DE JEUNESSE / JEUGDHERBERG"
+      "text": "192 - AUBERGE DE JEUNESSE / JEUGDHERBERG"
      }
     ],
     "station_id": "192"
@@ -4565,15 +4565,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PETERBOS"
+      "text": "201 - PETERBOS"
      },
      {
       "language": "nl",
-      "text": "PETERBOS"
+      "text": "201 - PETERBOS"
      },
      {
       "language": "fr",
-      "text": "PETERBOS"
+      "text": "201 - PETERBOS"
      }
     ],
     "station_id": "201"
@@ -4749,15 +4749,15 @@
     "name": [
      {
       "language": "en",
-      "text": "VEEWEYDE / VEEWEIDE"
+      "text": "209 - VEEWEYDE / VEEWEIDE"
      },
      {
       "language": "nl",
-      "text": "VEEWEYDE / VEEWEIDE"
+      "text": "209 - VEEWEYDE / VEEWEIDE"
      },
      {
       "language": "fr",
-      "text": "VEEWEYDE / VEEWEIDE"
+      "text": "209 - VEEWEYDE / VEEWEIDE"
      }
     ],
     "station_id": "209"
@@ -4795,15 +4795,15 @@
     "name": [
      {
       "language": "en",
-      "text": "METRO CERIA / METRO COOVI"
+      "text": "211 - METRO CERIA / METRO COOVI"
      },
      {
       "language": "nl",
-      "text": "METRO CERIA / METRO COOVI"
+      "text": "211 - METRO CERIA / METRO COOVI"
      },
      {
       "language": "fr",
-      "text": "METRO CERIA / METRO COOVI"
+      "text": "211 - METRO CERIA / METRO COOVI"
      }
     ],
     "station_id": "211"
@@ -4864,15 +4864,15 @@
     "name": [
      {
       "language": "en",
-      "text": "CAMPUS CERIA / CAMPUS COOVI"
+      "text": "214 - CAMPUS CERIA / CAMPUS COOVI"
      },
      {
       "language": "nl",
-      "text": "CAMPUS CERIA / CAMPUS COOVI"
+      "text": "214 - CAMPUS CERIA / CAMPUS COOVI"
      },
      {
       "language": "fr",
-      "text": "CAMPUS CERIA / CAMPUS COOVI"
+      "text": "214 - CAMPUS CERIA / CAMPUS COOVI"
      }
     ],
     "station_id": "214"
@@ -5301,15 +5301,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PARC DUDEN / DUDENPARK"
+      "text": "233 - PARC DUDEN / DUDENPARK"
      },
      {
       "language": "nl",
-      "text": "PARC DUDEN / DUDENPARK"
+      "text": "233 - PARC DUDEN / DUDENPARK"
      },
      {
       "language": "fr",
-      "text": "PARC DUDEN / DUDENPARK"
+      "text": "233 - PARC DUDEN / DUDENPARK"
      }
     ],
     "station_id": "233"
@@ -5623,15 +5623,15 @@
     "name": [
      {
       "language": "en",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      },
      {
       "language": "nl",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      },
      {
       "language": "fr",
-      "text": "STALLE"
+      "text": "247 - STALLE"
      }
     ],
     "station_id": "247"
@@ -5738,15 +5738,15 @@
     "name": [
      {
       "language": "en",
-      "text": "BEMPT"
+      "text": "252 - BEMPT"
      },
      {
       "language": "nl",
-      "text": "BEMPT"
+      "text": "252 - BEMPT"
      },
      {
       "language": "fr",
-      "text": "BEMPT"
+      "text": "252 - BEMPT"
      }
     ],
     "station_id": "252"
@@ -5968,15 +5968,15 @@
     "name": [
      {
       "language": "en",
-      "text": "PLACE DE LA PAIX / VREDEPLEIN"
+      "text": "262 - PLACE DE LA PAIX / VREDEPLEIN"
      },
      {
       "language": "nl",
-      "text": "PLACE DE LA PAIX / VREDEPLEIN"
+      "text": "262 - PLACE DE LA PAIX / VREDEPLEIN"
      },
      {
       "language": "fr",
-      "text": "PLACE DE LA PAIX / VREDEPLEIN"
+      "text": "262 - PLACE DE LA PAIX / VREDEPLEIN"
      }
     ],
     "station_id": "262"
@@ -6060,15 +6060,15 @@
     "name": [
      {
       "language": "en",
-      "text": "266 - GARE DE BORDET / BORDET STATION"
+      "text": "GARE DE BORDET / BORDET STATION"
      },
      {
       "language": "nl",
-      "text": "266 - GARE DE BORDET / BORDET STATION"
+      "text": "GARE DE BORDET / BORDET STATION"
      },
      {
       "language": "fr",
-      "text": "266 - GARE DE BORDET / BORDET STATION"
+      "text": "GARE DE BORDET / BORDET STATION"
      }
     ],
     "station_id": "266"
@@ -6589,15 +6589,15 @@
     "name": [
      {
       "language": "en",
-      "text": "289 - SQUARE GEORGES MARLOW / GEORGES MARLOWSQUARE"
+      "text": "SQUARE GEORGES MARLOW / GEORGES MARLOWSQUARE"
      },
      {
       "language": "nl",
-      "text": "289 - SQUARE GEORGES MARLOW / GEORGES MARLOWSQUARE"
+      "text": "SQUARE GEORGES MARLOW / GEORGES MARLOWSQUARE"
      },
      {
       "language": "fr",
-      "text": "289 - SQUARE GEORGES MARLOW / GEORGES MARLOWSQUARE"
+      "text": "SQUARE GEORGES MARLOW / GEORGES MARLOWSQUARE"
      }
     ],
     "station_id": "289"
@@ -6865,15 +6865,15 @@
     "name": [
      {
       "language": "en",
-      "text": "MARIE-JOSE"
+      "text": "301 - MARIE-JOSE"
      },
      {
       "language": "nl",
-      "text": "MARIE-JOSE"
+      "text": "301 - MARIE-JOSE"
      },
      {
       "language": "fr",
-      "text": "MARIE-JOSE"
+      "text": "301 - MARIE-JOSE"
      }
     ],
     "station_id": "301"
@@ -7026,15 +7026,15 @@
     "name": [
      {
       "language": "en",
-      "text": "309 - SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
+      "text": "SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
      },
      {
       "language": "nl",
-      "text": "309 - SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
+      "text": "SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
      },
      {
       "language": "fr",
-      "text": "309 - SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
+      "text": "SQUARE DU CENTENAIRE / EEUWFEESTSQUARE"
      }
     ],
     "station_id": "309"
@@ -7072,15 +7072,15 @@
     "name": [
      {
       "language": "en",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      },
      {
       "language": "nl",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      },
      {
       "language": "fr",
-      "text": "DELTA"
+      "text": "311 - DELTA"
      }
     ],
     "station_id": "311"
@@ -7325,15 +7325,15 @@
     "name": [
      {
       "language": "en",
-      "text": "323 - CARENE / CARINA"
+      "text": "CARENE / CARINA"
      },
      {
       "language": "nl",
-      "text": "323 - CARENE / CARINA"
+      "text": "CARENE / CARINA"
      },
      {
       "language": "fr",
-      "text": "323 - CARENE / CARINA"
+      "text": "CARENE / CARINA"
      }
     ],
     "station_id": "323"
@@ -7872,20 +7872,20 @@
     "_is_bonus": false,
     "address": "Route de Lennik 808 / Lenniksebaan 808",
     "capacity": 25,
-    "lat": 50.8149606388997,
-    "lon": 4.26542850805528,
+    "lat": 50.814961,
+    "lon": 4.265429,
     "name": [
      {
       "language": "en",
-      "text": "347 - ERASME / ERASMUS"
+      "text": "ERASME / ERASMUS"
      },
      {
       "language": "nl",
-      "text": "347 - ERASME / ERASMUS"
+      "text": "ERASME / ERASMUS"
      },
      {
       "language": "fr",
-      "text": "347 - ERASME / ERASMUS"
+      "text": "ERASME / ERASMUS"
      }
     ],
     "station_id": "347"
