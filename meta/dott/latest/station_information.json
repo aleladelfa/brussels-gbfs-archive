@@ -218,7 +218,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "224ded28-d9de-4e15-93cc-b5ccc9610e4c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -284,7 +284,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "e46bb269-eb6e-46ad-8092-8be3c8de00b8",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -581,7 +581,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c8ca803f-bd56-413b-b371-41c7a41f09c8",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -696,17 +696,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.84345564,
-    "lon": 4.346574331,
-    "name": "Ville 271",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "329cc83a-20fb-48dd-919a-47ee06b07cc8",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.82640715,
     "lon": 4.296349184,
     "name": "Anderlecht 67",
@@ -801,7 +790,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "16ba9598-1df0-42d7-8b8c-590d44e2ed28",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -1011,17 +1000,6 @@
     "station_id": "aabcaa1a-2191-455c-9f10-4dae11b7742c",
     "vehicle_capacity": {
      "dott_bicycle": 2
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.83771981,
-    "lon": 4.343815556,
-    "name": "Ville 181",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "f6c8b872-6a1e-424d-b505-151c6f71d7f0",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
     }
    },
    {
@@ -1879,7 +1857,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "be881c6d-0771-4b6b-8af7-c3233ea9516c",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -2011,7 +1989,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "9c85cda2-f039-4b93-9d83-42bb756642d8",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -3474,7 +3452,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "6ebb5e08-43b1-4d42-a0e6-5b02dbb15cd0",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -3628,7 +3606,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "b93da452-86e5-4314-9582-f2099cadf0f4",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -3925,7 +3903,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "72a7cd37-00ee-4c02-a902-d1974c679470",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -5421,7 +5399,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ced9449a-e60f-4134-8575-f48a42eb3688",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -6389,7 +6367,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "7ce43328-929c-47a5-801f-5876644f2d60",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -6411,18 +6389,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "329e502e-1862-41ce-8697-0c924ca1c188",
     "vehicle_capacity": {
-     "dott_bicycle": 0
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.84277879,
-    "lon": 4.352792595,
-    "name": "Ville 267",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "1f13dace-be83-442e-86cf-208d4481a348",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 2
     }
    },
    {
@@ -6785,7 +6752,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c8af1c88-017c-440c-b522-cdbb17d5d1f0",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -7742,7 +7709,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "e7b8d957-4aba-486c-8b7f-3a5ec8b5dd4c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -8182,7 +8149,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "e1a4ab17-6091-43f0-8238-4092f1880eec",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -8457,7 +8424,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "1613c27b-7c02-41fc-a864-46c21088d10c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -9590,7 +9557,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "49800444-eaf0-4506-9d45-6610974b13f0",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -10800,7 +10767,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "37474221-6006-4abd-80b5-28aef64eabc4",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -10854,17 +10821,6 @@
     "name": "Auderghem 32",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "f375b203-42cc-4888-8102-906303990d34",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.89625671,
-    "lon": 4.327343722,
-    "name": "Ville 432",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "8fd91be1-e8db-40e9-9054-f600e2ef416c",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }
@@ -11075,7 +11031,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "96793a9f-d4f1-4a7c-b4e5-2e7a5cfcdc1c",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -11443,17 +11399,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.84118664,
-    "lon": 4.350771775,
-    "name": "Ville 261",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "ea7e1362-de25-4743-8351-30ef5587eb00",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.85295987,
     "lon": 4.362677991,
     "name": "Ville 224",
@@ -11658,7 +11603,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c3d4297a-b6e9-418a-9fef-5a84d0b41d10",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -11768,7 +11713,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "ea3efc03-1682-40a8-a9f2-81ce17605be8",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -11944,7 +11889,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "c155769c-24ad-4c6d-8216-1444dcadad68",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -12807,17 +12752,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.83700805,
-    "lon": 4.344977371,
-    "name": "Ville 182",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "646d5192-a823-434e-88b8-f985f29f6308",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.89364211,
     "lon": 4.397733406,
     "name": "Ville 45",
@@ -12879,7 +12813,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "db026d8a-0aad-4584-97b4-d18dc8c1d89c",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -13769,17 +13703,6 @@
     "name": "Anderlecht 133",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "75b5b26a-ece8-4ad6-848d-82b0b2d904a4",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.84260641,
-    "lon": 4.352714388,
-    "name": "Ville 266",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "5b403d15-7944-427b-afc4-03b5c6f124f0",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }
@@ -14683,7 +14606,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "0577afc9-a32f-4cc5-840a-def6c5bd86f0",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -14958,7 +14881,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "3a0920a7-6603-4692-9c93-27277e65b1ec",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -15711,17 +15634,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.89439777,
-    "lon": 4.327347934,
-    "name": "Ville 488",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "82a32b4a-41f7-4583-a105-8f07f4e45d2c",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.80256095,
     "lon": 4.332846414,
     "name": "Uccle ARV 250",
@@ -16025,7 +15937,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "5504ca4d-8ab8-4849-9059-5b0b27ae6298",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -16355,7 +16267,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "485ad708-ae05-4240-871a-1ddbc85bc5d4",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -16509,7 +16421,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "012ced9b-954c-48c3-9df2-d94855c49bbc",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -16554,17 +16466,6 @@
     "station_id": "edf75e33-2dbb-40f8-8ad0-948bbc9a6b74",
     "vehicle_capacity": {
      "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.84352104,
-    "lon": 4.358135297,
-    "name": "Ville 250",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "55037812-1524-4166-a168-cc7957ba2d84",
-    "vehicle_capacity": {
-     "dott_bicycle": 0
     }
    },
    {
@@ -17108,17 +17009,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.84020332,
-    "lon": 4.341054323,
-    "name": "Ville 79",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "1800c03b-4696-447d-bd37-21fdd429e790",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.85242061,
     "lon": 4.354278743,
     "name": "Ville 403",
@@ -17246,7 +17136,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "2c0a4020-49d5-406b-a3bc-7dc9116c0d8c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -17823,17 +17713,6 @@
    },
    {
     "is_virtual_station": true,
-    "lat": 50.84348085,
-    "lon": 4.358078806,
-    "name": "Ville 387",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "789692cb-a80d-48da-976c-a5e7d8b37228",
-    "vehicle_capacity": {
-     "dott_bicycle": 2
-    }
-   },
-   {
-    "is_virtual_station": true,
     "lat": 50.84157519,
     "lon": 4.359481456,
     "name": "Ville 197",
@@ -18159,7 +18038,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "9f702aca-a886-4be8-ab31-7293d4383364",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -18764,7 +18643,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "46fcc4ea-0107-4591-8103-672af2962ba4",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {
@@ -19071,17 +18950,6 @@
     "name": "Woluwe-Saint-Pierre 28",
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "6d7c9b03-b690-46f2-8cd2-7125b57ad88c",
-    "vehicle_capacity": {
-     "dott_bicycle": 5
-    }
-   },
-   {
-    "is_virtual_station": true,
-    "lat": 50.84121478,
-    "lon": 4.351533412,
-    "name": "Ville 315",
-    "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
-    "station_id": "bb5c4ec4-30ac-4eb2-98cc-df0f2609d8dc",
     "vehicle_capacity": {
      "dott_bicycle": 5
     }
@@ -19479,7 +19347,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "38671bd2-b647-4eb1-a00a-7c1056d9c684",
     "vehicle_capacity": {
-     "dott_bicycle": 2
+     "dott_bicycle": 0
     }
    },
    {
@@ -19765,7 +19633,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "5517e6de-d583-42ce-a0c2-21d01f585e6c",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -20051,7 +19919,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "067e5133-2f1b-4f51-83d5-c9d1e1da4578",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -20282,7 +20150,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "488561cb-d129-4c4c-aa87-65d380f16450",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 2
     }
    },
    {
@@ -20304,7 +20172,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "16824904-dc9d-44ca-8840-5d4d918dc810",
     "vehicle_capacity": {
-     "dott_bicycle": 0
+     "dott_bicycle": 5
     }
    },
    {
@@ -20689,7 +20557,7 @@
     "region_id": "31531fbf-77ec-4002-a635-ebe80880ac44",
     "station_id": "8ee18817-655e-4981-b012-0a58bd7291d0",
     "vehicle_capacity": {
-     "dott_bicycle": 5
+     "dott_bicycle": 0
     }
    },
    {

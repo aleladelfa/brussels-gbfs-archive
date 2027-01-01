@@ -1140,6 +1140,50 @@
        [
         [
          [
+          4.346361,
+          50.843321
+         ],
+         [
+          4.346645,
+          50.843321
+         ],
+         [
+          4.346645,
+          50.843501
+         ],
+         [
+          4.346361,
+          50.843501
+         ],
+         [
+          4.346361,
+          50.843321
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
           4.3603028,
           50.8659166
          ],
@@ -4718,6 +4762,50 @@
        [
         [
          [
+          4.327206,
+          50.894308
+         ],
+         [
+          4.32749,
+          50.894308
+         ],
+         [
+          4.32749,
+          50.894488
+         ],
+         [
+          4.327206,
+          50.894488
+         ],
+         [
+          4.327206,
+          50.894308
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
           4.3740314,
           50.8586424
          ],
@@ -6239,250 +6327,6 @@
        [
         [
          [
-          4.34784,
-          50.89214
-         ],
-         [
-          4.34548,
-          50.89249
-         ],
-         [
-          4.34509,
-          50.89292
-         ],
-         [
-          4.34535,
-          50.89295
-         ],
-         [
-          4.34539,
-          50.893
-         ],
-         [
-          4.34839,
-          50.89323
-         ],
-         [
-          4.34848,
-          50.89315
-         ],
-         [
-          4.34861,
-          50.89311
-         ],
-         [
-          4.34888,
-          50.89309
-         ],
-         [
-          4.34913,
-          50.89315
-         ],
-         [
-          4.34944,
-          50.89342
-         ],
-         [
-          4.34978,
-          50.89336
-         ],
-         [
-          4.35462,
-          50.89376
-         ],
-         [
-          4.35449,
-          50.89393
-         ],
-         [
-          4.35154,
-          50.89378
-         ],
-         [
-          4.34934,
-          50.89355
-         ],
-         [
-          4.34907,
-          50.89367
-         ],
-         [
-          4.34972,
-          50.89413
-         ],
-         [
-          4.34995,
-          50.89438
-         ],
-         [
-          4.35002,
-          50.89471
-         ],
-         [
-          4.34989,
-          50.89579
-         ],
-         [
-          4.3499,
-          50.89605
-         ],
-         [
-          4.34891,
-          50.89673
-         ],
-         [
-          4.34798,
-          50.89758
-         ],
-         [
-          4.34747,
-          50.89815
-         ],
-         [
-          4.34713,
-          50.89856
-         ],
-         [
-          4.34708,
-          50.89857
-         ],
-         [
-          4.34717,
-          50.89863
-         ],
-         [
-          4.34698,
-          50.89885
-         ],
-         [
-          4.34691,
-          50.89897
-         ],
-         [
-          4.34187,
-          50.89539
-         ],
-         [
-          4.33947,
-          50.8977
-         ],
-         [
-          4.33972,
-          50.89812
-         ],
-         [
-          4.33917,
-          50.89873
-         ],
-         [
-          4.33719,
-          50.89801
-         ],
-         [
-          4.3375,
-          50.89739
-         ],
-         [
-          4.33823,
-          50.89739
-         ],
-         [
-          4.34052,
-          50.89444
-         ],
-         [
-          4.33906,
-          50.89345
-         ],
-         [
-          4.33823,
-          50.89377
-         ],
-         [
-          4.33797,
-          50.89352
-         ],
-         [
-          4.33497,
-          50.89177
-         ],
-         [
-          4.33526,
-          50.89159
-         ],
-         [
-          4.33771,
-          50.89296
-         ],
-         [
-          4.33918,
-          50.89247
-         ],
-         [
-          4.34277,
-          50.89277
-         ],
-         [
-          4.34314,
-          50.89255
-         ],
-         [
-          4.3444,
-          50.89129
-         ],
-         [
-          4.34471,
-          50.89093
-         ],
-         [
-          4.34526,
-          50.89052
-         ],
-         [
-          4.34585,
-          50.89094
-         ],
-         [
-          4.34586,
-          50.89105
-         ],
-         [
-          4.34785,
-          50.89206
-         ],
-         [
-          4.34789,
-          50.89209
-         ],
-         [
-          4.34784,
-          50.89214
-         ]
-        ]
-       ]
-      ],
-      "type": "MultiPolygon"
-     },
-     "properties": {
-      "rules": [
-       {
-        "ride_allowed": false,
-        "ride_through_allowed": false,
-        "station_parking": false,
-        "vehicle_type_id": [
-         "dott_bicycle"
-        ]
-       }
-      ]
-     },
-     "type": "Feature"
-    },
-    {
-     "geometry": {
-      "coordinates": [
-       [
-        [
-         [
           4.3472758,
           50.884651
          ],
@@ -7623,6 +7467,50 @@
        [
         [
          [
+          4.35063,
+          50.841097
+         ],
+         [
+          4.350914,
+          50.841097
+         ],
+         [
+          4.350914,
+          50.841277
+         ],
+         [
+          4.35063,
+          50.841277
+         ],
+         [
+          4.35063,
+          50.841097
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
           4.3724434,
           50.8693093
          ],
@@ -7677,6 +7565,50 @@
          [
           4.37245,
           50.86931
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.327202,
+          50.896167
+         ],
+         [
+          4.327486,
+          50.896167
+         ],
+         [
+          4.327486,
+          50.896347
+         ],
+         [
+          4.327202,
+          50.896347
+         ],
+         [
+          4.327202,
+          50.896167
          ]
         ]
        ]
@@ -10417,6 +10349,50 @@
        {
         "maximum_speed_kph": 12,
         "ride_allowed": true,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.344835,
+          50.836918
+         ],
+         [
+          4.345119,
+          50.836918
+         ],
+         [
+          4.345119,
+          50.837098
+         ],
+         [
+          4.344835,
+          50.837098
+         ],
+         [
+          4.344835,
+          50.836918
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
         "ride_through_allowed": true,
         "station_parking": false,
         "vehicle_type_id": [
@@ -21498,6 +21474,50 @@
        [
         [
          [
+          4.357937,
+          50.843391
+         ],
+         [
+          4.358277,
+          50.843391
+         ],
+         [
+          4.358277,
+          50.843611
+         ],
+         [
+          4.357937,
+          50.843611
+         ],
+         [
+          4.357937,
+          50.843391
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
           4.351896090874829,
           50.861671096739656
          ],
@@ -21531,6 +21551,50 @@
        {
         "maximum_speed_kph": 7,
         "ride_allowed": true,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.352572,
+          50.842516
+         ],
+         [
+          4.352935,
+          50.842516
+         ],
+         [
+          4.352935,
+          50.842869
+         ],
+         [
+          4.352572,
+          50.842869
+         ],
+         [
+          4.352572,
+          50.842516
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
         "ride_through_allowed": true,
         "station_parking": false,
         "vehicle_type_id": [
@@ -23994,6 +24058,94 @@
        {
         "maximum_speed_kph": 12,
         "ride_allowed": true,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.351391,
+          50.841125
+         ],
+         [
+          4.351675,
+          50.841125
+         ],
+         [
+          4.351675,
+          50.841305
+         ],
+         [
+          4.351391,
+          50.841305
+         ],
+         [
+          4.351391,
+          50.841125
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.343674,
+          50.83763
+         ],
+         [
+          4.343958,
+          50.83763
+         ],
+         [
+          4.343958,
+          50.83781
+         ],
+         [
+          4.343674,
+          50.83781
+         ],
+         [
+          4.343674,
+          50.83763
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
         "ride_through_allowed": true,
         "station_parking": false,
         "vehicle_type_id": [
@@ -28289,6 +28441,50 @@
          [
           4.3563088,
           50.8311316
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "properties": {
+      "rules": [
+       {
+        "ride_allowed": false,
+        "ride_through_allowed": true,
+        "station_parking": false,
+        "vehicle_type_id": [
+         "dott_bicycle"
+        ]
+       }
+      ]
+     },
+     "type": "Feature"
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          4.340912,
+          50.840113
+         ],
+         [
+          4.341196,
+          50.840113
+         ],
+         [
+          4.341196,
+          50.840293
+         ],
+         [
+          4.340912,
+          50.840293
+         ],
+         [
+          4.340912,
+          50.840113
          ]
         ]
        ]
